@@ -1,0 +1,37 @@
+{
+  "nv_after_pump_dark_populations": [
+    0.5919546499677297,
+    0.20402267501612753,
+    0.20402267501612753,
+    1.080822210219975e-165,
+    5.359376182357035e-38,
+    4.52056673176042e-36,
+    5.165601451347268e-19
+  ],
+  "nv_pump_per_us": 19.1,
+  "nv_pump_us": 10,
+  "nv_dark_us": 5,
+  "thermal_relaxation_max_abs_error": 4.440892098500626e-16,
+  "magnetite_cluster_dimension": 180,
+  "magnetite_spectrum_max_abs_error_meV": 8.526512829121202e-14,
+  "magnetite_ground_multiplicity": 5,
+  "magnetite_model_ground_moment_muB": 4.000000000043005,
+  "cluster_thermal_equilibrium_120K_1T": {
+    "internal_energy_J": -3.3714332143277648e-21,
+    "free_energy_J": -1.0432981768337e-20,
+    "moment_Am2": 7.483676941147901e-25,
+    "heat_capacity_J_K": 1.8932824338328272e-23,
+    "entropy_J_K": 5.884623795007695e-23,
+    "dimension": 180
+  },
+  "closed_internal_actuator": {
+    "energy_initial_J": 0.93,
+    "energy_drift_J": 1.278746886157478e-09,
+    "momentum_drift_kg_m_s": 4.0245584642661925e-15,
+    "com_error_m": 4.551914400963142e-15,
+    "body1_displacement_m": 0.13107788078946092,
+    "body2_displacement_m": -0.08738525385964824,
+    "internal_range": 2.94376854658067
+  },
+  "mass_equivalent_1J_kg": 1.1126500560536185e-17
+}

@@ -1,0 +1,957 @@
+{
+  "model": "1+1 hard-phase elastic rods, pre-outer-reflection domain",
+  "one_pulse": {
+    "initial": {
+      "time": 0.0,
+      "energy": 40.06,
+      "momentum": 0.05999999999999999,
+      "center": 0.4998502246630055,
+      "invariant_mass": 40.05995506737371,
+      "left_energy": 20.0,
+      "right_energy": 20.0,
+      "left_momentum": 0.0,
+      "right_momentum": 0.0,
+      "left_material": 20.0,
+      "right_material": 20.0,
+      "radiation_energy": 0.05999999999999999,
+      "radiation_momentum": 0.05999999999999999,
+      "left": 0.0,
+      "right": 1.0,
+      "events": 0
+    },
+    "final": {
+      "time": 19.0,
+      "energy": 40.06,
+      "momentum": 0.06000000000000077,
+      "center": 0.5283075386919621,
+      "invariant_mass": 40.05995506737371,
+      "left_energy": 20.016467153207667,
+      "right_energy": 20.028893240343294,
+      "left_momentum": -0.30723238424093535,
+      "right_momentum": 0.3579771050147255,
+      "left_material": 20.0,
+      "right_material": 19.999999999999996,
+      "radiation_energy": 0.014639606449037555,
+      "radiation_momentum": 0.009255279226210606,
+      "left": -0.2907652310332671,
+      "right": 1.329083864671433,
+      "events": 27
+    },
+    "max_sampled_errors": {
+      "energy": 7.105427357601002e-15,
+      "momentum": 9.853229343548264e-16,
+      "invariant_mass": 7.105427357601002e-15,
+      "left_material": 0.0,
+      "right_material": 3.552713678800501e-15,
+      "center": 1.1102230246251565e-15
+    },
+    "sample_count": 381,
+    "leading_edge_interactions": 14,
+    "event_count": 27,
+    "reflected_edges_by_side": [
+      13,
+      14
+    ],
+    "maximum_gap": 1.6198490957047,
+    "radiation_retained_fraction": 0.24399344081729263,
+    "samples": [
+      {
+        "time": 0.0,
+        "energy": 40.06,
+        "momentum": 0.05999999999999999,
+        "center": 0.4998502246630055,
+        "invariant_mass": 40.05995506737371,
+        "left_energy": 20.0,
+        "right_energy": 20.0,
+        "left_momentum": 0.0,
+        "right_momentum": 0.0,
+        "left_material": 20.0,
+        "right_material": 20.0,
+        "radiation_energy": 0.05999999999999999,
+        "radiation_momentum": 0.05999999999999999,
+        "left": 0.0,
+        "right": 1.0,
+        "events": 0
+      },
+      {
+        "time": 1.0,
+        "energy": 40.059999999999995,
+        "momentum": 0.06000000000000003,
+        "center": 0.5013479780329507,
+        "invariant_mass": 40.0599550673737,
+        "left_energy": 20.0,
+        "right_energy": 20.01780455542707,
+        "left_momentum": 0.0,
+        "right_momentum": 0.10219544457292884,
+        "left_material": 20.0,
+        "right_material": 20.0,
+        "radiation_energy": 0.04219544457292881,
+        "radiation_momentum": -0.04219544457292881,
+        "left": 0.0,
+        "right": 1.0843908891458574,
+        "events": 2
+      },
+      {
+        "time": 2.0,
+        "energy": 40.059999999999995,
+        "momentum": 0.06000000000000007,
+        "center": 0.5028457314028965,
+        "invariant_mass": 40.0599550673737,
+        "left_energy": 20.007679060228636,
+        "right_energy": 20.01780455542707,
+        "left_momentum": -0.07182613268189725,
+        "right_momentum": 0.10219544457292884,
+        "left_material": 20.0,
+        "right_material": 20.0,
+        "radiation_energy": 0.0345163843442904,
+        "radiation_momentum": 0.029630688108968475,
+        "left": -0.06414707245325886,
+        "right": 1.0843908891458574,
+        "events": 3
+      },
+      {
+        "time": 5.0,
+        "energy": 40.059999999999995,
+        "momentum": 0.059999999999999956,
+        "center": 0.5073389915127309,
+        "invariant_mass": 40.0599550673737,
+        "left_energy": 20.011424116607177,
+        "right_energy": 20.023018932826634,
+        "left_momentum": -0.13137660636669488,
+        "right_momentum": 0.17318832694036104,
+        "left_material": 20.0,
+        "right_material": 20.0,
+        "radiation_energy": 0.02555695056618683,
+        "radiation_momentum": 0.01818827942633379,
+        "left": -0.11995248975951558,
+        "right": 1.1501693941137259,
+        "events": 9
+      },
+      {
+        "time": 10.0,
+        "energy": 40.06,
+        "momentum": 0.06000000000000036,
+        "center": 0.5148277583624555,
+        "invariant_mass": 40.05995506737371,
+        "left_energy": 20.01448593366373,
+        "right_energy": 20.026515786594892,
+        "left_momentum": -0.21581806782920773,
+        "right_momentum": 0.2568197880878327,
+        "left_material": 20.0,
+        "right_material": 20.0,
+        "radiation_energy": 0.018998279741375412,
+        "radiation_momentum": 0.018998279741375412,
+        "left": -0.2013321341654761,
+        "right": 1.2303040014929385,
+        "events": 16
+      },
+      {
+        "time": 15.0,
+        "energy": 40.06,
+        "momentum": 0.06000000000000035,
+        "center": 0.5223165252121816,
+        "invariant_mass": 40.05995506737371,
+        "left_energy": 20.015554322949278,
+        "right_energy": 20.02829963202114,
+        "left_momentum": -0.2601050358009446,
+        "right_momentum": 0.32723100839916575,
+        "left_material": 20.0,
+        "right_material": 20.0,
+        "radiation_energy": 0.016146045029580204,
+        "radiation_momentum": -0.007125972598220823,
+        "left": -0.2445507128516659,
+        "right": 1.298931376378025,
+        "events": 23
+      },
+      {
+        "time": 19.0,
+        "energy": 40.06,
+        "momentum": 0.06000000000000077,
+        "center": 0.5283075386919621,
+        "invariant_mass": 40.05995506737371,
+        "left_energy": 20.016467153207667,
+        "right_energy": 20.028893240343294,
+        "left_momentum": -0.30723238424093535,
+        "right_momentum": 0.3579771050147255,
+        "left_material": 20.0,
+        "right_material": 19.999999999999996,
+        "radiation_energy": 0.014639606449037555,
+        "radiation_momentum": 0.009255279226210606,
+        "left": -0.2907652310332671,
+        "right": 1.329083864671433,
+        "events": 27
+      }
+    ],
+    "events": [
+      {
+        "time": 0.4,
+        "side": 1,
+        "incident": 0.15,
+        "reflected": 0.07418564761279636,
+        "velocity": 0.17422063675612678,
+        "pressure": 0.21097722286464438
+      },
+      {
+        "time": 0.8843908891458573,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 1.4,
+        "side": 0,
+        "incident": 0.07418564761279636,
+        "reflected": 0.048292821811522314,
+        "velocity": -0.10691178742209809,
+        "pressure": 0.11971022113649543
+      },
+      {
+        "time": 2.0368707707494247,
+        "side": 0,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": -0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 2.4843908891458573,
+        "side": 1,
+        "incident": 0.048292821811522314,
+        "reflected": 0.035538632164755626,
+        "velocity": 0.07651579792393416,
+        "pressure": 0.08285555697858238
+      },
+      {
+        "time": 3.247760486181008,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 3.6368707707494248,
+        "side": 0,
+        "incident": 0.035538632164755626,
+        "reflected": 0.028018982837233142,
+        "velocity": -0.05936463929347096,
+        "pressure": 0.06311121373204709
+      },
+      {
+        "time": 4.510513698914396,
+        "side": 0,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": -0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 4.8477604861810075,
+        "side": 1,
+        "incident": 0.028018982837233142,
+        "reflected": 0.02308362551003584,
+        "velocity": 0.048401830477560116,
+        "pressure": 0.05086372801857175
+      },
+      {
+        "time": 5.820341618752166,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 6.110513698914396,
+        "side": 0,
+        "incident": 0.02308362551003584,
+        "reflected": 0.019605125598483746,
+        "velocity": -0.04081043875188753,
+        "pressure": 0.04254679200093081
+      },
+      {
+        "time": 7.173552623513146,
+        "side": 0,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": -0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 7.420341618752166,
+        "side": 1,
+        "incident": 0.019605125598483746,
+        "reflected": 0.01702572277741785,
+        "velocity": 0.03525182101897208,
+        "pressure": 0.03653991972931758
+      },
+      {
+        "time": 8.56719219968881,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 8.773552623513146,
+        "side": 0,
+        "incident": 0.01702572277741785,
+        "reflected": 0.015038943047148241,
+        "velocity": -0.031010619990071375,
+        "pressure": 0.03200305455334673
+      },
+      {
+        "time": 9.998828335347225,
+        "side": 0,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": -0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 10.16719219968881,
+        "side": 1,
+        "incident": 0.015038943047148241,
+        "reflected": 0.013462822441959095,
+        "velocity": 0.027670696224140253,
+        "pressure": 0.028458153134628628
+      },
+      {
+        "time": 11.466414866753505,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 11.598828335347225,
+        "side": 0,
+        "incident": 0.013462822441959095,
+        "reflected": 0.012182685729809163,
+        "velocity": -0.024973869055950455,
+        "pressure": 0.025613538205145336
+      },
+      {
+        "time": 12.968199904414615,
+        "side": 0,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": -0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 13.066414866753504,
+        "side": 1,
+        "incident": 0.012182685729809163,
+        "reflected": 0.011122760057649396,
+        "velocity": 0.02275164223018655,
+        "pressure": 0.023281330737775052
+      },
+      {
+        "time": 14.502661921212946,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 14.568199904414614,
+        "side": 0,
+        "incident": 0.011122760057649396,
+        "reflected": 0.010231011516488442,
+        "velocity": -0.020889463720778045,
+        "pressure": 0.021335143425339265
+      },
+      {
+        "time": 16.06846364294899,
+        "side": 0,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": -0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 16.102661921212945,
+        "side": 1,
+        "incident": 0.010231011516488442,
+        "reflected": 0.009470547398791317,
+        "velocity": 0.01930678647035432,
+        "pressure": 0.019686876796941033
+      },
+      {
+        "time": 17.664417852978442,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 17.66846364294899,
+        "side": 0,
+        "incident": 0.009470547398791317,
+        "reflected": 0.008814495683007486,
+        "velocity": -0.017945349782388792,
+        "pressure": 0.018273270004283693
+      }
+    ]
+  },
+  "balanced_pulses": {
+    "initial": {
+      "time": 0.0,
+      "energy": 40.12,
+      "momentum": 0.0,
+      "center": 0.5,
+      "invariant_mass": 40.12,
+      "left_energy": 20.0,
+      "right_energy": 20.0,
+      "left_momentum": 0.0,
+      "right_momentum": 0.0,
+      "left_material": 20.0,
+      "right_material": 20.0,
+      "radiation_energy": 0.11999999999999998,
+      "radiation_momentum": 0.0,
+      "left": 0.0,
+      "right": 1.0,
+      "events": 0
+    },
+    "final": {
+      "time": 19.0,
+      "energy": 40.12,
+      "momentum": -1.1102230246251565e-16,
+      "center": 0.5000000000000002,
+      "invariant_mass": 40.12,
+      "left_energy": 20.044031040487983,
+      "right_energy": 20.044031040487983,
+      "left_momentum": -0.5958133090993806,
+      "right_momentum": 0.5958133090993805,
+      "left_material": 19.999999999999996,
+      "right_material": 20.0,
+      "radiation_energy": 0.03193791902403087,
+      "radiation_momentum": 0.0,
+      "left": -0.5517822686113976,
+      "right": 1.5517822686113962,
+      "events": 46
+    },
+    "max_sampled_errors": {
+      "energy": 7.105427357601002e-15,
+      "momentum": 8.81239525796218e-16,
+      "invariant_mass": 7.105427357601002e-15,
+      "left_material": 3.552713678800501e-15,
+      "right_material": 3.552713678800501e-15,
+      "center": 1.2212453270876722e-15
+    },
+    "sample_count": 381,
+    "leading_edge_interactions": 24,
+    "event_count": 46,
+    "reflected_edges_by_side": [
+      23,
+      23
+    ],
+    "maximum_gap": 2.103564537222794,
+    "radiation_retained_fraction": 0.2661493252002573,
+    "samples": [
+      {
+        "time": 0.0,
+        "energy": 40.12,
+        "momentum": 0.0,
+        "center": 0.5,
+        "invariant_mass": 40.12,
+        "left_energy": 20.0,
+        "right_energy": 20.0,
+        "left_momentum": 0.0,
+        "right_momentum": 0.0,
+        "left_material": 20.0,
+        "right_material": 20.0,
+        "radiation_energy": 0.11999999999999998,
+        "radiation_momentum": 0.0,
+        "left": 0.0,
+        "right": 1.0,
+        "events": 0
+      },
+      {
+        "time": 1.0,
+        "energy": 40.120000000000005,
+        "momentum": 1.1102230246251565e-16,
+        "center": 0.5000000000000004,
+        "invariant_mass": 40.120000000000005,
+        "left_energy": 20.017804555427073,
+        "right_energy": 20.017804555427073,
+        "left_momentum": -0.10219544457292876,
+        "right_momentum": 0.10219544457292884,
+        "left_material": 20.0,
+        "right_material": 20.0,
+        "radiation_energy": 0.08439088914585764,
+        "radiation_momentum": 2.7755575615628914e-17,
+        "left": -0.0843908891458577,
+        "right": 1.0843908891458574,
+        "events": 4
+      },
+      {
+        "time": 2.0,
+        "energy": 40.120000000000005,
+        "momentum": 1.6653345369377348e-16,
+        "center": 0.5,
+        "invariant_mass": 40.120000000000005,
+        "left_energy": 20.025683387826316,
+        "right_energy": 20.02568338782632,
+        "left_momentum": -0.17589014736691946,
+        "right_momentum": 0.1758901473669196,
+        "left_material": 20.0,
+        "right_material": 20.0,
+        "radiation_energy": 0.06863322434736609,
+        "radiation_momentum": 2.7755575615628914e-17,
+        "left": -0.15020675954060259,
+        "right": 1.150206759540603,
+        "events": 6
+      },
+      {
+        "time": 5.0,
+        "energy": 40.12,
+        "momentum": -1.1796119636642288e-16,
+        "center": 0.5000000000000003,
+        "invariant_mass": 40.12,
+        "left_energy": 20.034068251349098,
+        "right_energy": 20.034068251349098,
+        "left_momentum": -0.2968214640824876,
+        "right_momentum": 0.2968214640824875,
+        "left_material": 20.0,
+        "right_material": 20.0,
+        "radiation_energy": 0.05186349730180539,
+        "radiation_momentum": -6.938893903907228e-18,
+        "left": -0.2627532127333903,
+        "right": 1.2627532127333898,
+        "events": 16
+      },
+      {
+        "time": 10.0,
+        "energy": 40.12,
+        "momentum": -8.673617379884035e-17,
+        "center": 0.4999999999999994,
+        "invariant_mass": 40.12,
+        "left_energy": 20.03978571429266,
+        "right_energy": 20.03978571429266,
+        "left_momentum": -0.4334252904683237,
+        "right_momentum": 0.4334252904683236,
+        "left_material": 20.0,
+        "right_material": 20.0,
+        "radiation_energy": 0.040428571414682674,
+        "radiation_momentum": -3.122502256758253e-17,
+        "left": -0.3936395761756653,
+        "right": 1.393639576175664,
+        "events": 28
+      },
+      {
+        "time": 15.0,
+        "energy": 40.12,
+        "momentum": -2.220446049250313e-16,
+        "center": 0.49999999999999967,
+        "invariant_mass": 40.12,
+        "left_energy": 20.042558770296765,
+        "right_energy": 20.042558770296765,
+        "left_momentum": -0.5309924086673457,
+        "right_momentum": 0.5309924086673454,
+        "left_material": 20.0,
+        "right_material": 20.0,
+        "radiation_energy": 0.03488245940647067,
+        "radiation_momentum": 0.0,
+        "left": -0.48843363837058096,
+        "right": 1.4884336383705816,
+        "events": 38
+      },
+      {
+        "time": 19.0,
+        "energy": 40.12,
+        "momentum": -1.1102230246251565e-16,
+        "center": 0.5000000000000002,
+        "invariant_mass": 40.12,
+        "left_energy": 20.044031040487983,
+        "right_energy": 20.044031040487983,
+        "left_momentum": -0.5958133090993806,
+        "right_momentum": 0.5958133090993805,
+        "left_material": 19.999999999999996,
+        "right_material": 20.0,
+        "radiation_energy": 0.03193791902403087,
+        "radiation_momentum": 0.0,
+        "left": -0.5517822686113976,
+        "right": 1.5517822686113962,
+        "events": 46
+      }
+    ],
+    "events": [
+      {
+        "time": 0.3,
+        "side": 0,
+        "incident": 0.15,
+        "reflected": 0.07418564761279636,
+        "velocity": -0.17422063675612678,
+        "pressure": 0.21097722286464438
+      },
+      {
+        "time": 0.3,
+        "side": 1,
+        "incident": 0.15,
+        "reflected": 0.07418564761279636,
+        "velocity": 0.17422063675612678,
+        "pressure": 0.21097722286464438
+      },
+      {
+        "time": 0.7843908891458573,
+        "side": 0,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": -0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 0.7843908891458573,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 1.3843908891458574,
+        "side": 0,
+        "incident": 0.07418564761279636,
+        "reflected": 0.048292821811522314,
+        "velocity": -0.10691178742209809,
+        "pressure": 0.11971022113649543
+      },
+      {
+        "time": 1.3843908891458574,
+        "side": 1,
+        "incident": 0.07418564761279636,
+        "reflected": 0.048292821811522314,
+        "velocity": 0.10691178742209809,
+        "pressure": 0.11971022113649543
+      },
+      {
+        "time": 2.021261659895283,
+        "side": 0,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": -0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 2.021261659895283,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 2.621261659895283,
+        "side": 0,
+        "incident": 0.048292821811522314,
+        "reflected": 0.035538632164755626,
+        "velocity": -0.07651579792393416,
+        "pressure": 0.08285555697858238
+      },
+      {
+        "time": 2.621261659895283,
+        "side": 1,
+        "incident": 0.048292821811522314,
+        "reflected": 0.035538632164755626,
+        "velocity": 0.07651579792393416,
+        "pressure": 0.08285555697858238
+      },
+      {
+        "time": 3.384631256930435,
+        "side": 0,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": -0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 3.384631256930435,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 3.984631256930435,
+        "side": 0,
+        "incident": 0.035538632164755626,
+        "reflected": 0.028018982837233142,
+        "velocity": -0.05936463929347096,
+        "pressure": 0.06311121373204709
+      },
+      {
+        "time": 3.984631256930435,
+        "side": 1,
+        "incident": 0.035538632164755626,
+        "reflected": 0.028018982837233142,
+        "velocity": 0.05936463929347096,
+        "pressure": 0.06311121373204709
+      },
+      {
+        "time": 4.858274185095409,
+        "side": 0,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": -0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 4.858274185095409,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 5.4582741850954095,
+        "side": 0,
+        "incident": 0.028018982837233142,
+        "reflected": 0.02308362551003584,
+        "velocity": -0.048401830477560116,
+        "pressure": 0.05086372801857175
+      },
+      {
+        "time": 5.4582741850954095,
+        "side": 1,
+        "incident": 0.028018982837233142,
+        "reflected": 0.02308362551003584,
+        "velocity": 0.048401830477560116,
+        "pressure": 0.05086372801857175
+      },
+      {
+        "time": 6.430855317666571,
+        "side": 0,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": -0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 6.430855317666571,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 7.030855317666571,
+        "side": 0,
+        "incident": 0.02308362551003584,
+        "reflected": 0.019605125598483746,
+        "velocity": -0.04081043875188753,
+        "pressure": 0.04254679200093081
+      },
+      {
+        "time": 7.030855317666571,
+        "side": 1,
+        "incident": 0.02308362551003584,
+        "reflected": 0.019605125598483746,
+        "velocity": 0.04081043875188753,
+        "pressure": 0.04254679200093081
+      },
+      {
+        "time": 8.093894242265323,
+        "side": 0,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": -0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 8.093894242265323,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 8.693894242265324,
+        "side": 0,
+        "incident": 0.019605125598483746,
+        "reflected": 0.01702572277741785,
+        "velocity": -0.03525182101897208,
+        "pressure": 0.03653991972931758
+      },
+      {
+        "time": 8.693894242265324,
+        "side": 1,
+        "incident": 0.019605125598483746,
+        "reflected": 0.01702572277741785,
+        "velocity": 0.03525182101897208,
+        "pressure": 0.03653991972931758
+      },
+      {
+        "time": 9.840744823201968,
+        "side": 0,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": -0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 9.840744823201968,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 10.44074482320197,
+        "side": 0,
+        "incident": 0.01702572277741785,
+        "reflected": 0.015038943047148241,
+        "velocity": -0.031010619990071375,
+        "pressure": 0.03200305455334673
+      },
+      {
+        "time": 10.44074482320197,
+        "side": 1,
+        "incident": 0.01702572277741785,
+        "reflected": 0.015038943047148241,
+        "velocity": 0.031010619990071375,
+        "pressure": 0.03200305455334673
+      },
+      {
+        "time": 11.666020535036047,
+        "side": 0,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": -0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 11.666020535036047,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 12.266020535036048,
+        "side": 0,
+        "incident": 0.015038943047148241,
+        "reflected": 0.013462822441959095,
+        "velocity": -0.027670696224140253,
+        "pressure": 0.028458153134628628
+      },
+      {
+        "time": 12.266020535036048,
+        "side": 1,
+        "incident": 0.015038943047148241,
+        "reflected": 0.013462822441959095,
+        "velocity": 0.027670696224140253,
+        "pressure": 0.028458153134628628
+      },
+      {
+        "time": 13.565243202100744,
+        "side": 0,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": -0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 13.565243202100744,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 14.165243202100745,
+        "side": 0,
+        "incident": 0.013462822441959095,
+        "reflected": 0.012182685729809163,
+        "velocity": -0.024973869055950455,
+        "pressure": 0.025613538205145336
+      },
+      {
+        "time": 14.165243202100745,
+        "side": 1,
+        "incident": 0.013462822441959095,
+        "reflected": 0.012182685729809163,
+        "velocity": 0.024973869055950455,
+        "pressure": 0.025613538205145336
+      },
+      {
+        "time": 15.534614771168135,
+        "side": 0,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": -0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 15.534614771168135,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 16.13461477116814,
+        "side": 0,
+        "incident": 0.012182685729809163,
+        "reflected": 0.011122760057649396,
+        "velocity": -0.02275164223018655,
+        "pressure": 0.023281330737775052
+      },
+      {
+        "time": 16.13461477116814,
+        "side": 1,
+        "incident": 0.012182685729809163,
+        "reflected": 0.011122760057649396,
+        "velocity": 0.02275164223018655,
+        "pressure": 0.023281330737775052
+      },
+      {
+        "time": 17.570861825627578,
+        "side": 0,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": -0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 17.570861825627578,
+        "side": 1,
+        "incident": 0.0,
+        "reflected": 0.0,
+        "velocity": 0.0,
+        "pressure": 0.0
+      },
+      {
+        "time": 18.170861825627583,
+        "side": 0,
+        "incident": 0.011122760057649396,
+        "reflected": 0.010231011516488442,
+        "velocity": -0.020889463720778045,
+        "pressure": 0.021335143425339265
+      },
+      {
+        "time": 18.170861825627583,
+        "side": 1,
+        "incident": 0.011122760057649396,
+        "reflected": 0.010231011516488442,
+        "velocity": 0.020889463720778045,
+        "pressure": 0.021335143425339265
+      }
+    ]
+  }
+}

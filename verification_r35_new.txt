@@ -1,0 +1,22 @@
+test_bad_grid (r35_local.LocalTests.test_bad_grid) ... ok
+test_coercivity (r35_local.LocalTests.test_coercivity) ... ok
+test_compact_initial (r35_local.LocalTests.test_compact_initial) ... ok
+test_completed_square (r35_local.LocalTests.test_completed_square) ... ok
+test_dispersion_convergence (r35_local.LocalTests.test_dispersion_convergence) ... ok
+test_equilibrium (r35_local.LocalTests.test_equilibrium) ... ok
+test_invalid_state (r35_local.LocalTests.test_invalid_state) ... ok
+test_linear_dispersion (r35_local.LocalTests.test_linear_dispersion) ... ok
+test_local_identity (r35_local.LocalTests.test_local_identity) ... ok
+test_probe_bad_length (r35_local.LocalTests.test_probe_bad_length) ... ok
+test_probe_sign (r35_local.LocalTests.test_probe_sign) ... ok
+test_probe_zero (r35_local.LocalTests.test_probe_zero) ... ok
+test_speed (r35_local.LocalTests.test_speed) ... ok
+test_uncoupled (r35_local.LocalTests.test_uncoupled) ... ok
+test_work_ledger (r35_local.LocalTests.test_work_ledger) ... ok
+test_zero_branch (r35_local.LocalTests.test_zero_branch) ... ok
+test_zero_seed (r35_local.LocalTests.test_zero_seed) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.156s
+
+OK

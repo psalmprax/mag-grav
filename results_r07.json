@@ -1,0 +1,30 @@
+{
+  "trimeron": {
+    "thermal_125K_charge": [
+      0.2916297762798647,
+      0.4167404474402714,
+      0.2916297762798639
+    ],
+    "norm_error": 1.9177903709532984e-10,
+    "energy_error_meV": 1.4887711063948927e-09,
+    "max_distortion_change": 0.16999916122176373
+  },
+  "scalar_field_dimensionless": {
+    "peak_body_momentum": 0.25218350737551454,
+    "momentum_error": 6.575928690466526e-11,
+    "energy_error": 1.795223414369218e-10,
+    "initial_total_momentum": 0.0
+  },
+  "certificate": {
+    "lower": "-5308871539/8589934592",
+    "upper": "-679535556991/1099511627776",
+    "width": 9.094947017729282e-13
+  },
+  "warp_prescribed_metric": {
+    "inner_radius_m": 2,
+    "wall_thickness_m": 0.5,
+    "coordinate_speed_m_s": 100,
+    "eulerian_volume_energy_J": -1.6249446725894172e+31,
+    "mass_equivalent_kg": -180799478104064.38
+  }
+}

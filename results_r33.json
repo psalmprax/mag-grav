@@ -1,0 +1,402 @@
+{
+  "status": "synthetic_uncalibrated_models_only",
+  "thresholds": [
+    {
+      "exterior_mass_radius": 0,
+      "critical_interior_mass_radius": 1.5707963267948966
+    },
+    {
+      "exterior_mass_radius": 0.1,
+      "critical_interior_mass_radius": 1.6319945272148
+    },
+    {
+      "exterior_mass_radius": 1,
+      "critical_interior_mass_radius": 2.028757838110434
+    },
+    {
+      "exterior_mass_radius": 5,
+      "critical_interior_mass_radius": 2.6536623995590642
+    },
+    {
+      "exterior_mass_radius": 20,
+      "critical_interior_mass_radius": 2.9930429227070277
+    }
+  ],
+  "phase_threshold": 0.38948229571181525,
+  "illustrative_radius_m": 0.1,
+  "illustrative_critical_tachyonic_energy_eV": 4.003286580321853e-06,
+  "phase_scan": [
+    {
+      "phase_fraction": 0,
+      "status": "stable_zero_branch",
+      "critical": 2.028757838110434,
+      "discrete_critical": 2.0287560014529977,
+      "energy": 0.0,
+      "surface": 0.0,
+      "center_estimate": 0.0,
+      "gradient_residual": 0.0,
+      "minimum_radial_hessian_eigenvalue": 3.1158509134315553
+    },
+    {
+      "phase_fraction": 0.25,
+      "status": "stable_zero_branch",
+      "critical": 2.028757838110434,
+      "discrete_critical": 2.0287560014529977,
+      "energy": 0.0,
+      "surface": 0.0,
+      "center_estimate": 0.0,
+      "gradient_residual": 0.0,
+      "minimum_radial_hessian_eigenvalue": 1.1158509134315557
+    },
+    {
+      "phase_fraction": 0.4,
+      "status": "nonzero_radial_stationary_branch",
+      "critical": 2.028757838110434,
+      "discrete_critical": 2.0287560014529977,
+      "energy": -0.006187515094392217,
+      "surface": 0.17791433051337038,
+      "center_estimate": 0.39994067131267785,
+      "gradient_residual": 4.920348850578904e-12,
+      "minimum_radial_hessian_eigenvalue": 0.1679657572704461,
+      "exterior_surface_derivative": -0.35582866102674077,
+      "stationary_energy_identity_residual": 2.8392067042969484e-13,
+      "iterations": 2
+    },
+    {
+      "phase_fraction": 0.5,
+      "status": "nonzero_radial_stationary_branch",
+      "critical": 2.028757838110434,
+      "discrete_critical": 2.0287560014529977,
+      "energy": -0.6910617767735492,
+      "surface": 0.59211981370288,
+      "center_estimate": 1.261882237526271,
+      "gradient_residual": 1.9586554600437012e-11,
+      "minimum_radial_hessian_eigenvalue": 1.737380581968528,
+      "exterior_surface_derivative": -1.18423962740576,
+      "stationary_energy_identity_residual": 5.013810965887408e-13,
+      "iterations": 3
+    },
+    {
+      "phase_fraction": 0.75,
+      "status": "nonzero_radial_stationary_branch",
+      "critical": 2.028757838110434,
+      "discrete_critical": 2.0287560014529977,
+      "energy": -7.523261540026851,
+      "surface": 1.1249645060157467,
+      "center_estimate": 2.163253789518179,
+      "gradient_residual": 2.541704624547947e-09,
+      "minimum_radial_hessian_eigenvalue": 5.53948657376628,
+      "exterior_surface_derivative": -2.2499290120314934,
+      "stationary_energy_identity_residual": 1.0663181329481949e-08,
+      "iterations": 3
+    },
+    {
+      "phase_fraction": 1,
+      "status": "nonzero_radial_stationary_branch",
+      "critical": 2.028757838110434,
+      "discrete_critical": 2.0287560014529977,
+      "energy": -21.941009630700616,
+      "surface": 1.5185707404386477,
+      "center_estimate": 2.7113545805322268,
+      "gradient_residual": 4.417621823904483e-11,
+      "minimum_radial_hessian_eigenvalue": 9.28027183697221,
+      "exterior_surface_derivative": -3.0371414808772954,
+      "stationary_energy_identity_residual": 2.2099134803382693e-12,
+      "iterations": 4
+    }
+  ],
+  "refinement": [
+    {
+      "cells": 64,
+      "status": "nonzero_radial_stationary_branch",
+      "critical": 2.028757838110434,
+      "discrete_critical": 2.028728452658664,
+      "energy": -21.941355529686543,
+      "surface": 1.5186783855853099,
+      "center_estimate": 2.7111629753099216,
+      "gradient_residual": 2.263078613395919e-12,
+      "minimum_radial_hessian_eigenvalue": 9.28016681810117,
+      "exterior_surface_derivative": -3.0373567711706198,
+      "stationary_energy_identity_residual": 1.2277297112990383e-13,
+      "iterations": 4
+    },
+    {
+      "cells": 128,
+      "status": "nonzero_radial_stationary_branch",
+      "critical": 2.028757838110434,
+      "discrete_critical": 2.0287504915424863,
+      "energy": -21.941078811838516,
+      "surface": 1.5185922615798266,
+      "center_estimate": 2.711316257423726,
+      "gradient_residual": 9.880984919163893e-12,
+      "minimum_radial_hessian_eigenvalue": 9.280250892688894,
+      "exterior_surface_derivative": -3.0371845231596533,
+      "stationary_energy_identity_residual": 1.3170191448480593e-12,
+      "iterations": 4
+    },
+    {
+      "cells": 256,
+      "status": "nonzero_radial_stationary_branch",
+      "critical": 2.028757838110434,
+      "discrete_critical": 2.0287560014529977,
+      "energy": -21.941009630700616,
+      "surface": 1.5185707404386477,
+      "center_estimate": 2.7113545805322268,
+      "gradient_residual": 4.417621823904483e-11,
+      "minimum_radial_hessian_eigenvalue": 9.28027183697221,
+      "exterior_surface_derivative": -3.0371414808772954,
+      "stationary_energy_identity_residual": 2.2099134803382693e-12,
+      "iterations": 4
+    },
+    {
+      "cells": 512,
+      "status": "nonzero_radial_stationary_branch",
+      "critical": 2.028757838110434,
+      "discrete_critical": 2.0287573789484337,
+      "energy": -21.94099233530905,
+      "surface": 1.5185653607692404,
+      "center_estimate": 2.7113641614703634,
+      "gradient_residual": 1.8780532684559148e-10,
+      "minimum_radial_hessian_eigenvalue": 9.280277068454456,
+      "exterior_surface_derivative": -3.037130721538481,
+      "stationary_energy_identity_residual": 1.0363154881283246e-11,
+      "iterations": 4
+    }
+  ],
+  "independent_collocation": {
+    "center": 2.7113673551309763,
+    "surface": 1.5185635676009808
+  },
+  "spin_registry": [
+    {
+      "operator": "S.B",
+      "P": 1,
+      "T": 1,
+      "reversal_signature": [
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "P_T_even": true,
+      "status": "rest_frame_symmetry_only_no_gravity_mapping"
+    },
+    {
+      "operator": "S.E",
+      "P": -1,
+      "T": -1,
+      "reversal_signature": [
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "P_T_even": false,
+      "status": "rest_frame_symmetry_only_no_gravity_mapping"
+    },
+    {
+      "operator": "S.G",
+      "P": -1,
+      "T": -1,
+      "reversal_signature": [
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "P_T_even": false,
+      "status": "rest_frame_symmetry_only_no_gravity_mapping"
+    },
+    {
+      "operator": "E.B",
+      "P": -1,
+      "T": -1,
+      "reversal_signature": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "P_T_even": false,
+      "status": "rest_frame_symmetry_only_no_gravity_mapping"
+    },
+    {
+      "operator": "S.(E cross B)",
+      "P": -1,
+      "T": 1,
+      "reversal_signature": [
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "P_T_even": false,
+      "status": "rest_frame_symmetry_only_no_gravity_mapping"
+    },
+    {
+      "operator": "S.S",
+      "P": 1,
+      "T": 1,
+      "reversal_signature": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "P_T_even": true,
+      "status": "rest_frame_symmetry_only_no_gravity_mapping"
+    },
+    {
+      "operator": "E.E",
+      "P": 1,
+      "T": 1,
+      "reversal_signature": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "P_T_even": true,
+      "status": "rest_frame_symmetry_only_no_gravity_mapping"
+    },
+    {
+      "operator": "B.B",
+      "P": 1,
+      "T": 1,
+      "reversal_signature": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "P_T_even": true,
+      "status": "rest_frame_symmetry_only_no_gravity_mapping"
+    }
+  ],
+  "independent_reversal_design": {
+    "columns": [
+      "even_background",
+      "S.B",
+      "S.E",
+      "S.G",
+      "E.B",
+      "S.(E cross B)"
+    ],
+    "rows": [
+      [
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "rank": 6,
+    "independent_controls_assumed": true
+  },
+  "locked_reversal_design": {
+    "columns": [
+      "even_background",
+      "S.B",
+      "S.E",
+      "S.G",
+      "E.B",
+      "S.(E cross B)"
+    ],
+    "rows": [
+      [
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "rank": 4,
+    "independent_controls_assumed": false
+  },
+  "physical_discovery_count": 0,
+  "calibrated_material_mappings": 0
+}

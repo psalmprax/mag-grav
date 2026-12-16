@@ -1,0 +1,63 @@
+{
+  "generated": 845,
+  "rejected": 698,
+  "passes_necessary_screen_only": 147,
+  "rejection_reason_counts_overlapping": {
+    "unstable_zero_field_vacuum": 169,
+    "fails_Jordan_potential_boundedness_policy": 169,
+    "nonpositive_EM_kinetic_coupling": 390,
+    "nonpositive_curvature_coupling": 390
+  },
+  "survivors_linear_EM_source": 42,
+  "survivors_linear_both_sources": 12,
+  "empirically_validated": 0,
+  "new_physics_discovered": 0,
+  "budget": {
+    "target_mass_kg": 900.0,
+    "rest_energy_difference_J": 8.088796608631359e+19,
+    "target_weight_change_N_at_standard_g": 8825.984999999999,
+    "internal_energy_mass_equivalent_kg": 1.1126500560536185e-11,
+    "internal_energy_fraction_of_rest_energy": 1.1126500560536185e-14
+  },
+  "hypothetical_Ti_Pt_90pct_differential": {
+    "status": "inconsistent_with_approx_95pct_screen",
+    "z": -595928487869369.2,
+    "interval": [
+      -6.881975845356424e-15,
+      3.881975845356424e-15
+    ]
+  },
+  "null_Ti_Pt": {
+    "status": "not_excluded_by_this_screen",
+    "z": 0.5462677805469223,
+    "interval": [
+      -6.881975845356424e-15,
+      3.881975845356424e-15
+    ]
+  },
+  "activated_magnetite": {
+    "status": "not_applicable_or_mapping_missing"
+  },
+  "identifiability": {
+    "confounded": {
+      "status": "unidentifiable_or_ill_conditioned",
+      "rank": 4
+    },
+    "balanced": {
+      "status": "synthetic_identifiable",
+      "rank": 5,
+      "coefficients": [
+        0.02045184899008889,
+        0.0016234775620745452,
+        0.03972962912381893,
+        0.03049367703739535,
+        0.009516495111538972
+      ],
+      "phase_standard_error": 0.0010000000000000002,
+      "condition_number": 3.186140661634508
+    },
+    "injected_phase_coefficient": 0.001,
+    "noise_sigma": 0.002,
+    "sample_count": 16
+  }
+}

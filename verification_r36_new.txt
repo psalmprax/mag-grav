@@ -1,0 +1,21 @@
+test_active (r36_finite.FiniteTests.test_active) ... ok
+test_bad_params (r36_finite.FiniteTests.test_bad_params) ... ok
+test_budget_beta_scaling (r36_finite.FiniteTests.test_budget_beta_scaling) ... ok
+test_budget_identity (r36_finite.FiniteTests.test_budget_identity) ... ok
+test_budget_invalid (r36_finite.FiniteTests.test_budget_invalid) ... ok
+test_budget_massless (r36_finite.FiniteTests.test_budget_massless) ... ok
+test_collocation (r36_finite.FiniteTests.test_collocation) ... ok
+test_convergence (r36_finite.FiniteTests.test_convergence) ... ok
+test_exterior_energy_integral (r36_finite.FiniteTests.test_exterior_energy_integral) ... ok
+test_exterior_force_decay (r36_finite.FiniteTests.test_exterior_force_decay) ... ok
+test_inactive (r36_finite.FiniteTests.test_inactive) ... ok
+test_local_response (r36_finite.FiniteTests.test_local_response) ... ok
+test_material_balance (r36_finite.FiniteTests.test_material_balance) ... ok
+test_scalar_balance (r36_finite.FiniteTests.test_scalar_balance) ... ok
+test_threshold (r36_finite.FiniteTests.test_threshold) ... ok
+test_zero_gradient_stiffness_limit (r36_finite.FiniteTests.test_zero_gradient_stiffness_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.205s
+
+OK

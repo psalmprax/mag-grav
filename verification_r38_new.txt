@@ -1,0 +1,25 @@
+test_axis_integral (r38_rotation.TestRotation.test_axis_integral) ... ok
+test_closed_ledger (r38_rotation.TestRotation.test_closed_ledger) ... ok
+test_energy_invalid (r38_rotation.TestRotation.test_energy_invalid) ... ok
+test_energy_relativistic (r38_rotation.TestRotation.test_energy_relativistic) ... ok
+test_energy_slow (r38_rotation.TestRotation.test_energy_slow) ... ok
+test_energy_zero (r38_rotation.TestRotation.test_energy_zero) ... ok
+test_even_axis (r38_rotation.TestRotation.test_even_axis) ... ok
+test_far_axis (r38_rotation.TestRotation.test_far_axis) ... ok
+test_far_equator (r38_rotation.TestRotation.test_far_equator) ... ok
+test_invalid (r38_rotation.TestRotation.test_invalid) ... ok
+test_mass_target (r38_rotation.TestRotation.test_mass_target) ... ok
+test_maxwell_average (r38_rotation.TestRotation.test_maxwell_average) ... ok
+test_maxwell_cross_nonzero (r38_rotation.TestRotation.test_maxwell_cross_nonzero) ... ok
+test_maxwell_local (r38_rotation.TestRotation.test_maxwell_local) ... ok
+test_no_free_energy (r38_rotation.TestRotation.test_no_free_energy) ... ok
+test_rotation_reverse (r38_rotation.TestRotation.test_rotation_reverse) ... ok
+test_rotational_symmetry (r38_rotation.TestRotation.test_rotational_symmetry) ... ok
+test_scaling (r38_rotation.TestRotation.test_scaling) ... ok
+test_singular (r38_rotation.TestRotation.test_singular) ... ok
+test_zero (r38_rotation.TestRotation.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.123s
+
+OK

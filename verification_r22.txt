@@ -1,0 +1,6 @@
+R2.2 verification summary
+Combined R2.1 rerun: timed out during r20_boundary, 438 individually passed (425 earlier tests and 13 r20); no failures reported before interruption. See baseline_r22.txt.
+Completed fresh module runs: r20_boundary 18/18; r21_recoil 20/20; r22_deform 15/15. See verification_r22_shards/summary.json and individual logs.
+Distinct passing test cases across logs: 425+18+20+15 = 478. No complete combined or full sharded run claimed.
+Forced timeout probe: correctly marked timeout and nonzero exit; see verification_r22_timeout_probe/summary.json.
+Environment: Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, SymPy 1.14.0.

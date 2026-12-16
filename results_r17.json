@@ -1,0 +1,63 @@
+{
+  "scope": "normalized synthetic spherical scalar-tensor model, no material or EM coupling",
+  "initial_constraint": [
+    {
+      "cells": 200,
+      "max_residual": 0.003366464458845364
+    },
+    {
+      "cells": 400,
+      "max_residual": 0.0010114618969536693
+    },
+    {
+      "cells": 800,
+      "max_residual": 0.00027799766109892765
+    },
+    {
+      "cells": 1600,
+      "max_residual": 7.29304143314291e-05
+    }
+  ],
+  "slices": [
+    {
+      "time": 0,
+      "min_A": 1.0,
+      "max_A": 1.0832870676749586,
+      "min_local_jordan_mass": -0.018950076526965745,
+      "outer_jordan_mass": 0.003976812022612223,
+      "outer_einstein_mass": 0.003976812022612223,
+      "max_outer_mass_drift": 0.0,
+      "min_radius_derivative": 0.9607894391523232
+    },
+    {
+      "time": 0.2,
+      "min_A": 1.0,
+      "max_A": 1.0495962269711083,
+      "min_local_jordan_mass": -0.008866749773667162,
+      "outer_jordan_mass": 0.003976165168137122,
+      "outer_einstein_mass": 0.003976165168137122,
+      "max_outer_mass_drift": 6.468544751008984e-07,
+      "min_radius_derivative": 0.9760877661914843
+    },
+    {
+      "time": 0.4,
+      "min_A": 0.9815314534555794,
+      "max_A": 1.0097163213387508,
+      "min_local_jordan_mass": -0.01021901669502625,
+      "outer_jordan_mass": 0.003976418250371077,
+      "outer_einstein_mass": 0.003976418250371077,
+      "max_outer_mass_drift": 6.820068755219663e-07,
+      "min_radius_derivative": 0.9834520710585172
+    },
+    {
+      "time": 0.6,
+      "min_A": 0.9400451769788023,
+      "max_A": 1.0067749504441663,
+      "min_local_jordan_mass": -0.011363572618518163,
+      "outer_jordan_mass": 0.003976325191798386,
+      "outer_einstein_mass": 0.003976325191798386,
+      "max_outer_mass_drift": 6.820068755219663e-07,
+      "min_radius_derivative": 0.980037126514117
+    }
+  ]
+}

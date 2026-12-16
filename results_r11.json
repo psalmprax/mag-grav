@@ -1,0 +1,59 @@
+{
+  "bismuth": {
+    "gap_mev": 15.3,
+    "velocity_m_s_illustrative": [
+      100000.0,
+      200000.0,
+      500000.0
+    ],
+    "effective_mass_over_electron_mass": [
+      0.13454973064091688,
+      0.03363743266022922,
+      0.005381989225636675
+    ],
+    "k_m_inverse": [
+      10000000.0,
+      20000000.0,
+      30000000.0
+    ],
+    "spectrum_mev": [
+      -12.781521866589301,
+      -12.7815218665893,
+      12.781521866589298,
+      12.781521866589301
+    ],
+    "group_velocity_m_s": [
+      5149.715063833382,
+      41197.72051066706,
+      386228.62978750357
+    ]
+  },
+  "scalar_action": {
+    "RN_zero_scalar_verified": true,
+    "offshell_noether_residual": "Matrix([[0], [0], [0], [0]])",
+    "planar_null_energy": "-Derivative(b(y), y)**2/(16*pi)"
+  },
+  "metric": {
+    "flat": {
+      "inertia": [
+        1,
+        0,
+        3
+      ],
+      "lorentzian": true,
+      "point_certified": true,
+      "domain_certified": false
+    },
+    "wrong_signature": {
+      "inertia": [
+        3,
+        0,
+        1
+      ],
+      "lorentzian": false,
+      "point_certified": true,
+      "domain_certified": false
+    },
+    "symbolic_domain_certified": false
+  }
+}

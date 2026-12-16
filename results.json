@@ -1,0 +1,52 @@
+{
+  "phase": {
+    "q": 0.9999999999969637,
+    "work_J": 1.2532336449762083,
+    "heat_J": 0.7350270116434108,
+    "delta_V_J": 0.5182066333301306,
+    "residual_J": -2.6668667274520885e-12,
+    "steps": 167,
+    "q_min": 0.39942455123122433,
+    "q_max": 0.9999999999970953
+  },
+  "spin": {
+    "energy_J": -6.923880362300962e-23,
+    "gap_J": 3.890707842115757e-23,
+    "moment_Am2": 3.6203504667005407e-23,
+    "sample_force_N": 1.8101752333502705e-21,
+    "source_force_N": -1.8101752333502705e-21,
+    "net_pair_force_N": 0.0
+  },
+  "gravity_exterior": {
+    "compactness": 4.455696161471199e-25,
+    "lapse": 1.0,
+    "proper_acceleration_m_s2": 4.0045799999999994e-09,
+    "kretschmann_m4": 3.811819830403042e-51
+  },
+  "ideal_diagnostic": {
+    "estimate": 5.000000000000003e-09,
+    "standard_error": 4.0824829046386324e-10,
+    "bounded_bias": 0.0,
+    "interval": [
+      4.199848053940784e-09,
+      5.8001519460592225e-09
+    ],
+    "excludes_zero": true,
+    "condition": 1.0000000000000002,
+    "chi_squared": 4.35845650134609e-29,
+    "dof": 3
+  },
+  "artifact_limited_diagnostic": {
+    "estimate": 5.000000000000003e-09,
+    "standard_error": 4.0824829046386324e-10,
+    "bounded_bias": 6.000000000000003e-09,
+    "interval": [
+      -1.800151946059219e-09,
+      1.1800151946059227e-08
+    ],
+    "excludes_zero": false,
+    "condition": 1.0000000000000002,
+    "chi_squared": 4.35845650134609e-29,
+    "dof": 3
+  }
+}

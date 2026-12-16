@@ -1,30 +1,26 @@
-# MAG-GRAV: bounded force metrology
+# MAG-GRAV — unified research platform
 
-This proposal contains analysis software for controlled weak-force records.
-It does not operate instruments or establish altered gravity, a propulsion
-effect, or any other physical result. Included observations are synthetic.
+This integration preserves the R4.1 mathematical and numerical research baseline and the bounded-force metrology implementation. All included measurement examples are synthetic. Neither component establishes gravity modification, inertial mass reduction, or reactionless propulsion.
 
-- `metrology/force_contrast.py` cancels declared quadratic-or-lower drift
-  at actual timestamps and reports a hard-bounded interaction interval.
-- `metrology/certified_minimax.py` checks rational primal and dual weights
-  for minimum worst-case linear readout error under the specified model.
-- `metrology/replication.py` checks a predeclared plan hash, calibration
-  receipts and negative controls before interpreting repeated results.
-- `metrology/reference_transfer.py` and `metrology/paired_budget.py` keep
-  the uncertainty shared between reference and specimen separate from
-  per-reading uncertainty. Repetition does not remove shared bias.
+## Research components
 
-Install SciPy for the independent endpoint checks and optional optimizer.
-From the repository root:
+- [R4.1 physics documentation](README_r41.md): covariant interactions, disformal screening, collective resonance and inherited simulation modules.
+- [Bounded-force metrology](METROLOGY_README.md): exact contrasts, minimax certificates, reference transfer, paired uncertainty and replication checks.
+- [Research master](RESEARCH_MASTER.md) and [EXPLORER roadmap](EXPLORER_ROADMAP.md): inherited research scope, limitations and scientific blockers.
+
+The physics models generate conditional predictions; the metrology tools evaluate observations under explicitly declared assumptions. A calibrated source/probe model, independently established artifact bounds and real replication data are still required to connect them scientifically.
+
+## Reproduction
 
 ```sh
-python -m unittest discover -s metrology -v
-python metrology/paired_budget.py budget examples/paired_synthetic.json
-python metrology/replication.py examples/synthetic_plan.json examples/synthetic_runs.json --expected-plan-sha256 9f7769624c6fbe459cf6fb6142370c71bc0253ed98c76ceadcb6c9f3ebed355a
+python -m pip install -r requirements.txt
+python verify_unified.py
 ```
 
-A matching digest alone does not establish when a plan was sealed, the
-authenticity of calibration, or independence of the data. A usable physical
-result still requires separately calibrated synchronized force and phase
-records, blinded controls, and independent replication. Published calibration
-context: [Davis, magnetic properties of mass standards](https://pmc.ncbi.nlm.nih.gov/articles/PMC4887247/).
+The unified runner executes the original physics regression runner and the metrology tests. Either suite failing causes a nonzero exit. Existing historical results and verification logs are preserved; they are not evidence of a physical breakthrough.
+
+## Integration provenance
+
+- Original R4.1 baseline commit: `007abb78496199bd06fcda46389ad1d9cb171c56` (local Git bundle).
+- Original metrology feature commit: `61a14244d7a91022f8607f99aeabbc21fd711831`.
+- Both original READMEs are preserved under the links above. All other inherited source, test, example and research files retain their original paths.

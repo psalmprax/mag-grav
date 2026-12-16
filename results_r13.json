@@ -1,0 +1,65 @@
+{
+  "scope": "dimensionless manufactured benchmarks, not laboratory or vehicle predictions",
+  "initial_state": [
+    0.2,
+    0.3,
+    0.5967291742434017,
+    0.0
+  ],
+  "constraint_identity": "0",
+  "evolution": [
+    {
+      "rtol": 1e-06,
+      "max_constraint_residual": 1.880498993189761e-07,
+      "max_difference_vs_tight": 2.0365708008895922e-07,
+      "final_state": [
+        0.30255570076231375,
+        -0.0366829167075631,
+        0.4721603346229501,
+        1.4176663594033438
+      ]
+    },
+    {
+      "rtol": 1e-09,
+      "max_constraint_residual": 3.083320265773182e-10,
+      "max_difference_vs_tight": 3.6189917729245735e-10,
+      "final_state": [
+        0.302555698683586,
+        -0.0366829050206617,
+        0.4721603305193884,
+        1.4176663948183617
+      ]
+    },
+    {
+      "rtol": 1e-12,
+      "max_constraint_residual": 1.45372602844418e-12,
+      "max_difference_vs_tight": 0.0,
+      "final_state": [
+        0.30255569868502585,
+        -0.036682905011194714,
+        0.47216033052342654,
+        1.4176663948672052
+      ]
+    }
+  ],
+  "null_bump": {
+    "boundary": "0",
+    "matter_integral": 0.0,
+    "gradient_integral": 0.01795618074586495,
+    "curvature_integral": 0.01795618074586504,
+    "identity_residual": 9.020562075079397e-17,
+    "quadrature_error_estimate": 1.7305597961047557e-13,
+    "nonnegative_integral_certified": true,
+    "matter_nonnegative_certified": true
+  },
+  "null_negative_boundary": {
+    "boundary": "-2",
+    "matter_integral": 0.0,
+    "gradient_integral": 0.7535495197195389,
+    "curvature_integral": -1.2464504802804612,
+    "identity_residual": 0.0,
+    "quadrature_error_estimate": 1.4580997732082608e-12,
+    "nonnegative_integral_certified": false,
+    "matter_nonnegative_certified": true
+  }
+}

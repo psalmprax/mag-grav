@@ -1,0 +1,33 @@
+test_bad_rows (r31_explorer.Tests.test_bad_rows) ... ok
+test_bad_sigma (r31_explorer.Tests.test_bad_sigma) ... ok
+test_balanced (r31_explorer.Tests.test_balanced) ... ok
+test_boundary_zero (r31_explorer.Tests.test_boundary_zero) ... ok
+test_confounded (r31_explorer.Tests.test_confounded) ... ok
+test_count (r31_explorer.Tests.test_count) ... ok
+test_energy (r31_explorer.Tests.test_energy) ... ok
+test_eta_invalid (r31_explorer.Tests.test_eta_invalid) ... ok
+test_eta_large (r31_explorer.Tests.test_eta_large) ... ok
+test_eta_symmetry (r31_explorer.Tests.test_eta_symmetry) ... ok
+test_exact_fit (r31_explorer.Tests.test_exact_fit) ... ok
+test_grammar (r31_explorer.Tests.test_grammar) ... ok
+test_invalid_budget (r31_explorer.Tests.test_invalid_budget) ... ok
+test_invalid_coupling (r31_explorer.Tests.test_invalid_coupling) ... ok
+test_linear_min (r31_explorer.Tests.test_linear_min) ... ok
+test_microscope_large (r31_explorer.Tests.test_microscope_large) ... ok
+test_microscope_null (r31_explorer.Tests.test_microscope_null) ... ok
+test_missing (r31_explorer.Tests.test_missing) ... ok
+test_no_discovery (r31_explorer.Tests.test_no_discovery) ... ok
+test_noise (r31_explorer.Tests.test_noise) ... ok
+test_nonfinite (r31_explorer.Tests.test_nonfinite) ... ok
+test_policy_reasons (r31_explorer.Tests.test_policy_reasons) ... ok
+test_quadratic_min (r31_explorer.Tests.test_quadratic_min) ... ok
+test_quadratic_slope (r31_explorer.Tests.test_quadratic_slope) ... ok
+test_scope (r31_explorer.Tests.test_scope) ... ok
+test_screen_count (r31_explorer.Tests.test_screen_count) ... ok
+test_slope (r31_explorer.Tests.test_slope) ... ok
+test_unique (r31_explorer.Tests.test_unique) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.152s
+
+OK

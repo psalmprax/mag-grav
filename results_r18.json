@@ -1,0 +1,39 @@
+{
+  "scope": "1D periodic flat spacetime; normalized units; no material calibration or gravitational evolution",
+  "exchange": {
+    "scalar_initial": 0.0,
+    "scalar_final": 0.04266998832422584,
+    "em_initial": 0.6437111831458976,
+    "em_final": 0.6010411948216716,
+    "max_energy_drift": 1.9206858326015208e-14,
+    "max_displacement_integral_drift": 1.8716638082575615e-16
+  },
+  "refinement": [
+    {
+      "cells": 32,
+      "momentum_estimate_drift": 0.0007963934269021567,
+      "energy_drift": 4.213962512267244e-12
+    },
+    {
+      "cells": 64,
+      "momentum_estimate_drift": 0.0002008179574992332,
+      "energy_drift": 1.8984813721090177e-14
+    },
+    {
+      "cells": 128,
+      "momentum_estimate_drift": 5.031217511579609e-05,
+      "energy_drift": 1.1102230246251565e-16
+    },
+    {
+      "cells": 256,
+      "momentum_estimate_drift": 1.2584777387044874e-05,
+      "energy_drift": 2.220446049250313e-16
+    }
+  ],
+  "homogeneous": {
+    "q": 0.2890555646798164,
+    "p": 0.4151995779273058,
+    "a": 0.7908563389091539,
+    "max_error": 9.259260025373806e-14
+  }
+}

@@ -1,0 +1,21 @@
+test_alias_guard (r23_multimode.Tests.test_alias_guard) ... ok
+test_basis_derivative (r23_multimode.Tests.test_basis_derivative) ... ok
+test_driven_second_mode (r23_multimode.Tests.test_driven_second_mode) ... ok
+test_energy (r23_multimode.Tests.test_energy) ... ok
+test_exact_coupled_oscillator (r23_multimode.Tests.test_exact_coupled_oscillator) ... ok
+test_hamiltonian_derivative (r23_multimode.Tests.test_hamiltonian_derivative) ... ok
+test_immutable_matrices (r23_multimode.Tests.test_immutable_matrices) ... ok
+test_invalid_matrices (r23_multimode.Tests.test_invalid_matrices) ... ok
+test_invalid_modes (r23_multimode.Tests.test_invalid_modes) ... ok
+test_momentum_gradient (r23_multimode.Tests.test_momentum_gradient) ... ok
+test_one_mode_limit (r23_multimode.Tests.test_one_mode_limit) ... ok
+test_polarization (r23_multimode.Tests.test_polarization) ... ok
+test_recoil (r23_multimode.Tests.test_recoil) ... ok
+test_shape_gradient (r23_multimode.Tests.test_shape_gradient) ... ok
+test_shift_gradient (r23_multimode.Tests.test_shift_gradient) ... ok
+test_vacuum (r23_multimode.Tests.test_vacuum) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 3.348s
+
+OK

@@ -1,0 +1,7 @@
+[
+ {"id":"E01","source":"https://doi.org/10.1103/PhysRevLett.129.121102","year":2022,"observable":"Ti/Pt alloy differential acceleration toward Earth","eta":-1.5e-15,"stat_sigma":2.3e-15,"systematic_sigma":1.5e-15,"scope":"MICROSCOPE_Ti_Pt_Earth_eta","use":"Approximate Gaussian consistency screen for a supplied matched prediction only; no direct bound on activated magnetite."},
+ {"id":"E02","source":"https://doi.org/10.1103/PhysRevLett.124.101101","year":2020,"observable":"Inverse-square-law torsion balance","separation_min_m":0.000052,"gravity_strength_yukawa_range_upper_m":0.0000386,"confidence":0.95,"use":"Published gravitational-strength Yukawa benchmark; no general alpha-lambda likelihood or mapping implemented."},
+ {"id":"E03","source":"https://doi.org/10.1073/pnas.2316438121","year":2024,"observable":"Ultrafast electron diffraction of magnetite near Verwey transition","wavelength_nm":[400,800],"use":"Different photoexcited charge/orbital/structural states; motivates measured phase markers, not gravity evidence."},
+ {"id":"E04","source":"https://doi.org/10.1007/s12567-021-00385-1","year":2021,"observable":"EMDrive precision thrust and artifact investigation","use":"Qualitative null-control evidence for tested device; no numeric bound ingested."},
+ {"id":"E05","source":"https://doi.org/10.1088/1361-6382/ad26aa","year":2024,"observable":"Constant-velocity subluminal warp geometry","use":"Mathematical positive ADM mass shell benchmark; not experimental propulsion evidence."}
+]

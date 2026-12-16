@@ -1,0 +1,237 @@
+{
+  "scope": "synthetic conditional models, no detected force or physical device",
+  "spin": {
+    "magnetization_A_m": 480000.0,
+    "spin_only_fraction_assumed": 1,
+    "spin_density_proxy_m3": 5.1757545721810656e+28,
+    "historical_coupling_limit": 6.24e-15,
+    "range_m": 2e-05,
+    "source_thickness_m": 0.001,
+    "target_thickness_m": 0.01,
+    "slab": [
+      {
+        "gap_m": 2e-05,
+        "point_limit_approx_m_s2": 218.38258774734135,
+        "mean_acceleration_m_s2": 0.4367651864138122
+      },
+      {
+        "gap_m": 0.0001,
+        "point_limit_approx_m_s2": 3.99981661676761,
+        "mean_acceleration_m_s2": 0.007999633433526053
+      },
+      {
+        "gap_m": 0.001,
+        "point_limit_approx_m_s2": 1.1449549384287496e-19,
+        "mean_acceleration_m_s2": 2.2899099341052465e-22
+      },
+      {
+        "gap_m": 0.01,
+        "point_limit_approx_m_s2": 4.229329661243068e-215,
+        "mean_acceleration_m_s2": 8.45865953395262e-218
+      }
+    ],
+    "cylinder_validation": [
+      {
+        "geometry_m": [
+          2e-05,
+          4e-05,
+          6.000000000000001e-05
+        ],
+        "analytic_m_s2": 185.20133202562542,
+        "quadrature_m_s2": 185.20133202562542,
+        "relative_error": 0.0
+      },
+      {
+        "geometry_m": [
+          4.000000000000001e-06,
+          1.6000000000000003e-05,
+          1e-05
+        ],
+        "analytic_m_s2": 263.1384849584499,
+        "quadrature_m_s2": 263.1384849584498,
+        "relative_error": 4.3204184952105146e-16
+      },
+      {
+        "geometry_m": [
+          4e-05,
+          8.000000000000001e-06,
+          2e-05
+        ],
+        "analytic_m_s2": 3.592571985007832,
+        "quadrature_m_s2": 3.592571985007832,
+        "relative_error": 0.0
+      },
+      {
+        "geometry_m": [
+          6.000000000000001e-05,
+          0.0002,
+          0.0001
+        ],
+        "analytic_m_s2": 29.351762362480233,
+        "quadrature_m_s2": 29.351762362480233,
+        "relative_error": 0.0
+      }
+    ]
+  },
+  "casimir": {
+    "area_m2": 1,
+    "gaps": [
+      {
+        "gap_m": 1e-06,
+        "energy_J": -4.3337525774812185e-10,
+        "force_N": -0.0013001257732443655,
+        "mass_equivalent_kg": -4.821950048256991e-27
+      },
+      {
+        "gap_m": 1e-07,
+        "energy_J": -4.333752577481218e-07,
+        "force_N": -13.001257732443655,
+        "mass_equivalent_kg": -4.821950048256991e-24
+      },
+      {
+        "gap_m": 1e-08,
+        "energy_J": -0.00043337525774812173,
+        "force_N": -130012.57732443651,
+        "mass_equivalent_kg": -4.82195004825699e-21
+      }
+    ],
+    "cycle": {
+      "casimir_change_J": -3.792033505296066e-07,
+      "support_change_J": 0.0,
+      "battery_change_J": 3.792033505296066e-07,
+      "closed_total_change_J": 0.0,
+      "return_battery_change_J": -3.792033505296066e-07,
+      "cycle_battery_change_J": 0.0,
+      "external_export_mass_change_kg": -4.219206292224867e-24
+    },
+    "static_stress": {
+      "x": {
+        "casimir_integrated_stress_J": {
+          "x": 4.333752577481218e-07,
+          "y": 4.333752577481218e-07,
+          "z": -1.3001257732443655e-06
+        },
+        "required_material_stress_J": {
+          "x": -4.333752577481218e-07,
+          "y": -4.333752577481218e-07,
+          "z": 1.3001257732443655e-06
+        },
+        "rest_energy_J": 9.566624742251878e-06,
+        "energy_J": 1.1958280927814848e-05,
+        "momentum_times_c_J": 7.174968556688909e-06,
+        "expected_energy_J": 1.1958280927814848e-05,
+        "expected_momentum_times_c_J": 7.174968556688909e-06,
+        "vacuum_only_energy_J": -3.467002061984975e-07,
+        "vacuum_only_momentum_times_c_J": 0.0,
+        "minimum_material_energy_DEC_necessary_J": 1.3001257732443655e-06
+      },
+      "y": {
+        "casimir_integrated_stress_J": {
+          "x": 4.333752577481218e-07,
+          "y": 4.333752577481218e-07,
+          "z": -1.3001257732443655e-06
+        },
+        "required_material_stress_J": {
+          "x": -4.333752577481218e-07,
+          "y": -4.333752577481218e-07,
+          "z": 1.3001257732443655e-06
+        },
+        "rest_energy_J": 9.566624742251878e-06,
+        "energy_J": 1.1958280927814848e-05,
+        "momentum_times_c_J": 7.174968556688909e-06,
+        "expected_energy_J": 1.1958280927814848e-05,
+        "expected_momentum_times_c_J": 7.174968556688909e-06,
+        "vacuum_only_energy_J": -3.467002061984975e-07,
+        "vacuum_only_momentum_times_c_J": 0.0,
+        "minimum_material_energy_DEC_necessary_J": 1.3001257732443655e-06
+      },
+      "z": {
+        "casimir_integrated_stress_J": {
+          "x": 4.333752577481218e-07,
+          "y": 4.333752577481218e-07,
+          "z": -1.3001257732443655e-06
+        },
+        "required_material_stress_J": {
+          "x": -4.333752577481218e-07,
+          "y": -4.333752577481218e-07,
+          "z": 1.3001257732443655e-06
+        },
+        "rest_energy_J": 9.566624742251878e-06,
+        "energy_J": 1.195828092781485e-05,
+        "momentum_times_c_J": 7.1749685566889095e-06,
+        "expected_energy_J": 1.1958280927814848e-05,
+        "expected_momentum_times_c_J": 7.174968556688909e-06,
+        "vacuum_only_energy_J": -1.1267756701451166e-06,
+        "vacuum_only_momentum_times_c_J": -1.3001257732443655e-06,
+        "minimum_material_energy_DEC_necessary_J": 1.3001257732443655e-06
+      }
+    }
+  },
+  "ssh": {
+    "lattice_period_m": 4e-10,
+    "branch": "upper",
+    "band": [
+      {
+        "t1_eV": 1,
+        "t2_eV": 2,
+        "ka": 0,
+        "winding": 1,
+        "energy_eV": 3.0,
+        "velocity_m_s": -0.0,
+        "inverse_mass_kg_inv": -1.5366918755907967e+30,
+        "effective_mass_over_electron_mass": -0.7143716458066096
+      },
+      {
+        "t1_eV": 1,
+        "t2_eV": 2,
+        "ka": 1.5707963267948966,
+        "winding": 1,
+        "energy_eV": 2.2360679774997902,
+        "velocity_m_s": -543549.6463134761,
+        "inverse_mass_kg_inv": -8.246753986302408e+29,
+        "effective_mass_over_electron_mass": -1.3311529676849851
+      },
+      {
+        "t1_eV": 1,
+        "t2_eV": 2,
+        "ka": 3.141592653589793,
+        "winding": 1,
+        "energy_eV": 1.0,
+        "velocity_m_s": -1.4884528136746624e-10,
+        "inverse_mass_kg_inv": 4.6100756267723903e+30,
+        "effective_mass_over_electron_mass": 0.23812388193553652
+      },
+      {
+        "t1_eV": 2,
+        "t2_eV": 1,
+        "ka": 0,
+        "winding": 0,
+        "energy_eV": 3.0,
+        "velocity_m_s": -0.0,
+        "inverse_mass_kg_inv": -1.5366918755907967e+30,
+        "effective_mass_over_electron_mass": -0.7143716458066096
+      },
+      {
+        "t1_eV": 2,
+        "t2_eV": 1,
+        "ka": 1.5707963267948966,
+        "winding": 0,
+        "energy_eV": 2.2360679774997902,
+        "velocity_m_s": -543549.6463134761,
+        "inverse_mass_kg_inv": -8.246753986302408e+29,
+        "effective_mass_over_electron_mass": -1.3311529676849851
+      },
+      {
+        "t1_eV": 2,
+        "t2_eV": 1,
+        "ka": 3.141592653589793,
+        "winding": 0,
+        "energy_eV": 1.0,
+        "velocity_m_s": -1.4884528136746624e-10,
+        "inverse_mass_kg_inv": 4.6100756267723903e+30,
+        "effective_mass_over_electron_mass": 0.23812388193553652
+      }
+    ],
+    "rest_mass_change_1eV_kg": 1.7826619216278975e-36
+  }
+}

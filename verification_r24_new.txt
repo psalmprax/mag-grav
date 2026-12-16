@@ -1,0 +1,24 @@
+test_boost_covariance_of_scattering (r24_enclosure.EnclosureTests.test_boost_covariance_of_scattering) ... ok
+test_contact_rejected (r24_enclosure.EnclosureTests.test_contact_rejected) ... ok
+test_empty (r24_enclosure.EnclosureTests.test_empty) ... ok
+test_endpoint_hit (r24_enclosure.EnclosureTests.test_endpoint_hit) ... ok
+test_event_budget (r24_enclosure.EnclosureTests.test_event_budget) ... ok
+test_initial_boundary_impact (r24_enclosure.EnclosureTests.test_initial_boundary_impact) ... ok
+test_invalid (r24_enclosure.EnclosureTests.test_invalid) ... ok
+test_inverse (r24_enclosure.EnclosureTests.test_inverse) ... ok
+test_many_bounces (r24_enclosure.EnclosureTests.test_many_bounces) ... ok
+test_moving_reflection (r24_enclosure.EnclosureTests.test_moving_reflection) ... ok
+test_multiple (r24_enclosure.EnclosureTests.test_multiple) ... ok
+test_opposite_simultaneous (r24_enclosure.EnclosureTests.test_opposite_simultaneous) ... ok
+test_recoil (r24_enclosure.EnclosureTests.test_recoil) ... ok
+test_rest_reflection (r24_enclosure.EnclosureTests.test_rest_reflection) ... ok
+test_restart (r24_enclosure.EnclosureTests.test_restart) ... ok
+test_same_wall_simultaneous_rejected (r24_enclosure.EnclosureTests.test_same_wall_simultaneous_rejected) ... ok
+test_simultaneous_endpoint (r24_enclosure.EnclosureTests.test_simultaneous_endpoint) ... ok
+test_translation (r24_enclosure.EnclosureTests.test_translation) ... ok
+test_zero_total_momentum (r24_enclosure.EnclosureTests.test_zero_total_momentum) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.002s
+
+OK

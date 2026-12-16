@@ -1,0 +1,278 @@
+{
+  "scope": "constant-background geometry and linear prescribed-source models; normalized units",
+  "static": [
+    {
+      "k": 0,
+      "cross": 0.8888888888888888,
+      "direct": 0.8888888888888888,
+      "cauchy_bound": 1.1111111111111112,
+      "mode_weights": [
+        1.0,
+        -1.0
+      ]
+    },
+    {
+      "k": 0.5,
+      "cross": 0.6918918918918919,
+      "direct": 0.6918918918918919,
+      "cauchy_bound": 0.9081081081081082,
+      "mode_weights": [
+        1.0,
+        -1.0
+      ]
+    },
+    {
+      "k": 1,
+      "cross": 0.4,
+      "direct": 0.4,
+      "cauchy_bound": 0.6,
+      "mode_weights": [
+        1.0,
+        -1.0
+      ]
+    },
+    {
+      "k": 2,
+      "cross": 0.12307692307692308,
+      "direct": 0.12307692307692308,
+      "cauchy_bound": 0.27692307692307694,
+      "mode_weights": [
+        1.0,
+        -1.0
+      ]
+    },
+    {
+      "k": 5,
+      "cross": 0.009049773755656111,
+      "direct": 0.009049773755656111,
+      "cauchy_bound": 0.06787330316742082,
+      "mode_weights": [
+        1.0,
+        -1.0
+      ]
+    },
+    {
+      "k": 10,
+      "cross": 0.000726678172404396,
+      "direct": 0.000726678172404396,
+      "cauchy_bound": 0.019075302025615408,
+      "mode_weights": [
+        1.0,
+        -1.0
+      ]
+    },
+    {
+      "k": 100,
+      "cross": 7.992007273446887e-08,
+      "direct": 7.992007273446887e-08,
+      "cauchy_bound": 0.00019990008192706556,
+      "mode_weights": [
+        1.0,
+        -1.0
+      ]
+    }
+  ],
+  "radial": [
+    {
+      "r": 0.01,
+      "response": 0.15600606413962245
+    },
+    {
+      "r": 0.1,
+      "response": 0.1305223301044634
+    },
+    {
+      "r": 1,
+      "response": 0.025312986745759738
+    },
+    {
+      "r": 2,
+      "response": 0.005286193410058097
+    },
+    {
+      "r": 5,
+      "response": 0.00010723288853292433
+    }
+  ],
+  "driven": [
+    {
+      "t": 1.0,
+      "probe": 0.2294486420953751,
+      "energy": 0.4931950776495848,
+      "energy_amplitude_bound": 1.0468949619916612,
+      "coordinates": [
+        0.42073549240394825,
+        -0.19128685030857315
+      ],
+      "velocity": [
+        0.6908866453380181,
+        0.052263870078536834
+      ],
+      "work": 0.49319507764954906,
+      "energy_work_error": 3.574918139293004e-14,
+      "state_error": 2.6487839699385063e-13
+    },
+    {
+      "t": 5.0,
+      "probe": -2.527729448948102,
+      "energy": 3.0426169001811973,
+      "energy_amplitude_bound": 2.600263619191629,
+      "coordinates": [
+        -2.397310686657846,
+        -0.13041876229025595
+      ],
+      "velocity": [
+        0.22969332632649636,
+        -0.36372347439181113
+      ],
+      "work": 3.042616900181218,
+      "energy_work_error": 2.0872192862952943e-14,
+      "state_error": 1.490751966315429e-12
+    },
+    {
+      "t": 10.0,
+      "probe": -2.5959401820763444,
+      "energy": 13.793309027322813,
+      "energy_amplitude_bound": 5.536406581754553,
+      "coordinates": [
+        -2.720105554446849,
+        0.12416537237050455
+      ],
+      "velocity": [
+        -4.4673682008269475,
+        0.3025092201736519
+      ],
+      "work": 13.793309027321465,
+      "energy_work_error": 1.3482548411047901e-12,
+      "state_error": 1.386488146515319e-12
+    },
+    {
+      "t": 20.0,
+      "probe": 8.959390626997708,
+      "energy": 52.12319956095986,
+      "energy_amplitude_bound": 10.76240365149387,
+      "coordinates": [
+        9.129452507276277,
+        -0.17006188027856856
+      ],
+      "velocity": [
+        4.537293243497734,
+        0.22842213925428478
+      ],
+      "work": 52.12319956095915,
+      "energy_work_error": 7.105427357601002e-13,
+      "state_error": 8.218592473241415e-12
+    },
+    {
+      "t": 40.0,
+      "probe": 15.08740308860933,
+      "energy": 195.2619627599003,
+      "energy_amplitude_bound": 20.83063783948486,
+      "coordinates": [
+        14.902263209586977,
+        0.18513987902235296
+      ],
+      "velocity": [
+        -12.966204652805564,
+        -0.12459004901969925
+      ],
+      "work": 195.26196275990353,
+      "energy_work_error": 3.211653165635653e-12,
+      "state_error": 1.4839796058652155e-11
+    }
+  ],
+  "metrics": [
+    {
+      "D": -0.5,
+      "gap": 1.5,
+      "nested": false,
+      "matter_speed": 1.224744871391589
+    },
+    {
+      "D": 0,
+      "gap": 1.0,
+      "nested": true,
+      "matter_speed": 1.0
+    },
+    {
+      "D": 0.5,
+      "gap": 0.5,
+      "nested": true,
+      "matter_speed": 0.7071067811865476
+    },
+    {
+      "D": 0.9,
+      "gap": 0.09999999999999998,
+      "nested": true,
+      "matter_speed": 0.3162277660168379
+    },
+    {
+      "D": 0.99,
+      "gap": 0.010000000000000009,
+      "nested": true,
+      "matter_speed": 0.10000000000000005
+    },
+    {
+      "D": 1.0,
+      "rejected": "degenerate, non-Lorentzian, or ill-conditioned metric"
+    },
+    {
+      "D": 1.1,
+      "rejected": "degenerate, non-Lorentzian, or ill-conditioned metric"
+    }
+  ],
+  "medium": [
+    {
+      "D": -0.5,
+      "speed_squared": [
+        2.5,
+        2.0,
+        1.75
+      ],
+      "subluminal": false
+    },
+    {
+      "D": 0,
+      "speed_squared": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "subluminal": true
+    },
+    {
+      "D": 0.5,
+      "speed_squared": [
+        0.5,
+        0.6666666666666666,
+        0.75
+      ],
+      "subluminal": true
+    },
+    {
+      "D": 1,
+      "speed_squared": [
+        0.25,
+        0.5,
+        0.625
+      ],
+      "subluminal": true
+    },
+    {
+      "D": 1.9,
+      "speed_squared": [
+        0.017241379310344845,
+        0.3448275862068966,
+        0.5086206896551725
+      ],
+      "subluminal": true
+    },
+    {
+      "D": 2,
+      "rejected": "ghost or nonpositive gradient coefficient"
+    }
+  ],
+  "symbolic": {
+    "rank_one_inverse": "0"
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "Al": {
+    "0": {
+      "critical_field_T": 0.01,
+      "condensation_free_energy_J_m3": 39.78873577822725,
+      "superconducting_minus_normal_G_J_m3": -39.78873577822725,
+      "state": "superconducting",
+      "weak_coupling_zero_T_gap_meV": 0.18241171049308916
+    },
+    "0.6": {
+      "critical_field_T": 0.0075,
+      "condensation_free_energy_J_m3": 22.381163875252827,
+      "superconducting_minus_normal_G_J_m3": -22.381163875252827,
+      "state": "superconducting",
+      "weak_coupling_zero_T_gap_meV": 0.18241171049308916
+    },
+    "0.9": {
+      "critical_field_T": 0.004375,
+      "condensation_free_energy_J_m3": 7.615812707551311,
+      "superconducting_minus_normal_G_J_m3": -7.615812707551311,
+      "state": "superconducting",
+      "weak_coupling_zero_T_gap_meV": 0.18241171049308916
+    },
+    "1.2": {
+      "critical_field_T": 0.0,
+      "condensation_free_energy_J_m3": 0.0,
+      "superconducting_minus_normal_G_J_m3": null,
+      "state": "normal",
+      "weak_coupling_zero_T_gap_meV": 0.18241171049308916
+    },
+    "300": {
+      "critical_field_T": 0.0,
+      "condensation_free_energy_J_m3": 0.0,
+      "superconducting_minus_normal_G_J_m3": null,
+      "state": "normal",
+      "weak_coupling_zero_T_gap_meV": 0.18241171049308916
+    }
+  },
+  "BFO": {
+    "001": {
+      "0": {
+        "global_minima": [
+          {
+            "polarization_C_m2": -0.8011320645824846,
+            "energy_J_m3": -126467694.85680425,
+            "curvature": 1774104843.779962,
+            "stationarity_residual": 2.9802322387695312e-08
+          },
+          {
+            "polarization_C_m2": 0.8011320645824846,
+            "energy_J_m3": -126467694.85680425,
+            "curvature": 1774104843.779962,
+            "stationarity_residual": -2.9802322387695312e-08
+          }
+        ],
+        "stationary": [
+          {
+            "polarization_C_m2": -0.8011320645824844,
+            "energy_J_m3": -126467694.85680424,
+            "curvature": 1774104843.7799602,
+            "stationarity_residual": 3.8743019104003906e-07
+          },
+          {
+            "polarization_C_m2": 0.8011320645824848,
+            "energy_J_m3": -126467694.85680427,
+            "curvature": 1774104843.7799625,
+            "stationarity_residual": 2.2351741790771484e-07
+          },
+          {
+            "polarization_C_m2": 0.0,
+            "energy_J_m3": -0.0,
+            "curvature": -738760000.0,
+            "stationarity_residual": 0.0
+          }
+        ],
+        "axis": "001"
+      },
+      "10000000.0": {
+        "global_minima": [
+          {
+            "polarization_C_m2": 0.8066974747995471,
+            "energy_J_m3": -134506960.0379722,
+            "curvature": 1819621202.7379847,
+            "stationarity_residual": 5.960464477539063e-08
+          }
+        ],
+        "stationary": [
+          {
+            "polarization_C_m2": 0.8066974747995471,
+            "energy_J_m3": -134506960.0379722,
+            "curvature": 1819621202.7379847,
+            "stationarity_residual": 5.960464477539063e-08
+          },
+          {
+            "polarization_C_m2": -0.795421078178377,
+            "energy_J_m3": -118484803.89250264,
+            "curvature": 1728021979.8705275,
+            "stationarity_residual": 7.599592208862305e-07
+          },
+          {
+            "polarization_C_m2": -0.01353928681576403,
+            "energy_J_m3": 67688.70455883992,
+            "curvature": -738253997.600446,
+            "stationarity_residual": -1.862645149230957e-09
+          }
+        ],
+        "axis": "001"
+      },
+      "-10000000.0": {
+        "global_minima": [
+          {
+            "polarization_C_m2": -0.8066974747995471,
+            "energy_J_m3": -134506960.0379722,
+            "curvature": 1819621202.7379847,
+            "stationarity_residual": -5.960464477539063e-08
+          }
+        ],
+        "stationary": [
+          {
+            "polarization_C_m2": -0.8066974747995471,
+            "energy_J_m3": -134506960.0379722,
+            "curvature": 1819621202.7379847,
+            "stationarity_residual": -5.960464477539063e-08
+          },
+          {
+            "polarization_C_m2": 0.795421078178377,
+            "energy_J_m3": -118484803.89250264,
+            "curvature": 1728021979.8705275,
+            "stationarity_residual": -7.599592208862305e-07
+          },
+          {
+            "polarization_C_m2": 0.01353928681576403,
+            "energy_J_m3": 67688.70455883992,
+            "curvature": -738253997.600446,
+            "stationarity_residual": 1.862645149230957e-09
+          }
+        ],
+        "axis": "001"
+      }
+    },
+    "111": {
+      "0": {
+        "global_minima": [
+          {
+            "polarization_C_m2": -1.012940796361837,
+            "energy_J_m3": -189501400.3994304,
+            "curvature": 1477529358.0148196,
+            "stationarity_residual": 1.3405860954662785e-07
+          },
+          {
+            "polarization_C_m2": 1.012940796361837,
+            "energy_J_m3": -189501400.3994304,
+            "curvature": 1477529358.0148196,
+            "stationarity_residual": -1.3405860954662785e-07
+          }
+        ],
+        "stationary": [
+          {
+            "polarization_C_m2": -1.0129407963618386,
+            "energy_J_m3": -189501400.39943033,
+            "curvature": 1477529358.0148263,
+            "stationarity_residual": -2.250163561257068e-06
+          },
+          {
+            "polarization_C_m2": 1.0129407963618378,
+            "energy_J_m3": -189501400.3994304,
+            "curvature": 1477529358.0148225,
+            "stationarity_residual": 8.196311682695523e-07
+          },
+          {
+            "polarization_C_m2": 0.0,
+            "energy_J_m3": -0.0,
+            "curvature": -738760000.0,
+            "stationarity_residual": 0.0
+          }
+        ],
+        "axis": "111"
+      },
+      "10000000.0": {
+        "global_minima": [
+          {
+            "polarization_C_m2": 1.0196422015152284,
+            "energy_J_m3": -199664425.49904042,
+            "curvature": 1506951693.594142,
+            "stationarity_residual": 2.3096799850463867e-07
+          }
+        ],
+        "stationary": [
+          {
+            "polarization_C_m2": 1.0196422015152296,
+            "energy_J_m3": -199664425.49904048,
+            "curvature": 1506951693.5941467,
+            "stationarity_residual": 1.780688762664795e-06
+          },
+          {
+            "polarization_C_m2": -1.0061036729283037,
+            "energy_J_m3": -179406061.89534557,
+            "curvature": 1447711107.2268982,
+            "stationarity_residual": -2.2724270820617676e-07
+          },
+          {
+            "polarization_C_m2": -0.013538614319177866,
+            "energy_J_m3": 67687.0241864757,
+            "curvature": -738364084.7914572,
+            "stationarity_residual": 1.862645149230957e-09
+          }
+        ],
+        "axis": "111"
+      },
+      "-10000000.0": {
+        "global_minima": [
+          {
+            "polarization_C_m2": -1.0196422015152284,
+            "energy_J_m3": -199664425.49904042,
+            "curvature": 1506951693.594142,
+            "stationarity_residual": -2.3096799850463867e-07
+          }
+        ],
+        "stationary": [
+          {
+            "polarization_C_m2": -1.0196422015152296,
+            "energy_J_m3": -199664425.49904048,
+            "curvature": 1506951693.5941467,
+            "stationarity_residual": -1.780688762664795e-06
+          },
+          {
+            "polarization_C_m2": 1.0061036729283037,
+            "energy_J_m3": -179406061.89534557,
+            "curvature": 1447711107.2268982,
+            "stationarity_residual": 2.2724270820617676e-07
+          },
+          {
+            "polarization_C_m2": 0.013538614319177866,
+            "energy_J_m3": 67687.0241864757,
+            "curvature": -738364084.7914572,
+            "stationarity_residual": -1.862645149230957e-09
+          }
+        ],
+        "axis": "111"
+      }
+    }
+  },
+  "electrovac": {
+    "RN_local_equations": true,
+    "Melvin_local_equations": true,
+    "domain_certified": false
+  },
+  "Melvin_scale_example": {
+    "B_T": 10,
+    "r_m": 2,
+    "Lambda_minus_1": 8.262717640788985e-36,
+    "note": "Ideal infinite cylindrical solution; local metric factor, not lift or realizable vehicle source."
+  }
+}

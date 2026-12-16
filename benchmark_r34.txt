@@ -1,0 +1,14 @@
+{
+  "continuum_q_threshold": 0.39031764886983855,
+  "independent_continuum": {
+    "q": 0.7847086828080612,
+    "surface": 1.1819841637716495,
+    "center": 2.250191742722196,
+    "boundary_residual": 4.440892098500626e-16,
+    "max_rms_residual": 9.996081594471572e-11,
+    "nodes": 1360
+  },
+  "grid_order": 2.002425251716633,
+  "relative_continuum_discrepancy": 8.474577980553165e-06,
+  "zero_seed_harmonic_error": 1.970645868709653e-15
+}

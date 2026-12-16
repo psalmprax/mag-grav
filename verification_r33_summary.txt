@@ -1,0 +1,6 @@
+R3.3 verification — separate completed runs
+Baseline: 663 tests in 150.400 s, OK, exit 0 (started before new modules were added).
+New modules: 26 tests in 0.136 s, OK, exit 0.
+Total: 689 distinct passing tests across both runs. No completed combined R3.3 run.
+R3.2 zip CRC passed. All 84 inherited Python sources byte-identical to archive.
+Single execution platform; no laboratory or cross-platform verification.

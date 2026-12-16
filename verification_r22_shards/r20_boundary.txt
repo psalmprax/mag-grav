@@ -1,0 +1,23 @@
+test_background_momentum_refinement (r20_boundary.Tests.test_background_momentum_refinement) ... ok
+test_constant_background_no_force (r20_boundary.Tests.test_constant_background_no_force) ... ok
+test_coupled_cut (r20_boundary.Tests.test_coupled_cut) ... ok
+test_decoupled (r20_boundary.Tests.test_decoupled) ... ok
+test_energy_derivative (r20_boundary.Tests.test_energy_derivative) ... ok
+test_exact_local_power (r20_boundary.Tests.test_exact_local_power) ... ok
+test_invalid (r20_boundary.Tests.test_invalid) ... ok
+test_invalid_cut (r20_boundary.Tests.test_invalid_cut) ... ok
+test_left_right_symmetry (r20_boundary.Tests.test_left_right_symmetry) ... ok
+test_material_cut (r20_boundary.Tests.test_material_cut) ... ok
+test_outgoing_momentum_refinement (r20_boundary.Tests.test_outgoing_momentum_refinement) ... ok
+test_ports (r20_boundary.Tests.test_ports) ... ok
+test_positive (r20_boundary.Tests.test_positive) ... ok
+test_refinement (r20_boundary.Tests.test_refinement) ... ok
+test_reflecting (r20_boundary.Tests.test_reflecting) ... ok
+test_scalar_port (r20_boundary.Tests.test_scalar_port) ... ok
+test_two_polarizations (r20_boundary.Tests.test_two_polarizations) ... ok
+test_vacuum (r20_boundary.Tests.test_vacuum) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 13.699s
+
+OK

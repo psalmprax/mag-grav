@@ -1,0 +1,20 @@
+test_boundary_velocity (r27_radiation_rod.TestLoadedRod.test_boundary_velocity) ... ok
+test_causal_front (r27_radiation_rod.TestLoadedRod.test_causal_front) ... ok
+test_center (r27_radiation_rod.TestLoadedRod.test_center) ... ok
+test_conservation (r27_radiation_rod.TestLoadedRod.test_conservation) ... ok
+test_dominant_energy (r27_radiation_rod.TestLoadedRod.test_dominant_energy) ... ok
+test_final_pulse (r27_radiation_rod.TestLoadedRod.test_final_pulse) ... ok
+test_initial_energy (r27_radiation_rod.TestLoadedRod.test_initial_energy) ... ok
+test_interface (r27_radiation_rod.TestLoadedRod.test_interface) ... ok
+test_invalid (r27_radiation_rod.TestLoadedRod.test_invalid) ... ok
+test_local_convergence (r27_radiation_rod.TestLoadedRod.test_local_convergence) ... ok
+test_pressure (r27_radiation_rod.TestLoadedRod.test_pressure) ... ok
+test_primitive (r27_radiation_rod.TestLoadedRod.test_primitive) ... ok
+test_symbolic_bulk (r27_radiation_rod.TestLoadedRod.test_symbolic_bulk) ... ok
+test_symbolic_jump (r27_radiation_rod.TestLoadedRod.test_symbolic_jump) ... ok
+test_vacuum (r27_radiation_rod.TestLoadedRod.test_vacuum) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.594s
+
+OK

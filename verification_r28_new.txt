@@ -1,0 +1,23 @@
+test_causal_arrival (r28_reflections.TestReflectingRod.test_causal_arrival) ... ok
+test_conservation (r28_reflections.TestReflectingRod.test_conservation) ... ok
+test_dominant_energy_and_order (r28_reflections.TestReflectingRod.test_dominant_energy_and_order) ... ok
+test_independent_material_quadrature (r28_reflections.TestReflectingRod.test_independent_material_quadrature) ... ok
+test_invalid (r28_reflections.TestReflectingRod.test_invalid) ... ok
+test_jacobian (r28_reflections.TestReflectingRod.test_jacobian) ... ok
+test_left_traction (r28_reflections.TestReflectingRod.test_left_traction) ... ok
+test_loaded_left (r28_reflections.TestReflectingRod.test_loaded_left) ... ok
+test_nondefault_pulses (r28_reflections.TestReflectingRod.test_nondefault_pulses) ... ok
+test_null_map_increments (r28_reflections.TestReflectingRod.test_null_map_increments) ... ok
+test_periodic_translation (r28_reflections.TestReflectingRod.test_periodic_translation) ... ok
+test_pre_reflection (r28_reflections.TestReflectingRod.test_pre_reflection) ... ok
+test_primitive (r28_reflections.TestReflectingRod.test_primitive) ... ok
+test_right_traction (r28_reflections.TestReflectingRod.test_right_traction) ... ok
+test_rod_conservation (r28_reflections.TestReflectingRod.test_rod_conservation) ... ok
+test_symbolic_free_boundary (r28_reflections.TestReflectingRod.test_symbolic_free_boundary) ... ok
+test_symbolic_two_way_bulk (r28_reflections.TestReflectingRod.test_symbolic_two_way_bulk) ... ok
+test_vacuum (r28_reflections.TestReflectingRod.test_vacuum) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.081s
+
+OK

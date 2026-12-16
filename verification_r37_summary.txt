@@ -1,0 +1,4 @@
+R3.6 baseline: 740 tests, exit 0 (45.229 s).
+R3.7 targeted: 31 tests, exit 0 (see logs).
+771 distinct passing tests across separate runs. No single combined rerun claimed.
+Inherited Python source files unchanged: 93/93.

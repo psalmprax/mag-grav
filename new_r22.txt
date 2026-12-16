@@ -1,0 +1,20 @@
+test_alias_guard (r22_deform.Tests.test_alias_guard) ... ok
+test_canonical_gradients (r22_deform.Tests.test_canonical_gradients) ... ok
+test_energy (r22_deform.Tests.test_energy) ... ok
+test_force (r22_deform.Tests.test_force) ... ok
+test_free_translation (r22_deform.Tests.test_free_translation) ... ok
+test_hamiltonian_derivative (r22_deform.Tests.test_hamiltonian_derivative) ... ok
+test_independent_shift_force (r22_deform.Tests.test_independent_shift_force) ... ok
+test_invalid (r22_deform.Tests.test_invalid) ... ok
+test_oscillator (r22_deform.Tests.test_oscillator) ... ok
+test_polarization (r22_deform.Tests.test_polarization) ... ok
+test_recoil (r22_deform.Tests.test_recoil) ... ok
+test_shape_driven (r22_deform.Tests.test_shape_driven) ... ok
+test_shape_force_gradient (r22_deform.Tests.test_shape_force_gradient) ... ok
+test_small_velocity (r22_deform.Tests.test_small_velocity) ... ok
+test_vacuum (r22_deform.Tests.test_vacuum) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 3.943s
+
+OK
