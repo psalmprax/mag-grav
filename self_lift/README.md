@@ -46,3 +46,6 @@ A constant 89% passive gravitational charge reduction leaves a downward force of
 - SL10 experimental verification: existing metrology retained; calibrated link and physical evidence open.
 
 Next: replace the assumed interaction with a reciprocity-consistent field/matter action; model finite internal energy and three-dimensional stability; derive scoped observational constraints. No workstream or scientific blocker is closed. Run `python -m unittest self_lift.test_model -v` or the unified regression runner.
+
+## R4.3 extension
+See [autonomous reciprocal benchmark](R43_AUTONOMOUS.md) for two-body momentum, finite internal coordinate dynamics, and radial-shell confinement. The R4.2 limitations above describe that historical benchmark.

@@ -63,3 +63,6 @@ TR09/A02: constant-coefficient disformal metric signature/inverse and nested-con
 
 ## R4.2 — SELF-LIFT primary research objective
 See [SELF-LIFT requirements and inverse radial equilibrium benchmark](self_lift/README.md). Self-contained controllable levitation is the primary target; weight reduction, internal effective inertia and local field changes alone do not qualify. SL01–SL10 opened. Inverse radial force balance and internal-state Hessian checks implemented; physical source, state switching, closed onboard energy accounting, full 3D stability and experimental validation remain open. B01–B04 unchanged.
+
+## R4.3 — autonomous reciprocal screen
+SL08/SL09: dynamic internal state and finite bias compliance; 3D relative translation with analytic center-of-mass motion; energy barrier confinement and independent integrator verification. Central symmetry leaves two angular zero modes. No physical energy reservoir, state switching or causal source law is implemented. See [R4.3](self_lift/R43_AUTONOMOUS.md). All SL workstreams and B01–B04 remain open.

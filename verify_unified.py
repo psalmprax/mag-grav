@@ -22,7 +22,7 @@ def main():
     if not unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful():
         return 1
     print("=== SELF-LIFT inverse benchmark ===", flush=True)
-    subprocess.run([sys.executable, "-m", "unittest", "self_lift.test_model", "-v"],
+    subprocess.run([sys.executable, "-m", "unittest", "self_lift.test_model", "self_lift.test_autonomous", "-v"],
                    cwd=ROOT, env=env, check=True)
     return 0
 
