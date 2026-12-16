@@ -59,6 +59,21 @@ class Certificate:
     ground_upper: F
     budget: F
     lower: F
+    ground_trial: tuple[F, ...] | None = None
+
+
+def _trial_energy(h, trial):
+    if not isinstance(trial, (tuple, list)) or len(trial) != len(h):
+        raise ValueError('trial vector must match the Hamiltonian dimension')
+    try:
+        v = tuple(rational(x) for x in trial)
+    except (ValueError, ZeroDivisionError) as exc:
+        raise ValueError('trial vector must contain exact rationals') from exc
+    norm_squared = sum(x*x for x in v)
+    if not norm_squared:
+        raise ValueError('trial vector must be nonzero')
+    return v, sum(v[i]*x*v[j] for i, row in enumerate(h)
+                  for j, x in enumerate(row)) / norm_squared
 
 
 def combined(h, q, lam):
@@ -74,29 +89,42 @@ def verify(h, q, budget, cert):
     try:
         lam, s, u, e, lower = map(rational, (cert.multiplier,
             cert.spectral_lower, cert.ground_upper, cert.budget, cert.lower))
+        diagonal_upper = min(row[i] for i, row in enumerate(h))
+        if cert.ground_trial is None:
+            ground_upper = diagonal_upper
+        else:
+            _, ground_upper = _trial_energy(h, cert.ground_trial)
+            if ground_upper >= diagonal_upper:
+                return False
     except (ValueError, TypeError, ZeroDivisionError):
         return False
-    # Minimum diagonal is a rigorous ground-energy upper bound.
-    return (lam >= 0 and e == budget and u == min(row[i] for i, row in enumerate(h))
+    return (lam >= 0 and e == budget and u == ground_upper
             and lower == s - lam*(u + e) and psd(shifted(combined(h, q, lam), s)))
 
 
-def lower_certificate(h, q, budget, multipliers=(0, F(1,4), F(1,2), 1, 2, 4), bits=24):
+def lower_certificate(h, q, budget, multipliers=(0, F(1,4), F(1,2), 1, 2, 4), bits=24,
+                      *, ground_trial=None):
     """For every density matrix with Tr(rho H) <= E0+budget, Tr(rho Q)>=lower.
 
     Search only improves tightness; every returned certificate is exact.
+    A nonzero rational trial vector can tighten the ground-energy upper bound.
     H and Q are fixed-field real symmetric matrices, not measured couplings.
     """
     h, q, budget = matrix(h), matrix(q), rational(budget)
     if len(h) != len(q) or budget < 0 or not 1 <= len(multipliers) <= 32:
         raise ValueError('invalid dimensions, budget or multiplier count')
     u = min(row[i] for i, row in enumerate(h))
+    witness = None
+    if ground_trial is not None:
+        trial, energy = _trial_energy(h, ground_trial)
+        if energy < u:
+            u, witness = energy, trial
     best = None
     for lam in map(rational, multipliers):
         if lam < 0:
             raise ValueError('nonnegative dual multiplier required')
         s, _ = spectral_bracket(combined(h, q, lam), bits)
-        c = Certificate(lam, s, u, budget, s-lam*(u+budget))
+        c = Certificate(lam, s, u, budget, s-lam*(u+budget), witness)
         if best is None or c.lower > best.lower:
             best = c
     if not verify(h, q, budget, best):

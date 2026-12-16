@@ -72,3 +72,42 @@ class TestCertifiedResponse(unittest.TestCase):
         with self.assertRaises(ValueError): lower_certificate(h,q,0,multipliers=(-1,))
         with self.assertRaises(ValueError): psd(((1,2),(0,1)))
         with self.assertRaises(ValueError): spectral_bracket(h,bits=0)
+
+    def test_trial_recovers_exact_rotated_bound(self):
+        h = ((1, -1), (-1, 1))
+        q = ((0, 1), (1, 0))
+        e = F(1, 4)
+        legacy = lower_certificate(h, q, e)
+        self.assertEqual(legacy.lower, -e)
+        c = lower_certificate(h, q, e, ground_trial=[1, 1])
+        self.assertTrue(verify(h, q, e, c))
+        self.assertEqual(c.lower, F(3, 4))
+        self.assertEqual(c.ground_upper, 0)
+        self.assertEqual(c.ground_trial, (1, 1))
+        lo, neg = charge_bounds(h, q, e, ground_trial=(1, 1))
+        self.assertEqual((lo.lower, -neg.lower), (F(3, 4), 1))
+        diagonal = lower_certificate(((0, 0), (0, 2)), ((1, 0), (0, -1)), e,
+                                     ground_trial=(1, 0))
+        self.assertEqual(diagonal.lower, c.lower)
+        self.assertIsNone(diagonal.ground_trial)
+
+    def test_trial_validation_and_tamper(self):
+        h = ((1, -1), (-1, 1))
+        q = ((0, 1), (1, 0))
+        e = F(1, 4)
+        c = lower_certificate(h, q, e, ground_trial=(1, 1))
+        for bad in ((0, 0), (1,), (1, 1, 1), (1., 1), (True, 1), "11", ("1/0", 1)):
+            with self.subTest(bad=bad):
+                self.assertFalse(verify(h, q, e, replace(c, ground_trial=bad)))
+                with self.assertRaises(ValueError):
+                    lower_certificate(h, q, e, ground_trial=bad)
+        # A non-eigenvector can still have a rigorous upper Rayleigh bound.
+        partial = lower_certificate(h, q, e, ground_trial=(2, 1))
+        self.assertEqual(partial.ground_upper, F(1, 5))
+        self.assertEqual(partial.lower, F(11, 20))
+        self.assertTrue(verify(h, q, e, partial))
+        self.assertFalse(verify(h, q, e, replace(c, ground_trial=None)))
+        self.assertFalse(verify(h, q, e, replace(c, ground_trial=(2, 1))))
+        self.assertFalse(verify(h, q, e, replace(c, ground_upper=-1, lower=F(7, 4))))
+        legacy = lower_certificate(h, q, e)
+        self.assertEqual(lower_certificate(h, q, e, ground_trial=(1, -1)), legacy)

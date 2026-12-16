@@ -55,3 +55,15 @@ See [canonical scalar exchange and finite sources](R44_FIELD_EXCHANGE.md). Stati
 
 ## R4.5 extension
 See [two-level material-response screen](R45_MATERIAL_RESPONSE.md) for a quantum spectral sign restriction, a necessary excitation-energy bound, closed rest-energy ledger and scoped MICROSCOPE reference. No physical scalar charge is inferred.
+
+## R4.6 extension
+
+The [exact finite-dimensional charge screen](certified_response.py) tests whether a
+specified abstract Hamiltonian and energy budget exclude reversal of the modeled
+charge. Its optional rational trial vector gives an independently replayable
+upper bound on ground energy. When it cannot improve on the diagonal bound, the
+screen keeps the diagonal fallback. For the rotated two-state example
+`H=((1,-1),(-1,1))`, `Q=I-H`, and budget `1/4`, the trial `(1,1)`
+improves the certified lower bound from −1/4 to the exact minimum +3/4.
+This rejects reversal only in that synthetic model; it does not measure a
+material coupling or test physical lift.
