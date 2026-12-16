@@ -1,0 +1,17 @@
+{
+  "schema": "force-replication-v1",
+  "run_ids": [
+    "A",
+    "B"
+  ],
+  "minimum_effect_uN": "1",
+  "control_acceptance_uN": "3/4",
+  "bound_by_run": {
+    "A": "1/4",
+    "B": "1/4"
+  },
+  "calibration_digest_by_run": {
+    "A": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "B": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  }
+}
