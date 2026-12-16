@@ -60,3 +60,6 @@ TR01/TR10: finite annular rotating dust plus prescribed static hoop tension yiel
 
 ## R4.1 — disformal, derivative and massive-mode response
 TR09/A02: constant-coefficient disformal metric signature/inverse and nested-cone screen; frozen-stress derivative kinetic principal-symbol screen; general positive kinetic/mass mixing (up to 16 modes), static/Yukawa response, finite-time exact driven resonance and independent work integral. Local cross-coupling cancellation need not imply finite-distance cancellation; driven response requires supplied energy. No actual gravitational interaction inferred. Still need fully dynamical coupled matter, finite reservoir, nonlinear saturation, spatially varying metric, experimental source/probe normalization and scoped tests. All workstreams open; B01–B04 unchanged.
+
+## R4.2 — SELF-LIFT primary research objective
+See [SELF-LIFT requirements and inverse radial equilibrium benchmark](self_lift/README.md). Self-contained controllable levitation is the primary target; weight reduction, internal effective inertia and local field changes alone do not qualify. SL01–SL10 opened. Inverse radial force balance and internal-state Hessian checks implemented; physical source, state switching, closed onboard energy accounting, full 3D stability and experimental validation remain open. B01–B04 unchanged.

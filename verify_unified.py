@@ -1,4 +1,4 @@
-"""Run both research suites; fail if either fails or metrology discovers no tests."""
+"""Run all research suites; fail on failures or absent metrology tests."""
 import os
 from pathlib import Path
 import subprocess
@@ -19,7 +19,12 @@ def main():
     suite = unittest.defaultTestLoader.discover(str(metrology), pattern="test_*.py")
     if not suite.countTestCases():
         raise RuntimeError("No metrology tests discovered")
-    return 0 if unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful() else 1
+    if not unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful():
+        return 1
+    print("=== SELF-LIFT inverse benchmark ===", flush=True)
+    subprocess.run([sys.executable, "-m", "unittest", "self_lift.test_model", "-v"],
+                   cwd=ROOT, env=env, check=True)
+    return 0
 
 
 if __name__ == "__main__":

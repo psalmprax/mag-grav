@@ -2,6 +2,10 @@
 
 This integration preserves the R4.1 mathematical and numerical research baseline and the bounded-force metrology implementation. All included measurement examples are synthetic. Neither component establishes gravity modification, inertial mass reduction, or reactionless propulsion.
 
+## Primary objective — SELF-LIFT
+
+[SELF-LIFT requirements and inverse-physics benchmark](self_lift/README.md): self-contained lift-off, stable hovering and safe return through onboard changes of physical state, without external manufactured equipment or expelled reaction mass. This is a research target, not a demonstrated technology.
+
 ## Research components
 
 - [R4.1 physics documentation](README_r41.md): covariant interactions, disformal screening, collective resonance and inherited simulation modules.
@@ -17,7 +21,7 @@ python -m pip install -r requirements.txt
 python verify_unified.py
 ```
 
-The unified runner executes the original physics regression runner and the metrology tests. Either suite failing causes a nonzero exit. Existing historical results and verification logs are preserved; they are not evidence of a physical breakthrough.
+The unified runner executes the original physics regression runner the metrology tests and the SELF-LIFT tests. Either suite failing causes a nonzero exit. Existing historical results and verification logs are preserved; they are not evidence of a physical breakthrough.
 
 ## Integration provenance
 
