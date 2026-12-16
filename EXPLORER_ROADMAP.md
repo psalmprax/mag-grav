@@ -66,3 +66,6 @@ See [SELF-LIFT requirements and inverse radial equilibrium benchmark](self_lift/
 
 ## R4.3 — autonomous reciprocal screen
 SL08/SL09: dynamic internal state and finite bias compliance; 3D relative translation with analytic center-of-mass motion; energy barrier confinement and independent integrator verification. Central symmetry leaves two angular zero modes. No physical energy reservoir, state switching or causal source law is implemented. See [R4.3](self_lift/R43_AUTONOMOUS.md). All SL workstreams and B01–B04 remain open.
+
+## R4.4 — canonical scalar exchange screen
+SL01/SL04/SL06/SL09: static positive field-energy functional with signed hypothetical shell charges, finite-size Yukawa kernel, self-energy and relaxed Hessian screen. Nine targeted tests including independent angular quadrature. Material realization, source geometry calibration, causality and switching energy remain open. See [R4.4](self_lift/R44_FIELD_EXCHANGE.md). B01–B04 unchanged.

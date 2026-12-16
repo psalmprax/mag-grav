@@ -49,3 +49,6 @@ Next: replace the assumed interaction with a reciprocity-consistent field/matter
 
 ## R4.3 extension
 See [autonomous reciprocal benchmark](R43_AUTONOMOUS.md) for two-body momentum, finite internal coordinate dynamics, and radial-shell confinement. The R4.2 limitations above describe that historical benchmark.
+
+## R4.4 extension
+See [canonical scalar exchange and finite sources](R44_FIELD_EXCHANGE.md). Static field/source self-energy and finite shell interactions are included. Signed material charge, physical switching and causal dynamics remain unverified.
