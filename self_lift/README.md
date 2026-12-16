@@ -52,3 +52,6 @@ See [autonomous reciprocal benchmark](R43_AUTONOMOUS.md) for two-body momentum, 
 
 ## R4.4 extension
 See [canonical scalar exchange and finite sources](R44_FIELD_EXCHANGE.md). Static field/source self-energy and finite shell interactions are included. Signed material charge, physical switching and causal dynamics remain unverified.
+
+## R4.5 extension
+See [two-level material-response screen](R45_MATERIAL_RESPONSE.md) for a quantum spectral sign restriction, a necessary excitation-energy bound, closed rest-energy ledger and scoped MICROSCOPE reference. No physical scalar charge is inferred.

@@ -69,3 +69,6 @@ SL08/SL09: dynamic internal state and finite bias compliance; 3D relative transl
 
 ## R4.4 — canonical scalar exchange screen
 SL01/SL04/SL06/SL09: static positive field-energy functional with signed hypothetical shell charges, finite-size Yukawa kernel, self-energy and relaxed Hessian screen. Nine targeted tests including independent angular quadrature. Material realization, source geometry calibration, causality and switching energy remain open. See [R4.4](self_lift/R44_FIELD_EXCHANGE.md). B01–B04 unchanged.
+
+## R4.5 — quantum material-response rejection screen
+SL01/SL02/SL06/SL09: two-level hypothetical charge operator spectrum and ground response; necessary excitation bound and exact closed rest-energy ledger; scoped MICROSCOPE evidence. 11 new locally passing tests. Actual material coupling, stratified Earth source, dynamical switching and empirical constraints remain open. See [R4.5](self_lift/R45_MATERIAL_RESPONSE.md). B01–B04 unchanged.
