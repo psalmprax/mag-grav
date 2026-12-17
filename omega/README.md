@@ -102,3 +102,7 @@ Research priority: covariant dynamics and scoped constraints, nonlinear material
 ## R15 extension
 
 [Density-specific models, mixed coupling discovery and mission budget](R15_DENSITY_COUPLING_BUDGET.md): certified spherical layer responses, cross-family hypothesis search and five-stage conditional energy accounting. No physical success.
+
+## R16 extension
+
+[Nonspherical density, mixed geometry-aware coupling and explicit actuator budget](R16_DENSITY_AUTHORITY.md): exact mass-preserving partitioning, conditional control authority and full-mass mission accounting. No physical success.
