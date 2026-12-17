@@ -2,13 +2,15 @@
 import {readFileSync} from 'node:fs';
 function experiment(mass,meta){
  const tail=s=>s.split(/^[-]{30,}\s*$/m).at(-1).trimEnd().split(/\r?\n/).filter(x=>x.trim());
- const md=new Map(tail(meta).map(l=>[l.slice(0,11).trim(),{inc:+l.slice(26,30),q:+l.slice(96,99)}]));
+ const md=new Map(tail(meta).map(l=>{const p=l.trim().split(/\s+/);return [p[0],{inc:+p[5],q:+p[17]}]}));
  const hash=s=>{let h=2166136261;for(const c of s){h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;}return h%10};
  const rows=tail(mass).map(l=>{const [id,D,r,v,e,gas,disk,bul]=l.trim().split(/\s+/);return {id,r:+r,v:+v,e:+e,gas:+gas,disk:+disk,bul:+bul}}); 
  if(rows.length!==3391||md.size!==175)throw Error(`unexpected source counts ${rows.length} ${md.size}`);
  const conv=1e6/3.0856775814913673e19/1e-10;
  const data=rows.filter(d=>{const m=md.get(d.id);return m&&m.inc>=30&&m.q<=2&&m.q>=1&&d.r>0&&d.v>0&&d.e>=0&&d.e/d.v<=.1}).map(d=>({...d,x:conv*(d.gas*Math.abs(d.gas)+.5*d.disk*Math.abs(d.disk)+.7*d.bul*Math.abs(d.bul))/d.r,y:Math.log10(conv*d.v*d.v/d.r),split:hash(d.id)<6?'train':hash(d.id)<8?'development':'test'})).filter(d=>d.x>0);
+ if(data.length<2000||new Set(data.map(d=>d.id)).size<100)throw Error('invalid filtered sample');
  const sets=Object.fromEntries(['train','development','test'].map(s=>[s,data.filter(d=>d.split===s)]));
+ if(Object.values(sets).some(v=>v.length<100||new Set(v.map(d=>d.id)).size<10))throw Error('empty or undersized split');
  function pred(m,x){
   if(m.family==='Newtonian')return x;
   if(m.family==='RAR')return x/(-Math.expm1(-Math.sqrt(x/m.a)));
