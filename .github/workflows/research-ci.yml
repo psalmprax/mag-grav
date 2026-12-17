@@ -39,3 +39,4 @@ jobs:
       - run: node omega/r24_spectral.mjs
       - run: node omega/r25_material_spectrum.mjs omega/r24_spectral_results.json
       - run: node omega/r26_spin_beat.mjs omega/r25_material_spectrum_results.json
+      - run: node omega/r27_low_loss.mjs omega/r26_spin_beat_results.json
