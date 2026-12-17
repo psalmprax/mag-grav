@@ -50,3 +50,7 @@ The reference equations above are derived for the stated approximations; citatio
 ## R0.2 extension
 
 [Coupled passive circuit arrays](R02_ARRAYS.md): fixed-power force optimisation, tuning and phase comparison. Synthetic external receiver only; natural-media enhancement remains open.
+
+## DCFA multilayer investigation
+
+[Multilayer experiment plan including elemental bismuth](DCFA_MULTILAYER.md): material comparison, diamagnetic analytical screen, controls and electrothermal modelling requirements. Documentation only.
