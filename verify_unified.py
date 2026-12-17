@@ -24,6 +24,9 @@ def main():
     print("=== SELF-LIFT inverse benchmark ===", flush=True)
     subprocess.run([sys.executable, "-m", "unittest", "self_lift.test_model", "self_lift.test_autonomous", "self_lift.test_field_exchange", "self_lift.test_material_response", "self_lift.test_certified_response", "self_lift.test_hermitian_response", "-v"],
                    cwd=ROOT, env=env, check=True)
+    print("=== EDFI reference models ===", flush=True)
+    subprocess.run([sys.executable, "-m", "unittest", "edfi.test_induction", "-v"],
+                   cwd=ROOT, env=env, check=True)
     return 0
 
 
