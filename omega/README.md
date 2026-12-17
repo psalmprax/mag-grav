@@ -90,3 +90,7 @@ Research priority: covariant dynamics and scoped constraints, nonlinear material
 ## R12 extension
 
 [Finite-source response and exact conditional feasibility](R12_FINITE_SOURCE.md): 3D reciprocal finite-source control, hypothetical activation-dependent Yukawa correction and exact uncertainty-constrained force gate. No physical success.
+
+## R13 extension
+
+[Certified source arithmetic and model-to-mission screening](R13_CERTIFIED_SOURCE.md): exact rational force enclosures, finite range comparison and reversible activation work accounting. No physical success.
