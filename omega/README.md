@@ -62,3 +62,7 @@ Research priority: covariant dynamics and scoped constraints, nonlinear material
 ## R5 extension
 
 [Finite forces, onboard integration and exact uncertain discovery](R5_INTEGRATION.md): independent force and torque sums, reservoir integration and bounded exact interval search. No physical success.
+
+## R6 extension
+
+[Bounded autonomous compositional discovery](R6_AUTONOMOUS.md): generated rational expression trees, exact held-out replay, reference equivalence and reciprocal potential construction. No physical success.
