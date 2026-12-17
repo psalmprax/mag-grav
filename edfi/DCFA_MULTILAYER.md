@@ -52,3 +52,7 @@ Next implementation: comparative material property and field/thermal numerical s
 ## R0.6 implementation
 
 [External electromagnetic pressure and real-power comparison](R06_EXTERNAL_FORCE.md): planar current sheet and conducting halfspace with bare-source control. No finite-vehicle or gravity claim.
+
+## R0.7 implementation
+
+[Dynamic multifunctional coupling engine](R07_DMCE.md): reciprocal linear transducers, harmonic response and transient energy ledger. Synthetic internal coupling, not external lift.
