@@ -40,3 +40,7 @@ Next implementation: comparative material property and field/thermal numerical s
 ## R0.3 implementation
 
 [Planar multilayer electromagnetic screen](R03_MULTILAYER.md): first linear diffusion, absorbed flux, areal mass and thermal resistance comparisons. No lift or safety certification.
+
+## R0.4 implementation
+
+[Mass/thickness matched layer search](R04_STACK_SEARCH.md): finite order and uncertainty-grid comparisons, without force or safety claims.
