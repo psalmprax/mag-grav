@@ -78,3 +78,7 @@ Research priority: covariant dynamics and scoped constraints, nonlinear material
 ## R9 extension
 
 [Scalar evolution, stress-energy and homogeneous gravity](R9_FIELD_DYNAMICS.md): discovery-to-evolution bridge, nonlinear periodic PDE, FLRW constraint control and uncertain curvature. No physical success.
+
+## R10 extension
+
+[3D dynamics, localized spherical constraints and force boundaries](R10_LOCALIZED.md): 3D nonlinear scalar evolution, stress-energy, localized time-symmetric Einstein-scalar initial data and complete-system Newtonian controls. No physical success.
