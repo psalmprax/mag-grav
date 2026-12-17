@@ -1,0 +1,208 @@
+{
+  "modes": [
+    "electric-like",
+    "magnetic-like",
+    "elastic-like",
+    "scalar-order-parameter"
+  ],
+  "library": [
+    {
+      "type": "bilinear",
+      "i": 0,
+      "j": 1
+    },
+    {
+      "type": "quartic",
+      "i": 0,
+      "j": 1
+    },
+    {
+      "type": "bilinear",
+      "i": 0,
+      "j": 2
+    },
+    {
+      "type": "quartic",
+      "i": 0,
+      "j": 2
+    },
+    {
+      "type": "bilinear",
+      "i": 0,
+      "j": 3
+    },
+    {
+      "type": "quartic",
+      "i": 0,
+      "j": 3
+    },
+    {
+      "type": "bilinear",
+      "i": 1,
+      "j": 2
+    },
+    {
+      "type": "quartic",
+      "i": 1,
+      "j": 2
+    },
+    {
+      "type": "bilinear",
+      "i": 1,
+      "j": 3
+    },
+    {
+      "type": "quartic",
+      "i": 1,
+      "j": 3
+    },
+    {
+      "type": "bilinear",
+      "i": 2,
+      "j": 3
+    },
+    {
+      "type": "quartic",
+      "i": 2,
+      "j": 3
+    }
+  ],
+  "generated": 625,
+  "admitted": 625,
+  "trainCount": 12,
+  "holdoutCount": 8,
+  "scalarObservations": 80,
+  "noiseBound": 0.0078125,
+  "trainingSurvivors": 1,
+  "heldoutSurvivors": 1,
+  "selected": [
+    {
+      "type": "bilinear",
+      "i": 0,
+      "j": 2,
+      "coefficient": -0.5
+    },
+    {
+      "type": "quartic",
+      "i": 1,
+      "j": 3,
+      "coefficient": 0.25
+    }
+  ],
+  "globalHessianLowerBound": 1.5,
+  "maxTrainingResidual": 0.0078125,
+  "maxHeldoutResidual": 0.0078125,
+  "nullSurvivors": 1,
+  "contradictionRejected": true,
+  "gradientError": 1.7389734097150722e-10,
+  "reciprocityError": 4.4408920985006255e-11,
+  "isolated": {
+    "dt": 0.005,
+    "steps": 2000,
+    "initial": 0.07170195312500001,
+    "final": 0.07170195312500001,
+    "work": 0,
+    "heat": 0,
+    "maxResidual": 1.6653345369377348e-16,
+    "maxChainError": 3.8299441743050444e-17,
+    "maxIterations": 4,
+    "finalQ": [
+      0.06158689069736436,
+      -0.007280078495796798,
+      0.020220992961368714,
+      -0.046292682604880446
+    ],
+    "finalP": [
+      -0.25515785536590435,
+      -0.17295326260361454,
+      -0.16661661285793145,
+      0.04199627322584989
+    ]
+  },
+  "driven": {
+    "dt": 0.005,
+    "steps": 2000,
+    "initial": 0.07170195312500001,
+    "final": 0.32196455149808323,
+    "work": 0.4579728724841919,
+    "heat": 0.2077102741111076,
+    "maxResidual": 1.3322676295501878e-15,
+    "maxChainError": 1.6609977282477928e-16,
+    "maxIterations": 5,
+    "finalQ": [
+      0.49136008187726976,
+      -0.000778894184096394,
+      0.2073302896868438,
+      -0.025820055546717617
+    ],
+    "finalP": [
+      -0.21390588779279804,
+      -0.09510760262432028,
+      -0.047899954927161245,
+      0.022130230281096896
+    ]
+  },
+  "refined": {
+    "dt": 0.0025,
+    "steps": 4000,
+    "initial": 0.07170195312500001,
+    "final": 0.32196929628399984,
+    "work": 0.4579801492834287,
+    "heat": 0.2077128061244287,
+    "maxResidual": 1.2212453270876722e-15,
+    "maxChainError": 1.6832238727837456e-16,
+    "maxIterations": 5,
+    "finalQ": [
+      0.4913628063869262,
+      -0.0007833394695803729,
+      0.20732623301043873,
+      -0.025818087840832952
+    ],
+    "finalP": [
+      -0.21392421665963832,
+      -0.09510642159050474,
+      -0.04791356016459559,
+      0.02213988355264452
+    ]
+  },
+  "finalStateRefinementDifference": 0.000018328866840278124,
+  "soft": [
+    {
+      "stiffness": 1,
+      "linearSusceptibility": 1,
+      "finiteResponse": 0.0009999990000030003,
+      "finiteSecantSusceptibility": 0.9999990000030003,
+      "linearPrediction": 0.001
+    },
+    {
+      "stiffness": 0.1,
+      "linearSusceptibility": 10,
+      "finiteResponse": 0.009990029880547285,
+      "finiteSecantSusceptibility": 9.990029880547285,
+      "linearPrediction": 0.01
+    },
+    {
+      "stiffness": 0.01,
+      "linearSusceptibility": 100,
+      "finiteResponse": 0.06823278038280195,
+      "finiteSecantSusceptibility": 68.23278038280195,
+      "linearPrediction": 0.1
+    },
+    {
+      "stiffness": 0.001,
+      "linearSusceptibility": 1000,
+      "finiteResponse": 0.09666794232332976,
+      "finiteSecantSusceptibility": 96.66794232332975,
+      "linearPrediction": 1
+    }
+  ],
+  "gravityGate": {
+    "missionMass": 100,
+    "activeMass": 1,
+    "target": 981,
+    "requiredBetaAtFullActivation": 100,
+    "gravitationalCoefficientIdentified": false,
+    "physicalSuccess": false
+  },
+  "physicalSuccess": false
+}
