@@ -44,3 +44,7 @@ Next implementation: comparative material property and field/thermal numerical s
 ## R0.4 implementation
 
 [Mass/thickness matched layer search](R04_STACK_SEARCH.md): finite order and uncertainty-grid comparisons, without force or safety claims.
+
+## R0.5 implementation
+
+[Aligned anisotropic passive material screen](R05_MATERIAL_SCREEN.md): graphite orientations, composite and ferrite proxies, AlN and bismuth ablation. Active material coupling deferred.

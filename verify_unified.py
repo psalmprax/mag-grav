@@ -25,7 +25,7 @@ def main():
     subprocess.run([sys.executable, "-m", "unittest", "self_lift.test_model", "self_lift.test_autonomous", "self_lift.test_field_exchange", "self_lift.test_material_response", "self_lift.test_certified_response", "self_lift.test_hermitian_response", "-v"],
                    cwd=ROOT, env=env, check=True)
     print("=== EDFI reference models ===", flush=True)
-    subprocess.run([sys.executable, "-m", "unittest", "edfi.test_induction", "edfi.test_arrays", "edfi.test_multilayer", "edfi.test_stack_search", "-v"],
+    subprocess.run([sys.executable, "-m", "unittest", "edfi.test_induction", "edfi.test_arrays", "edfi.test_multilayer", "edfi.test_stack_search", "edfi.test_material_screen", "-v"],
                    cwd=ROOT, env=env, check=True)
     return 0
 
