@@ -9,6 +9,7 @@ This integration preserves the R4.1 mathematical and numerical research baseline
 ## Research components
 
 - [R4.1 physics documentation](README_r41.md): covariant interactions, disformal screening, collective resonance and inherited simulation modules.
+- [Q-CERT quantum certification engine](self_lift/QUANTUM_ENGINE.md): R4.7 capabilities, API, use cases, limitations and roadmap.
 - [Bounded-force metrology](METROLOGY_README.md): exact contrasts, minimax certificates, reference transfer, paired uncertainty and replication checks.
 - [Research master](RESEARCH_MASTER.md) and [EXPLORER roadmap](EXPLORER_ROADMAP.md): inherited research scope, limitations and scientific blockers.
 
