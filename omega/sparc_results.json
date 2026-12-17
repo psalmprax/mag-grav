@@ -1,0 +1,102 @@
+{
+  "rawRows": 3391,
+  "rawGalaxies": 175,
+  "filteredRows": 0,
+  "filteredGalaxies": 0,
+  "split": {
+    "train": {
+      "rows": 0,
+      "galaxies": 0,
+      "ids": []
+    },
+    "development": {
+      "rows": 0,
+      "galaxies": 0,
+      "ids": []
+    },
+    "test": {
+      "rows": 0,
+      "galaxies": 0,
+      "ids": []
+    }
+  },
+  "candidates": 3844,
+  "metrics": [
+    {
+      "family": "Newtonian",
+      "train": null,
+      "development": null,
+      "test": null,
+      "testGalaxyBalanced": null
+    },
+    {
+      "family": "RAR",
+      "a": 0.03162277660168379,
+      "train": null,
+      "development": null,
+      "test": null,
+      "testGalaxyBalanced": null
+    },
+    {
+      "family": "MOND-simple",
+      "a": 0.03162277660168379,
+      "train": null,
+      "development": null,
+      "test": null,
+      "testGalaxyBalanced": null
+    },
+    {
+      "family": "additive",
+      "a": 0.03162277660168379,
+      "p": 0.25,
+      "train": null,
+      "development": null,
+      "test": null,
+      "testGalaxyBalanced": null
+    },
+    {
+      "family": "composed",
+      "a": 0.03162277660168379,
+      "p": 0.25,
+      "q": 0.25,
+      "train": null,
+      "development": null,
+      "test": null,
+      "testGalaxyBalanced": null
+    }
+  ],
+  "winner": {
+    "family": "additive",
+    "a": 0.03162277660168379,
+    "p": 0.25,
+    "train": null,
+    "development": null
+  },
+  "predictions": [
+    {
+      "gbar": 1e-12,
+      "generated": 2e-12,
+      "rar": 2.3248960488961364e-12
+    },
+    {
+      "gbar": 1.0000000000000001e-11,
+      "generated": 1.1778279410038925e-11,
+      "rar": 1.2032659826979105e-11
+    },
+    {
+      "gbar": 1e-10,
+      "generated": 1.0316227766016839e-10,
+      "rar": 1.0036253863340561e-10
+    },
+    {
+      "gbar": 1e-9,
+      "generated": 1.0056234132519036e-9,
+      "rar": 1.0000000189247723e-9
+    },
+    {
+      "gbar": 1e-8,
+      "generated": 1.001e-8,
+      "rar": 1e-8
+    }
+  ]
+}
