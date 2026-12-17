@@ -54,3 +54,7 @@ Research priority: covariant dynamics and scoped constraints, nonlinear material
 ## R3 extension
 
 [Reciprocal dynamics and activation-dependent discovery](R3_COUPLED.md): coupled two-body induction, nonlinear mode and heat, Schwarzschild controls and exact two-coefficient search. No physical success.
+
+## R4 extension
+
+[Rotating geometry, finite-coil, energy and sparse discovery controls](R4_REFERENCE.md): scoped reference models, finite energy ledger and exact sparse monomial search. No physical success.
