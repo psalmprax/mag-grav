@@ -1,0 +1,128 @@
+{
+  "discovery": {
+    "library": [
+      "q1",
+      "q2",
+      "q1^2",
+      "q1*q2",
+      "q2^2"
+    ],
+    "generated": 181,
+    "train": 12,
+    "holdout": 8,
+    "noiseBound": 0.015625,
+    "trainingSurvivors": 1,
+    "heldoutSurvivors": 1,
+    "selected": [
+      {
+        "term": "q1",
+        "coefficient": 0.5
+      },
+      {
+        "term": "q1*q2",
+        "coefficient": -0.25
+      }
+    ],
+    "maxHeldoutResidual": 0.015625,
+    "nullSurvivors": 1,
+    "contradictionRejected": true,
+    "maxGradientError": 1.1083711726200818e-10,
+    "maxReciprocalError": 2.2204460492503128e-11,
+    "maxIndependentMaterialResidual": 0
+  },
+  "em": {
+    "cases": 60,
+    "minZ": 0.7408182206817179,
+    "maxZ": 1.3498588075760032,
+    "maxEMGradientError": 9.403609835256788e-12
+  },
+  "dynamics": {
+    "coarse": {
+      "N": 32,
+      "dt": 0.005,
+      "steps": 1000,
+      "initialEnergy": 0.3852485932209424,
+      "finalEnergy": 0.3852457245206359,
+      "maxRelativeEnergyDrift": 0.00002534628540584727,
+      "maxAmplitude": 0.1999942830215899
+    },
+    "fine": {
+      "N": 32,
+      "dt": 0.0025,
+      "steps": 2000,
+      "initialEnergy": 0.3852485932209424,
+      "finalEnergy": 0.3852478759683724,
+      "maxRelativeEnergyDrift": 0.000006336658786576521,
+      "maxAmplitude": 0.19999857075539748
+    },
+    "driftReduction": 3.9999448068026706
+  },
+  "fifthForce": {
+    "ranges": [
+      {
+        "lambda": 1,
+        "surfaceShape": 2.3544184586406577e-7,
+        "requiredAlpha": -424733333.3333438,
+        "requiredBetaProduct": -212366666.6666719,
+        "mediatorRestEnergyEV": 1.973269804e-7,
+        "forceForOppositeUnitCharges": 0.000004619369015852971
+      },
+      {
+        "lambda": 100,
+        "surfaceShape": 0.000023544184580606618,
+        "requiredAlpha": -4247333.334379741,
+        "requiredBetaProduct": -2123666.6671898705,
+        "mediatorRestEnergyEV": 1.973269804e-9,
+        "forceForOppositeUnitCharges": 0.00046193690147150186
+      },
+      {
+        "lambda": 10000,
+        "surfaceShape": 0.002354412658100478,
+        "requiredAlpha": -42473.437974411514,
+        "requiredBetaProduct": -21236.718987205757,
+        "mediatorRestEnergyEV": 1.9732698039999998e-11,
+        "forceForOppositeUnitCharges": 0.04619357635193138
+      },
+      {
+        "lambda": 1000000,
+        "surfaceShape": 0.22964222764748127,
+        "requiredAlpha": -435.45998061605553,
+        "requiredBetaProduct": -217.72999030802777,
+        "mediatorRestEnergyEV": 1.9732698039999998e-13,
+        "forceForOppositeUnitCharges": 4.505580506443582
+      },
+      {
+        "lambda": 6371000,
+        "surfaceShape": 0.8120116994196762,
+        "requiredAlpha": -123.15093498217749,
+        "requiredBetaProduct": -61.575467491088745,
+        "mediatorRestEnergyEV": 3.097268566943965e-14,
+        "forceForOppositeUnitCharges": 15.931669542614047
+      },
+      {
+        "lambda": 100000000,
+        "surfaceShape": 0.9984598574937139,
+        "requiredAlpha": -100.1542518204139,
+        "requiredBetaProduct": -50.07712591020695,
+        "mediatorRestEnergyEV": 1.973269804e-15,
+        "forceForOppositeUnitCharges": 19.589782404026668
+      }
+    ],
+    "maxShapeError": 4.507600340208917e-8,
+    "ep": {
+      "equalChargeEta": 0,
+      "exampleDifferentialEta": -9.999999999995e-13,
+      "reportedCentral": -1.5e-15,
+      "stat": 2.3e-15,
+      "syst": 1.5e-15,
+      "illustrativeThreeSigmaLinearEnvelope": 1.1399999999999999e-14,
+      "scope": "Ti/Pt tested compositions only; no activated-state bound"
+    },
+    "referenceMass": 100,
+    "activeMass": 1,
+    "targetN": 981,
+    "sameSignChargesAttractive": true,
+    "calibratedCharge": false
+  },
+  "physicalSuccess": false
+}
