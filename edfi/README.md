@@ -46,3 +46,7 @@ COMSOL magnet falling through copper tube: https://doc.comsol.com/6.4/doc/com.co
 Educational device for demonstrating Lenz's law: https://doi.org/10.1088/1361-6552/ad8e27
 Vertical magnetic dipole conductive half-space field formalism: https://doi.org/10.1080/08123985.2021.2025358
 The reference equations above are derived for the stated approximations; citations give physical background, not independent validation of EDFI predictions.
+
+## R0.2 extension
+
+[Coupled passive circuit arrays](R02_ARRAYS.md): fixed-power force optimisation, tuning and phase comparison. Synthetic external receiver only; natural-media enhancement remains open.
