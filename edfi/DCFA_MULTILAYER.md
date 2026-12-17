@@ -36,3 +36,7 @@ Metrics: external force per real watt, per complete mass, reactive power, field 
 - Thermophysical values at 300 K: https://www.sciencedirect.com/topics/mathematics/transport-property
 
 Next implementation: comparative material property and field/thermal numerical screens. This commit documents scope only, no source changes or tests.
+
+## R0.3 implementation
+
+[Planar multilayer electromagnetic screen](R03_MULTILAYER.md): first linear diffusion, absorbed flux, areal mass and thermal resistance comparisons. No lift or safety certification.
