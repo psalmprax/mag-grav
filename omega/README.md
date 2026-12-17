@@ -46,3 +46,7 @@ OMEGA-12 demonstrator: blocked by absence of viable calibrated mechanism and phy
 Acceptance stages B0 published reference reproduction; B1 predictive unseen configurations; B2 calibrated unexplained force; B3 independent replication; B4 verified mechanism; B5 scaling; B6 complete lift-off; B7 controlled hovering; B8 controlled motion and safe return. No stage is promoted solely by this software. No assumption of exhaustive physics or competitive superiority.
 
 Research priority: covariant dynamics and scoped constraints, nonlinear material/exterior coupling and measured reference data; avoid incremental electromagnetic optimization without absolute feasibility. Preserve EDFI/DCFA/DMCE/Q-CERT/metrology; no branch merge.
+
+## R2 extension
+
+[Finite-source gravity, exact discovery and nonlinear controls](R2_ADVANCED.md): five executable screens, scoped evidence gates and updated limitations. No physical success.
