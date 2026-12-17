@@ -45,3 +45,4 @@ jobs:
       - run: node omega/r30_finite_pump.mjs omega/r26_spin_beat_results.json
       - run: node omega/r31_cascade.mjs omega/r30_finite_pump_results.json
       - run: node omega/r31_seed_budget.mjs omega/r31_cascade_results.json
+      - run: node omega/r32_adaptive_network.mjs omega/r31_seed_budget_results.json
