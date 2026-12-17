@@ -74,3 +74,7 @@ Research priority: covariant dynamics and scoped constraints, nonlinear material
 ## R8 extension
 
 [Uncertain variational discovery, neighborhood bounds and scalar fields](R8_CERTIFICATION.md): exact coefficient regions, interval Hessian bounds and restricted canonical field-action recovery. No physical success.
+
+## R9 extension
+
+[Scalar evolution, stress-energy and homogeneous gravity](R9_FIELD_DYNAMICS.md): discovery-to-evolution bridge, nonlinear periodic PDE, FLRW constraint control and uncertain curvature. No physical success.
