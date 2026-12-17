@@ -86,3 +86,7 @@ Research priority: covariant dynamics and scoped constraints, nonlinear material
 ## R11 extension
 
 [Localized spherical evolution and robust equilibrium existence](R11_EVOLUTION.md): constrained radial Einstein–scalar evolution and exact conditional energy barrier. No physical success.
+
+## R12 extension
+
+[Finite-source response and exact conditional feasibility](R12_FINITE_SOURCE.md): 3D reciprocal finite-source control, hypothetical activation-dependent Yukawa correction and exact uncertainty-constrained force gate. No physical success.
