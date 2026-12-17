@@ -70,3 +70,7 @@ Research priority: covariant dynamics and scoped constraints, nonlinear material
 ## R7 extension
 
 [Variational interaction discovery and experiment discrimination](R7_VARIATIONAL.md): joint conjugate-force search, conservative dynamics, exact local stability and explicit Newtonian null control. No physical success.
+
+## R8 extension
+
+[Uncertain variational discovery, neighborhood bounds and scalar fields](R8_CERTIFICATION.md): exact coefficient regions, interval Hessian bounds and restricted canonical field-action recovery. No physical success.
