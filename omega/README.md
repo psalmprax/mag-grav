@@ -82,3 +82,7 @@ Research priority: covariant dynamics and scoped constraints, nonlinear material
 ## R10 extension
 
 [3D dynamics, localized spherical constraints and force boundaries](R10_LOCALIZED.md): 3D nonlinear scalar evolution, stress-energy, localized time-symmetric Einstein-scalar initial data and complete-system Newtonian controls. No physical success.
+
+## R11 extension
+
+[Localized spherical evolution and robust equilibrium existence](R11_EVOLUTION.md): constrained radial Einstein–scalar evolution and exact conditional energy barrier. No physical success.
