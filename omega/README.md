@@ -98,3 +98,7 @@ Research priority: covariant dynamics and scoped constraints, nonlinear material
 ## R14 extension
 
 [Continuous support, range enclosure and energy-constrained screening](R14_CONTINUOUS_MISSION.md): continuous mass support bounds, continuous range exclusion and fixed-geometry joint force/energy feasibility. No physical success.
+
+## R15 extension
+
+[Density-specific models, mixed coupling discovery and mission budget](R15_DENSITY_COUPLING_BUDGET.md): certified spherical layer responses, cross-family hypothesis search and five-stage conditional energy accounting. No physical success.
