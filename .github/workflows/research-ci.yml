@@ -25,3 +25,17 @@ jobs:
           cache: pip
       - run: python -m pip install -r requirements.txt
       - run: python verify_unified.py
+  spectral:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node omega/r20_environment.mjs omega/r19_constrained_results.json omega/r18_transfer_results.json
+      - run: node omega/r21_material.mjs
+      - run: node omega/r22_coupled.mjs
+      - run: node omega/r23_action.mjs
+      - run: node omega/r24_spectral.mjs
+      - run: node omega/r25_material_spectrum.mjs omega/r24_spectral_results.json
+      - run: node omega/r26_spin_beat.mjs omega/r25_material_spectrum_results.json
