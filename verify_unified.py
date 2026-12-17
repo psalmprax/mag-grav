@@ -28,7 +28,7 @@ def main():
     subprocess.run([sys.executable, "-m", "unittest", "edfi.test_induction", "edfi.test_arrays", "edfi.test_multilayer", "edfi.test_stack_search", "edfi.test_material_screen", "edfi.test_external_force", "edfi.test_dmce", "-v"],
                    cwd=ROOT, env=env, check=True)
     print("=== OMEGA integrated discovery foundation ===", flush=True)
-    subprocess.run([sys.executable, "-m", "unittest", "omega.test_core", "omega.test_discovery", "omega.test_advanced", "-v"],
+    subprocess.run([sys.executable, "-m", "unittest", "omega.test_core", "omega.test_discovery", "omega.test_advanced", "omega.test_r3", "-v"],
                    cwd=ROOT, env=env, check=True)
     subprocess.run([sys.executable, "-c", "from omega.discovery import live_dynamic_controls; import math; r=live_dynamic_controls(); assert all(math.isfinite(x) for x in r.values()); assert r['loaded_force_per_W'] > 0 and r['dynamic_power_W'] > 0 and abs(r['dynamic_residual_W']) < 1e-10; print(r)"],
                    cwd=ROOT, env=env, check=True)

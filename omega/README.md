@@ -50,3 +50,7 @@ Research priority: covariant dynamics and scoped constraints, nonlinear material
 ## R2 extension
 
 [Finite-source gravity, exact discovery and nonlinear controls](R2_ADVANCED.md): five executable screens, scoped evidence gates and updated limitations. No physical success.
+
+## R3 extension
+
+[Reciprocal dynamics and activation-dependent discovery](R3_COUPLED.md): coupled two-body induction, nonlinear mode and heat, Schwarzschild controls and exact two-coefficient search. No physical success.
