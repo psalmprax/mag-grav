@@ -66,3 +66,7 @@ Research priority: covariant dynamics and scoped constraints, nonlinear material
 ## R6 extension
 
 [Bounded autonomous compositional discovery](R6_AUTONOMOUS.md): generated rational expression trees, exact held-out replay, reference equivalence and reciprocal potential construction. No physical success.
+
+## R7 extension
+
+[Variational interaction discovery and experiment discrimination](R7_VARIATIONAL.md): joint conjugate-force search, conservative dynamics, exact local stability and explicit Newtonian null control. No physical success.
