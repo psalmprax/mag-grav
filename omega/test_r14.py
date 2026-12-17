@@ -66,3 +66,54 @@ class TestR14(unittest.TestCase):
         self.assertFalse(certified_missions(*args,1,1,1,2)['conditional_feasible'])
         far=sample('far',3,(-10,10))
         self.assertFalse(certified_missions([a],[b],far,(Q(1,2),2),10,Q(1,10),0,100,1,0,1,5)['conditional_feasible'])
+
+
+def _radial_force_oracle(kind):
+    """Enclose exterior force / point Newtonian force at R=1, d=2, lambda=1."""
+    from math import factorial
+
+    # Uniform spherical shell has radial moment 1; uniform solid has 3/(2k+3).
+    partial = sum(
+        (Q(1) if kind == 'shell' else Q(3, 2*k+3)) / factorial(2*k+1)
+        for k in range(21)
+    )
+    radial_tail = Q(1, factorial(43)) / (1 - Q(1, 44*45))
+    e2_lo = sum(Q(2**k, factorial(k)) for k in range(41))
+    e2_tail = Q(2**41, factorial(41)) / (1 - Q(2, 42))
+    return 3*partial/(e2_lo+e2_tail), 3*(partial+radial_tail)/e2_lo
+
+
+class TestSphericalContinuousOracle(unittest.TestCase):
+    def test_equal_newtonian_sources_differ_in_yukawa(self):
+        from itertools import product
+
+        sphere_box = (Cell(1, ((-1, 1),)*3),)
+        octants = tuple(Cell(Q(1, 8), axes) for axes in product(((-1, 0), (0, 1)), repeat=3))
+        probe = (point(1, 2),)
+        expected_n = G/4
+        refs = {kind: _radial_force_oracle(kind) for kind in ('shell', 'solid')}
+        shell, solid = refs['shell'], refs['solid']
+        self.assertGreater(shell[0]-solid[1], Q(29054, 10**6))
+        self.assertLess(shell[1]-solid[0], Q(29056, 10**6))
+
+        coarse = response(sphere_box, probe, (1, 1), 1)
+        refined = response(octants, probe, (1, 1), 1)
+        for name in ('newton', 'unit_alpha'):
+            lo, hi = coarse[name][2]
+            left, right = refined[name][2]
+            self.assertLessEqual(lo, left)
+            self.assertLessEqual(right, hi)
+            self.assertLess(right-left, hi-lo)
+        lo, hi = refined['newton'][2]
+        self.assertLessEqual(lo, expected_n)
+        self.assertLessEqual(expected_n, hi)
+        lo, hi = refined['unit_alpha'][2]
+        for kind, (a, b) in refs.items():
+            with self.subTest(kind=kind):
+                self.assertLessEqual(lo, expected_n*a)
+                self.assertLessEqual(expected_n*b, hi)
+
+        point_response = response((point(1, 0),), probe, (1, 1), 1)
+        self.assertEqual(point_response['newton'][2], (expected_n, expected_n))
+        self.assertLess(point_response['unit_alpha'][2][1], expected_n*solid[0])
+        self.assertFalse(refined['physical_success'])

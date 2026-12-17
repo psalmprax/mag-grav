@@ -21,3 +21,22 @@ Synthetic 1 m separation, alpha=-4, range=1 m, s0=0, s=1, prescribed auxiliary 1
 ## Verification and limits
 
 Eight new local tests passed in .054 s, including exact point reference, independent high-precision Decimal exponential samples, support enclosure at 27 point/range combinations, subdivision, interval coverage, budget failure and joint evidence-to-mission. Initial publication attempt stopped on a source blob mismatch caused by one missing blank line; corrected before branch update and exact hashes checked. Unified runner adds eight tests (124 OMEGA cases). R14 full CI separate. Remaining implementation priorities: automatic continuous density/geometry reconstruction and adaptive subdivision, correlated and calibrated uncertainties, independent interval proof checker, general coupling grammar rather than fixed Yukawa, physical activation and complete mass/power/thermal dynamics, nonspherical relativistic field theory, actual APEDP/SCIENTIA-X/AXIOM-GTC execution, experimental evidence. No scientific blocker closed, no stage merge.
+
+## Independent spherical geometry control
+
+The exact-rational regression compares two synthetic, nonuniformly equivalent
+geometries: a uniform solid sphere and a uniform thin shell with the same
+positive mass and outer radius. At center distance (2R) and interaction
+range (R), their Newtonian force on an exterior point probe is identical.
+The assumed unit-coupling Yukawa force is respectively 0.4480836153 and
+0.4771385592 of that Newtonian magnitude. Collapsing both sources to the
+center gives 0.4060058497 and incorrectly erases their difference.
+
+The regression uses independent radial-moment series with rational truncation
+bounds, checks that the piecewise support intervals enclose both answers,
+and checks that an eight-octant subdivision tightens the intervals. The
+subdivision's normalized Yukawa interval is still about [0.0577, 3.2476].
+Because the same coarse support and mass inputs describe both sources, this
+interval cannot distinguish them. Narrowing or distinguishing them requires
+additional geometry or within-cell density information, not higher arithmetic
+precision alone. This is a numerical control, not a physical result.
