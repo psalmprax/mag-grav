@@ -58,3 +58,7 @@ Research priority: covariant dynamics and scoped constraints, nonlinear material
 ## R4 extension
 
 [Rotating geometry, finite-coil, energy and sparse discovery controls](R4_REFERENCE.md): scoped reference models, finite energy ledger and exact sparse monomial search. No physical success.
+
+## R5 extension
+
+[Finite forces, onboard integration and exact uncertain discovery](R5_INTEGRATION.md): independent force and torque sums, reservoir integration and bounded exact interval search. No physical success.
