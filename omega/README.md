@@ -94,3 +94,7 @@ Research priority: covariant dynamics and scoped constraints, nonlinear material
 ## R13 extension
 
 [Certified source arithmetic and model-to-mission screening](R13_CERTIFIED_SOURCE.md): exact rational force enclosures, finite range comparison and reversible activation work accounting. No physical success.
+
+## R14 extension
+
+[Continuous support, range enclosure and energy-constrained screening](R14_CONTINUOUS_MISSION.md): continuous mass support bounds, continuous range exclusion and fixed-geometry joint force/energy feasibility. No physical success.
