@@ -48,3 +48,7 @@ Next implementation: comparative material property and field/thermal numerical s
 ## R0.5 implementation
 
 [Aligned anisotropic passive material screen](R05_MATERIAL_SCREEN.md): graphite orientations, composite and ferrite proxies, AlN and bismuth ablation. Active material coupling deferred.
+
+## R0.6 implementation
+
+[External electromagnetic pressure and real-power comparison](R06_EXTERNAL_FORCE.md): planar current sheet and conducting halfspace with bare-source control. No finite-vehicle or gravity claim.
