@@ -67,3 +67,12 @@ screen keeps the diagonal fallback. For the rotated two-state example
 improves the certified lower bound from −1/4 to the exact minimum +3/4.
 This rejects reversal only in that synthetic model; it does not measure a
 material coupling or test physical lift.
+
+
+## R4.7 extension — complex Hermitian response
+
+[Hermitian certificate module](hermitian_response.py) accepts rational real scalars or (real, imaginary) pairs and maps Hermitian A+iB to the symmetric block matrix [[A,-B],[B,A]]. This preserves the spectrum with doubled multiplicity and transports positive-semidefinite inequalities. The existing exact R4.6 verifier proves both charge bounds for every admissible complex density matrix. A floating eigenvector is only a proposal; its rational Rayleigh quotient is checked exactly, with the original diagonal fallback. Geometric multiplier expansion and local rational refinement retain the incumbent but do not certify global dual optimality.
+
+In a synthetic two-level diagonal model with H=diag(0,1/16), Q=diag(1,-1), energy budget 1/64, the fixed multiplier set gives lower bound -13/16; six adaptive rounds give 4067/8192 (approximately 0.49646), versus exact optimum 1/2. A complex rotated two-level test certifies [3/4,1]. These are abstract charge bounds, not measured gravitational properties.
+
+Run python -m unittest self_lift.test_hermitian_response -v or verify_unified.py. Six targeted tests passed locally against the byte-identical R4.6 dependency. Full exact-head CI is required separately. Limitations: dense realification doubles dimension, so complex input is limited to 16 states; rational bit growth, sparse scaling, global search optimality, physical calibration and all scientific blockers remain open.
