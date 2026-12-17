@@ -8,6 +8,8 @@ This integration preserves the R4.1 mathematical and numerical research baseline
 
 ## Research components
 
+- [MAG-GRAV OMEGA](omega/README.md): consolidated mechanism registry, inverse screening, scoped evidence, discovery controls and integrated benchmarks.
+
 - [R4.1 physics documentation](README_r41.md): covariant interactions, disformal screening, collective resonance and inherited simulation modules.
 - [EDFI external dynamic field inversion](edfi/README.md): conventional induction reference benchmarks and external force research roadmap.
 - [Q-CERT quantum certification engine](self_lift/QUANTUM_ENGINE.md): R4.7 capabilities, API, use cases, limitations and roadmap.
