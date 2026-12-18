@@ -503,37 +503,76 @@
     "phaseScan": [
       {
         "phase": 0,
+        "target": 1.0410143779019638,
+        "positiveWork": 0.00006759537209696742,
+        "negativeWork": 0.00137181964477306,
         "efficiency": 0.25545941350376744
       },
       {
         "phase": 0.7853981633974483,
+        "target": 2.63044099777912,
+        "positiveWork": 0.00004790528336329505,
+        "negativeWork": 0.0019606654067029867,
         "efficiency": 0.6454994048950227
       },
       {
         "phase": 1.5707963267948966,
+        "target": 3.154451101423165,
+        "positiveWork": 4.155303940108971e-21,
+        "negativeWork": 2.088512450015961e-19,
         "efficiency": 0.7740984297970956
       },
       {
         "phase": 2.356194490192345,
+        "target": 2.63044099777912,
+        "positiveWork": 0.001960665406702991,
+        "negativeWork": 0.00004790528336329536,
         "efficiency": 0.6451965602951719
       },
       {
         "phase": 3.141592653589793,
+        "target": 1.0410143779019643,
+        "positiveWork": 0.0013718196447730408,
+        "negativeWork": 0.00006759537209696758,
         "efficiency": 0.255377679946939
       },
       {
         "phase": 3.9269908169872414,
+        "target": 0.13978424755054045,
+        "positiveWork": 0.0003588030922726581,
+        "negativeWork": 0.00004782942287109086,
         "efficiency": 0.03429986273711063
       },
       {
         "phase": 4.71238898038469,
+        "target": 0.019666008777174622,
+        "positiveWork": 5.763587543981752e-20,
+        "negativeWork": 1.2440932791733688e-20,
         "efficiency": 0.0048260144238465325
       },
       {
         "phase": 5.497787143782138,
+        "target": 0.13978424755054009,
+        "positiveWork": 0.000047829422871090635,
+        "negativeWork": 0.00035880309227266015,
         "efficiency": 0.03430248021661553
       }
     ],
+    "phaseReflection": {
+      "pairs": 120,
+      "step": 0.02,
+      "maxTargetDelta": 1.3322676295501878e-15,
+      "maxActionDelta": 8.881784197001252e-16,
+      "maxWorkSwapDelta": 6.938893903907228e-17,
+      "maxEfficiencyDelta": 0.00038632339484834244,
+      "seedControl": {
+        "phase": 0.37,
+        "seedPhase": 0.1,
+        "lossScale": 1,
+        "brokenTargetDelta": 0.8618754382732159,
+        "restoredTargetDelta": 0
+      }
+    },
     "recycle": [
       {
         "eta": 0,

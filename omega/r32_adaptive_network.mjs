@@ -94,9 +94,15 @@ function experiment(old){
  }
  // Coherent five-mode diamond: 4 -> 2+2; each intermediate -> shared 1+1.
  // All seeds present from t=0. Physical mode amplitudes, not packet counts.
- function coherent(T,overlap,phase,branch,step=.04,lossScale=1){
+ function coherent(T,overlap,phase,branch,step=.04,lossScale=1,seedPhase=0){
   const f=[4,2,2,1,1],loss=[.004,.012,.02,.008,.008].map(x=>x*lossScale),init=[1,0,.025,0,.025],E0=sum(f.map((v,i)=>v*init[i])),delay=T*(1-overlap),end=delay+T,N=Math.ceil(end/step),h=end/N;
   let y=[...init.flatMap(x=>[Math.sqrt(x),0]),0,0,0,0,0,0,0,0],maxEnergy=0,maxAction=0,maxCoupling=0,minD=Infinity;
+  // The default keeps the original unrotated seed. A fixed nonzero seed
+  // phase is used only as a control that breaks the reflection condition.
+  if(seedPhase!==0){
+   y[4]=Math.sqrt(init[2])*Math.cos(seedPhase);
+   y[5]=Math.sqrt(init[2])*Math.sin(seedPhase);
+  }
   const pop=y=>f.map((_,i)=>abs2(y.slice(2*i,2*i+2)));
   const pulse=(t,start)=>{const u=(t-start)/T;return u<=0||u>=1?[0,0]:[Math.sin(Math.PI*u)**2,Math.PI/T*Math.sin(2*Math.PI*u)]};
   function edges(t){const [a,da]=pulse(t,0),[b,db]=pulse(t,delay),g=.28,scale=branch==="single"?1:1/Math.sqrt(2);return [[0,1,2,[g*a,0],[g*da,0]],[1,3,4,[g*scale*b,0],[g*scale*db,0]],[2,3,4,branch==="single"?[0,0]:[g*scale*b*Math.cos(phase),g*scale*b*Math.sin(phase)],branch==="single"?[0,0]:[g*scale*db*Math.cos(phase),g*scale*db*Math.sin(phase)]]]}
@@ -124,13 +130,39 @@ function experiment(old){
  // comparison changes network topology, not merely the relative phase.
  const matchedSingle=coherent(bestDual.T,bestDual.overlap,0,"single",.01);
  if(Math.abs(fine.efficiency-bestDual.efficiency)>2e-6)throw Error("coherent refinement");
- const phaseScan=grid.filter(x=>x.branch==="dual"&&x.T===bestDual.T&&x.overlap===bestDual.overlap).map(x=>({phase:x.phase,efficiency:x.efficiency}));
+ const phaseScan=grid.filter(x=>x.branch==="dual"&&x.T===bestDual.T&&x.overlap===bestDual.overlap)
+  .map(({phase,target,positiveWork,negativeWork,efficiency})=>({phase,target,positiveWork,negativeWork,efficiency}));
+ // Conjugating every amplitude and negating mode 1 sends phase to pi-phase
+ // while preserving the original real seeds. It preserves populations and
+ // reverses signed control work. Positive-only work in the denominator
+ // means that the reported efficiency need not share the symmetry.
+ const phaseReflection={pairs:0,step:.02,maxTargetDelta:0,maxActionDelta:0,maxWorkSwapDelta:0,maxEfficiencyDelta:0};
+ for(const T of [8,12,16,20,24])for(const overlap of [0,.25,.5,.75])for(const phi of [.19,.37,.71,1.08,1.93,2.77]){
+  const a=coherent(T,overlap,phi,"dual",phaseReflection.step),b=coherent(T,overlap,Math.PI-phi,"dual",phaseReflection.step);
+  phaseReflection.pairs++;
+  phaseReflection.maxTargetDelta=Math.max(phaseReflection.maxTargetDelta,Math.abs(a.target-b.target));
+  phaseReflection.maxActionDelta=Math.max(phaseReflection.maxActionDelta,...a.finalAction.map((v,i)=>Math.abs(v-b.finalAction[i])));
+  phaseReflection.maxWorkSwapDelta=Math.max(phaseReflection.maxWorkSwapDelta,
+     Math.abs(a.positiveWork-b.negativeWork),Math.abs(a.negativeWork-b.positiveWork));
+  phaseReflection.maxEfficiencyDelta=Math.max(phaseReflection.maxEfficiencyDelta,Math.abs(a.efficiency-b.efficiency));
+ }
+ const reflectionTol=2e-8;
+ if(![phaseReflection.maxTargetDelta,phaseReflection.maxActionDelta,phaseReflection.maxWorkSwapDelta]
+     .every(v=>Number.isFinite(v)&&v<=reflectionTol))throw Error("coherent phase reflection");
+ const phi=.37,seedPhase=.1,at=bestDual.T,ov=bestDual.overlap;
+ const rotated=coherent(at,ov,phi,"dual",.02,1,seedPhase);
+ const sameSeed=coherent(at,ov,Math.PI-phi,"dual",.02,1,seedPhase);
+ const conjugateSeed=coherent(at,ov,Math.PI-phi,"dual",.02,1,-seedPhase);
+ const brokenTargetDelta=Math.abs(rotated.target-sameSeed.target);
+ const restoredTargetDelta=Math.abs(rotated.target-conjugateSeed.target);
+ if(!(brokenTargetDelta>1e-4&&restoredTargetDelta<=reflectionTol))throw Error("coherent seed phase contrast");
+ phaseReflection.seedControl={phase:phi,seedPhase,lossScale:1,brokenTargetDelta,restoredTargetDelta};
  // Reuse residual bare energy and negative control work via declared common
  // reservoir; independent identical packets, not coherent phase recycling.
  const recycle=[];for(const eta of [0,.9,.99]){let store=1,out=0,loss=0;const input=bestDual.initialEnergy+bestDual.positiveWork,p=bestDual.target/input,r=(bestDual.residual+bestDual.negativeWork)/input;
   if(p+r>1+1e-8)throw Error("recovery ratio");for(let i=0;i<20;i++){const available=.98*store;out+=available*p;loss+=store-available+available*(1-p-eta*r);store=available*eta*r}if(Math.abs(1-store-out-loss)>1e-10)throw Error("reservoir");recycle.push({eta,charge:.98,cycles:20,output:out,remaining:store,loss});
  }
- return {kernels:sum(Object.values(banks).map(b=>b.length)),adaptive,coherent:{evaluated:grid.length,bestDual,bestSingle,fine,matchedSingle,phaseScan,recycle},physicalSuccess:false};
+ return {kernels:sum(Object.values(banks).map(b=>b.length)),adaptive,coherent:{evaluated:grid.length,bestDual,bestSingle,fine,matchedSingle,phaseScan,phaseReflection,recycle},physicalSuccess:false};
 }
 if(process.argv.length!==3)throw Error('Usage: node omega/r32_adaptive_network.mjs omega/r31_seed_budget_results.json');
 console.log(JSON.stringify(experiment(JSON.parse(readFileSync(process.argv[2],'utf8'))),null,2));

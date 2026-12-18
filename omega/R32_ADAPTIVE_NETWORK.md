@@ -27,3 +27,21 @@ preparation costs, calibrated coupling or lift were shown.
 
 The spectral CI compares the actual R32 CLI output to its committed receipt
 with explicit floating-point tolerances and exact categorical decisions.
+
+## Phase-reflection invariant and its limit
+
+For the real initial seeds in this five-mode model, complex conjugation
+combined with negating mode 1 (zero-based) changes the third drive phase
+from phi to pi minus phi. It preserves all mode populations and reverses
+signed control work. Therefore target energy is the same at reflected
+phases, while positive and negative work swap. Gross efficiency divides
+by initial energy plus positive work, so it need not be the same.
+The phase scan now reports target, positive/negative work and efficiency
+separately. The large contrast between pi/2 and 3pi/2 remains: those
+angles are not a reflection pair under this mapping.
+
+The regression checks 120 off-grid phase pairs over 20 timing/overlap
+settings. It also checks a symmetry-breaking control: an initial seed
+phase in mode 2 breaks the target-energy invariance if held fixed for both
+drive phases, and conjugating that seed restores it. This is a result
+about the synthetic equations, not an experiment or a lift claim.
