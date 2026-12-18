@@ -12,8 +12,12 @@
   },
   "relative_tolerances": {
     "results_r36.json.convergence_ratio": {
-      "tolerance": 1e-6,
+      "tolerance": 1e-06,
       "reason": "Ratio of successive residuals that are themselves of order 1e-10 to 1e-12. Dividing two near-zero quantities amplifies roundoff, so this field is reproducible to about 8 significant figures, not the 1e-9 the default rule asks for. Observed spread across NumPy 2.3.5 and 2.5.3 is 3.1e-8 relative."
+    },
+    "omega/priority_bounds_results.json.rayleigh_rigid_rigid_wavenumber": {
+      "tolerance": 1e-05,
+      "reason": "Location of the minimum of the marginal Rayleigh number over wavenumber. The function is flat to second order there, so the minimizer is determined only to about the square root of the solver tolerance; the minimum value itself, rayleigh_rigid_rigid, stays under the strict rule. An independent Chebyshev collocation solve agrees on the value to 1.5e-9 and on the location to 1e-5."
     }
   },
   "structural_zeros": {

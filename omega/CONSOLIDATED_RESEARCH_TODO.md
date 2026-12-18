@@ -1,6 +1,6 @@
 # OMEGA discovery and verification
 
-[Original 438 proposals](RESEARCH_ARCHIVE.md) · [R34 results and sources](R34.md) · [R33 control](R33_IMPULSE.md)
+[Task specifications](PRIORITY_SPECS.md) · [Original 438 proposals](RESEARCH_ARCHIVE.md) · [R34 results and sources](R34.md) · [R33 control](R33_IMPULSE.md)
 
 Keep distinct hypotheses active. Reuse shared tests and track evidence separately. The table assigns every archived ID by prefix. A priority is an order of investigation, never a confidence rating. A benchmark covers only its specified case. No entire group is closed.
 

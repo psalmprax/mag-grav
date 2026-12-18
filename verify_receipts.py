@@ -64,6 +64,7 @@ STDOUT_RECEIPTS = {
 # Modules whose ``python -m`` output is tracked as a receipt.
 MODULE_RECEIPTS = {
     "omega.r34": "omega/r34_results.json",
+    "omega.priority_bounds": "omega/priority_bounds_results.json",
 }
 
 EMPTY_POLICY = {"provenance_paths": {}, "relative_tolerances": {},
