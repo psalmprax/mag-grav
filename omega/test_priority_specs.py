@@ -3,6 +3,8 @@
 A specification document drifts in three ways: the table gains or loses a row,
 a field is dropped, or a quoted number stops matching the receipt it names.
 Each is checked here, and the number comparison has its own negative controls.
+Result documents that cite receipts in the same form, MAX_SPHERE.md so far,
+have their numbers checked by the same rule.
 """
 import json
 import re
@@ -12,6 +14,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 SPECS = (HERE / 'PRIORITY_SPECS.md').read_text(encoding='utf-8')
+MAX_SPHERE = (HERE / 'MAX_SPHERE.md').read_text(encoding='utf-8')
+# Every document whose receipt citations are checked, with the fewest it may hold.
+CITING = {'PRIORITY_SPECS.md': (SPECS, 30), 'MAX_SPHERE.md': (MAX_SPHERE, 30)}
 TODO = (HERE / 'CONSOLIDATED_RESEARCH_TODO.md').read_text(encoding='utf-8')
 ARCHIVE = (HERE / 'RESEARCH_ARCHIVE.md').read_text(encoding='utf-8')
 
@@ -95,19 +100,20 @@ class PrioritySpecs(unittest.TestCase):
         self.assertEqual(sum(map(int, counts.values())), len(blocking))
 
     def test_every_quoted_number_matches_its_receipt(self):
-        tokens = TOKEN.findall(SPECS)
-        self.assertGreaterEqual(len(tokens), 30)
         cache = {}
-        for path, key, quoted in tokens:
-            with self.subTest(receipt=path, key=key):
-                target = (ROOT / path).resolve()
-                self.assertTrue(target.is_relative_to(ROOT) and target.is_file(), path)
-                if path not in cache:
-                    cache[path] = json.loads(target.read_text(encoding='utf-8'))
-                actual = resolve(cache[path], key)
-                self.assertTrue(agrees(quoted, actual), f'{quoted} against {actual!r}')
-        # Anything shaped like a citation must parse as one.
-        self.assertEqual(SPECS.count('[receipt:'), len(tokens))
+        for name, (text, fewest) in CITING.items():
+            tokens = TOKEN.findall(text)
+            self.assertGreaterEqual(len(tokens), fewest, name)
+            for path, key, quoted in tokens:
+                with self.subTest(document=name, receipt=path, key=key):
+                    target = (ROOT / path).resolve()
+                    self.assertTrue(target.is_relative_to(ROOT) and target.is_file(), path)
+                    if path not in cache:
+                        cache[path] = json.loads(target.read_text(encoding='utf-8'))
+                    actual = resolve(cache[path], key)
+                    self.assertTrue(agrees(quoted, actual), f'{quoted} against {actual!r}')
+            # Anything shaped like a citation must parse as one.
+            self.assertEqual(text.count('[receipt:'), len(tokens), name)
 
     def test_number_comparison_rejects_near_misses(self):
         value = 8.251289188999069e-21
@@ -145,9 +151,36 @@ class PrioritySpecs(unittest.TestCase):
         self.assertIn('(PRIORITY_SPECS.md)', TODO)
         self.assertIn('No physical success.', SPECS)
         for name in ('priority_bounds.py', 'CONSOLIDATED_RESEARCH_TODO.md',
-                     'RESEARCH_ARCHIVE.md', 'R34.md', 'R33_IMPULSE.md'):
+                     'RESEARCH_ARCHIVE.md', 'R34.md', 'R33_IMPULSE.md', 'MAX_SPHERE.md'):
             self.assertTrue((HERE / name).is_file(), name)
             self.assertIn(name, SPECS)
+
+    def test_max_result_document_is_linked_and_claims_no_result(self):
+        self.assertIn('No physical success.', MAX_SPHERE)
+        for name in ('PRIORITY_SPECS.md', 'max_sphere.py', 'max_sphere_results.json',
+                     'test_max_sphere.py', 'test_max_sphere_reference.py', 'R34.md'):
+            self.assertTrue((HERE / name).is_file(), name)
+            self.assertIn(f'({name})', MAX_SPHERE)
+        # Every relative link in either document points at a file that exists.
+        for text in (SPECS, MAX_SPHERE):
+            for target in re.findall(r'\]\(([^)#:]+)\)', text):
+                self.assertTrue((HERE / target).is_file(), target)
+
+    def test_recorded_outcome_agrees_with_the_receipt(self):
+        # The outcome is prose, so a receipt that moved could leave it stale.
+        # These are the three verdicts and the one status the prose states.
+        receipt = json.loads((HERE / 'max_sphere_results.json').read_text(encoding='utf-8'))
+        self.assertIs(receipt['physical_success'], False)
+        self.assertIs(receipt['conductor']['ten_orders_met_everywhere'], True)
+        self.assertIs(receipt['rigid']['ten_orders_met'], True)
+        self.assertIs(receipt['bound']['ten_orders_met_everywhere'], False)
+        self.assertIs(receipt['bound']['ten_orders_met_at_surface'], True)
+        outcomes = SPECS[SPECS.index('\n## Recorded outcomes'):SPECS.index('\n## Sources')]
+        for phrase in ('Not retired.', 'ten_orders_met_everywhere = true',
+                       'bound.ten_orders_met_everywhere = false'):
+            self.assertIn(phrase, outcomes)
+        # The row is still in the active table, as "not retired" says.
+        self.assertIn('MAX', sections())
 
 
 if __name__ == '__main__':

@@ -1,6 +1,6 @@
 # OMEGA priority task specifications
 
-[Active priorities](CONSOLIDATED_RESEARCH_TODO.md) · [Original proposals](RESEARCH_ARCHIVE.md) · [R34 results and sources](R34.md) · [First-bound screens](priority_bounds.py)
+[Active priorities](CONSOLIDATED_RESEARCH_TODO.md) · [Original proposals](RESEARCH_ARCHIVE.md) · [R34 results and sources](R34.md) · [First-bound screens](priority_bounds.py) · [MAX sphere solution](MAX_SPHERE.md)
 
 One specification per row of the active table. The archive keeps the original entries as short topic labels; the rows below are the units of work. Each states what would have to be true, what counts as done, what result retires the row, and when to stop without an answer. Nothing here reports a measurement or raises an evidence stage. No physical success.
 
@@ -27,7 +27,7 @@ Each row names the hardest kind of input needed to close it.
 
 ## Numbers
 
-A value cited in square brackets as `receipt:` followed by a file, a key and the value is read from that tracked receipt, and `omega/test_priority_specs.py` checks it to the digits quoted. `verify_receipts.py` regenerates those receipts from their generators. New ceilings come from `omega/priority_bounds.py`, whose assumptions are deliberately generous: a ceiling that falls orders of magnitude short of a claim closes it under the stated physics, and one that does not fall short proves nothing. Other numbers are quoted from the linked source and are not machine-checked.
+A value cited in square brackets as `receipt:` followed by a file, a key and the value is read from that tracked receipt, and `omega/test_priority_specs.py` checks it to the digits quoted, here and in [MAX_SPHERE.md](MAX_SPHERE.md). `verify_receipts.py` regenerates those receipts from their generators. First bounds come from `omega/priority_bounds.py`, whose assumptions are deliberately generous: a bound that falls orders of magnitude short of a claim closes it under the stated physics, and one that does not fall short proves nothing. A first bound is a screen, not a solution. The MAX solve found two wrong statements in one of them, recorded under [Recorded outcomes](#recorded-outcomes). Other numbers are quoted from the linked source and are not machine-checked.
 
 ## Summary
 
@@ -35,7 +35,7 @@ A value cited in square brackets as `receipt:` followed by a file, a key and the
 | --- | --- | --- | --- |
 | PAIS | P0 | public-record | Surface fields against the Schwinger field |
 | MHO | P0 | in-repo | Energy identity only |
-| MAX | P0 | in-repo | Flux ceiling, eighteen orders short |
+| MAX | P0 | in-repo | Surface flux, eighteen orders short |
 | FD | P0 | public-record | One force scale from c and G |
 | SPACETIME | P0 | in-repo | Existing R3.2 bound |
 | VTX | P0 | in-repo | None |
@@ -57,7 +57,7 @@ A value cited in square brackets as `receipt:` followed by a file, a key and the
 
 - **Claim under test.** A charged surface under rapid spin and vibration produces an electromagnetic energy flux of order 10³³ W/m² (AIAA 2017-5343, eq. 2–3), enough to polarise the vacuum and reduce the inertial mass of the craft that carries it.
 - **Baseline.** The unit-prefactor arithmetic leaves a factor of `[receipt: omega/r34_results.json :: pais_eq2_unit_prefactor_ratio = 1000000000000]` unexplained, and that factor carries units ([R34.md](R34.md)). The originating institution has reported on its own tests: NAWCAD stated that it tested the effect from October 2016 to September 2019 at a cost of about USD 508,000, could not prove it, has done no further research and has not passed the project to any other organisation ([The War Zone, 1 February 2021](https://www.twz.com/39012/the-navy-finally-speaks-up-about-its-bizarre-ufo-patent-experiments)). Test documents released under FOIA were described a week earlier ([The War Zone, 26 January 2021](https://www.twz.com/38937/navy-ufo-patent-documents-talk-of-spacetime-modification-weapon-detail-experimental-testing)).
-- **Task.** (1) Tabulate every symbol in eq. 2–3 with its definition, unit and source page, and state whether any documented set of definitions makes the equations dimensionally consistent. (2) Obtain the released NAWCAD test documents themselves, not the reporting about them, and extract the test-article parameters and every measured quantity. (3) Evaluate eq. 2–3 and the MAX ceiling for those parameters and compare both with what was measured.
+- **Task.** (1) Tabulate every symbol in eq. 2–3 with its definition, unit and source page, and state whether any documented set of definitions makes the equations dimensionally consistent. (2) Obtain the released NAWCAD test documents themselves, not the reporting about them, and extract the test-article parameters and every measured quantity. (3) Evaluate eq. 2–3 and the MAX surface flux ([MAX_SPHERE.md](MAX_SPHERE.md)) for those parameters and compare both with what was measured.
 - **Blocking input.** public-record
 - **Acceptance.** A symbol table with no undefined entry; the primary test documents stored with content hashes; one table of claimed, Maxwell-predicted and measured values for the tested article. This closes the task at stage B0. It does not support the claim.
 - **Falsification.** The row is retired as "tested by the originating institution, not demonstrated" if the released documents report no measurement above the Maxwell–Lorentz prediction for the test article. It is retired as "ill-posed" if no documented definitions make eq. 2–3 dimensionally consistent.
@@ -78,13 +78,13 @@ A value cited in square brackets as `receipt:` followed by a file, a key and the
 ## MAX · P0
 
 - **Claim under test.** Maxwell's equations, applied to a charged surface in prescribed spin and vibration, give the flux scaling of PAIS eq. 2–3.
-- **Baseline.** A dimension filter for generated terms (`omega/sparse_terms.py`) and an optical momentum control, `[receipt: omega/r34_results.json :: external_light_1W_1s.external_force_N = 3.3356e-9]` N per absorbed watt. The repository holds no boundary-value solution.
+- **Baseline.** A dimension filter for generated terms (`omega/sparse_terms.py`) and an optical momentum control, `[receipt: omega/r34_results.json :: external_light_1W_1s.external_force_N = 3.3356e-9]` N per absorbed watt. The sphere is now solved in closed form, for bound charge and for a conductor ([MAX_SPHERE.md](MAX_SPHERE.md)). The cone is not.
 - **Task.** Solve the Maxwell boundary problem for a uniformly charged conducting sphere, then a cone, with prescribed rotation and axial vibration: the fields everywhere outside, and the Poynting flux integrated over a closed surface around the body.
 - **Blocking input.** in-repo
 - **Acceptance.** (1) Static limit: the rotating sphere reproduces the uniform interior field (2/3)μ₀σRω to 1e-9. (2) Radiative limits: a rigidly vibrating sphere much smaller than the wavelength radiates the Larmor power q²a²/(6πε₀c³), and a flat face much larger than the wavelength approaches the sheet result E = μ₀cK/2. (3) Poynting's theorem closes: surface-integrated flux plus the rate of change of field energy equals the mechanical power fed to the moving charges, to 1e-6 under mesh and time-step halving. (4) The computed peak flux is reported against the two ceilings below.
 - **Falsification.** The flux claim is retired under Maxwell–Lorentz electrodynamics if the solved peak flux, for every charge density and speed a solid can sustain, stays more than ten orders of magnitude below the claimed value. The first bound already places it eighteen orders below.
 - **Stop rule.** Stop after the sphere if (3) closes and the peak flux respects the ceiling. The cone adds geometry, not physics.
-- **First bound.** Take a surface field of 10¹¹ V/m and a speed of 10⁴ m/s, both beyond any material. The flux convected with the surface is at most ε₀E²v = `[receipt: omega/priority_bounds_results.json :: convective_flux_ceiling_W_m2 = 8.8542e14]` W/m². The intensity radiated by the most favourable geometry, an unbounded sheet, is `[receipt: omega/priority_bounds_results.json :: radiated_flux_ceiling_W_m2 = 7.3836e9]` W/m². The claim exceeds the larger by a factor of `[receipt: omega/priority_bounds_results.json :: pais_flux_shortfall = 1.1294e18]`.
+- **First bound.** Take a surface field of 10¹¹ V/m and a speed of 10⁴ m/s, both beyond any material. The flux carried with the surface is of order ε₀E²v = `[receipt: omega/priority_bounds_results.json :: surface_flux_scale_W_m2 = 8.8542e14]` W/m², and the claim exceeds that by a factor of `[receipt: omega/priority_bounds_results.json :: claim_over_surface_scale = 1.1294e18]`. A free-standing sheet carrying the same current radiates `[receipt: omega/priority_bounds_results.json :: sheet_radiated_flux_W_m2 = 7.3836e9]` W/m² to each side. These are scales, not ceilings, as an earlier version of this bound called them: the solved sphere exceeds the first by a factor of at most `[receipt: omega/max_sphere_results.json :: conductor.combined_surface_coefficient = 1.5053]`.
 
 ## FD · P0
 
@@ -166,7 +166,7 @@ A value cited in square brackets as `receipt:` followed by a file, a key and the
 ## COR · P0
 
 - **Claim under test.** None. This row is infrastructure: every cited source and every tracked result is traceable and reproducible.
-- **Baseline.** `omega/replay.mjs` regenerates 17 Node receipts and `verify_receipts.py` replays 37 Python ones; all reproduce, after three stale receipts were regenerated. Both verifiers compare relatively, with absolute floors confined to residuals and to the paths declared in `receipt_policy.json`. Sources are cited inline in prose, with no registry.
+- **Baseline.** `omega/replay.mjs` regenerates 17 Node receipts and `verify_receipts.py` replays 38 Python ones; all reproduce, after three stale receipts were regenerated. Both verifiers compare relatively, with absolute floors confined to residuals and to the paths declared in `receipt_policy.json`. Sources are cited inline in prose, with no registry.
 - **Task.** (1) Build a source registry with one record per cited DOI, patent or URL: title, authors, date retrieved, and a content hash or the reason none is stored. (2) Add a check that every link in `omega/*.md` appears in the registry. (3) Resolve each name in the Literature scope against one authority identifier, or mark it unresolved.
 - **Blocking input.** in-repo
 - **Acceptance.** `verify_receipts.py` and `omega/replay.mjs` exit zero in CI; the link check passes; every name in the Literature scope carries an identifier or an explicit "unresolved".
@@ -273,11 +273,22 @@ A value cited in square brackets as `receipt:` followed by a file, a key and the
 The table ranks twelve rows equally at P0. This order is a suggestion for working through them, cheapest decisive step first.
 
 1. COR. Its receipt work is done: every tracked receipt now reproduces under both verifiers. The source registry remains.
-2. MAX, because its result decides whether PAIS and MHO keep a physical premise.
+2. MAX. The sphere is solved and the outcome is recorded below. Whether it retires the flux claim, and with it the physical premise of PAIS and MHO, is the open decision.
 3. The remaining in-repo rows: SPACETIME, BEC, VTX, RAD, MHO. The reference solve SO needs is already in `priority_bounds.py`.
 4. The public-record rows: PAIS, FD, SO, FUS, PCFD.
 5. The archival rows, each bounded by its stop rule.
 6. The laboratory rows wait for a plan sealed with `metrology/replication.py`. Their in-repo parts can proceed.
+
+## Recorded outcomes
+
+An outcome is recorded here when work on a row produces one. Recording it does not remove the row. A row leaves the table by the three exits above, and that decision is the maintainer's.
+
+- **MAX, the solve.** The sphere is solved exactly for bound charge and for a conductor ([MAX_SPHERE.md](MAX_SPHERE.md)). The largest flux at the surface is σ²/ε₀ times a speed no larger than `[receipt: omega/max_sphere_results.json :: conductor.combined_surface_coefficient = 1.5053]` times the surface speed, at any frequency. Without a field ceiling, the claimed flux at 10⁴ m/s needs `[receipt: omega/max_sphere_results.json :: conductor.field_needed_over_schwinger = 65.46]` Schwinger fields at the surface.
+- **MAX, acceptance.** (1) is met. (2) is met for the small sphere; its flat-face clause was mis-specified, because a sphere has no flat face and neither solved sphere approaches a free-standing sheet. (3) is met in the cycle average and at every instant in source-free regions; it is not evaluated at every instant across the charged surface, which needs second-order fields. (4) is reported.
+- **MAX, falsification.** Met for the conducting sphere the task names, at every frequency and radius: `[receipt: omega/max_sphere_results.json :: conductor.ten_orders_met_everywhere = true]`, at `[receipt: omega/max_sphere_results.json :: conductor.smallest_orders_below_claim = 17.875]` orders below the claim. Met for any solid moving rigidly, with either boundary condition: `[receipt: omega/max_sphere_results.json :: rigid.ten_orders_met = true]`, at `[receipt: omega/max_sphere_results.json :: rigid.orders_below_claim = 18.030]` orders below. Not met everywhere for a hollow bound-charge shell driven in phase at any frequency: `[receipt: omega/max_sphere_results.json :: bound.ten_orders_met_everywhere = false]`. The standing wave inside such a shell comes within ten orders of the claim beyond a frequency times radius of `[receipt: omega/max_sphere_results.json :: bound.ten_orders_frequency_radius_Hz_m = 3.0215e14]` Hz·m, which is `[receipt: omega/max_sphere_results.json :: rigid.ten_orders_threshold_over_rigid_limit = 5.2588e10]` times beyond rigid motion of a solid. The condition bounds charge density and speed and does not say whether that case counts.
+- **MAX, stop rule.** Reached, once the ceiling it names is replaced by the exact maximum. The cone is not solved. For translation within the rigid limit it cannot change the result, because the field there is the static field carried along whatever the shape; its spin is not covered by that argument.
+- **MAX, status.** Not retired. The open decision is whether the hollow-shell case counts against the falsification condition.
+- **MAX, first bound corrected.** The first bound called ε₀E²v a ceiling and called the unbounded sheet the most favourable radiator. Both statements were wrong, and it did not consider the field inside a hollow shell. The MAX row above and `omega/priority_bounds.py` now say so. Three receipt keys were renamed and no value changed.
 
 ## Sources
 

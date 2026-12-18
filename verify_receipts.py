@@ -19,11 +19,12 @@ Comparison rule. Integers, booleans, strings, null and key sets are compared
 exactly: a changed count, verdict or structure is a failure. Floating point is
 compared RELATIVELY, tol = 1e-9 * |expected|, with no blanket absolute floor.
 
-That last point is deliberate and differs from the Node verifier, which uses
-tol = 1e-10 + 1e-9*|expected|. A flat floor leaves every value smaller than
-the floor unchecked, and this repository reports results far below 1e-10: the
-R32 acceleration bound is 8.25e-21, so that rule admits any change at all to
-the headline figure. A tampered bound passed an early draft of this gate.
+That last point is deliberate. The Node verifier used to compare with
+tol = 1e-10 + 1e-9*|expected|, and an early draft of this gate copied it. A
+flat floor leaves every value smaller than the floor unchecked, and this
+repository reports results far below 1e-10: the R32 acceleration bound is
+8.25e-21, so that rule admits any change at all to the headline figure. A
+tampered bound passed that draft. Both verifiers now use the rule below.
 
 An absolute floor is correct only where a quantity is meant to be zero, so it
 is granted in two narrow ways and never to a result:
@@ -65,6 +66,7 @@ STDOUT_RECEIPTS = {
 MODULE_RECEIPTS = {
     "omega.r34": "omega/r34_results.json",
     "omega.priority_bounds": "omega/priority_bounds_results.json",
+    "omega.max_sphere": "omega/max_sphere_results.json",
 }
 
 EMPTY_POLICY = {"provenance_paths": {}, "relative_tolerances": {},

@@ -59,13 +59,21 @@ def vacuum_nonlinearity(field):
     return ALPHA/(45*pi)*ratio**2
 
 
-def surface_flux_ceiling(field=SURFACE_FIELD_CEILING, speed=SPEED_CEILING):
-    """Largest Poynting flux at a charged surface moving tangentially, W/m^2.
+def surface_flux_scale(field=SURFACE_FIELD_CEILING, speed=SPEED_CEILING):
+    """Scale of the Poynting flux at a charged surface moving tangentially, W/m^2.
 
     Surface charge sigma = eps0 E gives normal field E. Convecting it at speed
-    v gives sheet current K = sigma v and a tangential field of at most mu0 K,
-    so |E x B|/mu0 <= eps0 E^2 v. This flux circulates with the surface. It is
-    not radiated power.
+    v gives sheet current K = sigma v, and the tangential field jumps by mu0 K
+    across the surface, so |E x B|/mu0 is of order eps0 E^2 v. This flux
+    circulates with the surface. It is not radiated power.
+
+    This is a scale, not a ceiling. It is exact for slow rigid translation,
+    where B = v x E/c^2 whatever the shape. The sphere solution in
+    max_sphere.py gives one third of it for rotation, and for vibration up to
+    1.216 times it with bound charge and 1.468 times it on a conductor, once
+    the sphere is comparable with the wavelength. An earlier version of this
+    function was named a ceiling and claimed the tangential field was at most
+    mu0 K; that holds in the static limit only.
     """
     _positive(field, speed)
     if speed >= C:
@@ -78,9 +86,14 @@ def sheet_radiation_flux(field=SURFACE_FIELD_CEILING, speed=SPEED_CEILING):
 
     A planar sheet current K(t) radiates E = mu0 c K/2 to each side at every
     frequency, so S = mu0 c K^2/4 = eps0 E^2 v^2/(4 c) at velocity amplitude v.
-    The unbounded sheet is the most favourable radiator. A finite source adds
-    geometric dilution and, when small against the wavelength, multipole
-    suppression.
+
+    The sheet is a reference, not the most favourable radiator, as an earlier
+    version of this docstring claimed. It sends half its power to each side,
+    and the solved sphere does not approach it. With the same surface current, the
+    sphere in max_sphere.py sends four times this intensity from its equator,
+    at an interior antinode when the charge is bound and at any large kR when
+    it is a conductor; and the standing wave inside a hollow bound-charge
+    shell is larger again by (kR)^2.
     """
     _positive(field, speed)
     if speed >= C:
@@ -190,7 +203,7 @@ def rayleigh_rigid_rigid(lower=2.6, upper=3.6):
 
 def report():
     field = schwinger_field()
-    convective = surface_flux_ceiling()
+    surface = surface_flux_scale()
     cosmic = isotropic_flux(COSMIC_RAY_ENERGY_DENSITY)
     recoil = photon_recoil(1e-3)
     rayleigh, wavenumber = rayleigh_rigid_rigid()
@@ -202,10 +215,10 @@ def report():
         vacuum_nonlinearity_at_ceiling=vacuum_nonlinearity(SURFACE_FIELD_CEILING),
         surface_charge_ceiling_C_m2=EPS0*SURFACE_FIELD_CEILING,
         speed_ceiling_m_s=SPEED_CEILING,
-        convective_flux_ceiling_W_m2=convective,
-        radiated_flux_ceiling_W_m2=sheet_radiation_flux(),
+        surface_flux_scale_W_m2=surface,
+        sheet_radiated_flux_W_m2=sheet_radiation_flux(),
         claimed_pais_flux_W_m2=CLAIMED_PAIS_FLUX,
-        pais_flux_shortfall=CLAIMED_PAIS_FLUX/convective,
+        claim_over_surface_scale=CLAIMED_PAIS_FLUX/surface,
         planck_force_N=planck_force(),
         planck_force_quarter_N=planck_force(1/4),
         planck_force_einstein_N=planck_force(1/(8*pi)),

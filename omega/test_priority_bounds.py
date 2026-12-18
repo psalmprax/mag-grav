@@ -20,33 +20,48 @@ class PriorityBounds(unittest.TestCase):
             with self.assertRaises(ValueError):
                 b.vacuum_nonlinearity(bad)
 
-    def test_flux_ceilings(self):
+    def test_flux_scales(self):
         field, speed = 3e9, 250.0
-        convective = b.surface_flux_ceiling(field, speed)
-        # Recompute from the fields: E = sigma/eps0, B <= mu0 sigma v, S = E B/mu0.
+        convective = b.surface_flux_scale(field, speed)
+        # Recompute from the fields: E = sigma/eps0, tangential jump mu0 sigma v, S = E B/mu0.
         sigma, mu0 = b.EPS0*field, 1/(b.EPS0*b.C**2)
         self.assertAlmostEqual(convective/((sigma/b.EPS0)*(mu0*sigma*speed)/mu0), 1, places=12)
         # Sheet radiation: E = mu0 c K/2 to each side, S = E^2/(mu0 c).
         radiated = (mu0*b.C*sigma*speed/2)**2/(mu0*b.C)
         self.assertAlmostEqual(b.sheet_radiation_flux(field, speed)/radiated, 1, places=12)
-        # Radiated intensity is smaller than the convected flux by exactly v/4c.
+        # The sheet's radiated intensity is the convected scale times exactly v/4c.
         self.assertAlmostEqual(b.sheet_radiation_flux(field, speed)/convective, speed/(4*b.C), places=18)
-        self.assertAlmostEqual(b.surface_flux_ceiling(field, 2*speed)/convective, 2, places=12)
+        self.assertAlmostEqual(b.surface_flux_scale(field, 2*speed)/convective, 2, places=12)
         self.assertAlmostEqual(b.sheet_radiation_flux(field, 2*speed)/b.sheet_radiation_flux(field, speed), 4, places=12)
-        for function in (b.surface_flux_ceiling, b.sheet_radiation_flux):
+        for function in (b.surface_flux_scale, b.sheet_radiation_flux):
             for bad in ((field, b.C), (field, 2*b.C), (0, speed), (field, 0), (-field, speed),
                         (float('nan'), speed), (field, float('inf')), (True, speed)):
                 with self.assertRaises(ValueError):
                     function(*bad)
 
-    def test_claim_exceeds_generous_ceiling(self):
+    def test_claim_exceeds_the_surface_scale(self):
         r = b.report()
-        self.assertGreater(r['convective_flux_ceiling_W_m2'], r['radiated_flux_ceiling_W_m2'])
-        self.assertAlmostEqual(r['pais_flux_shortfall']*r['convective_flux_ceiling_W_m2']/b.CLAIMED_PAIS_FLUX, 1, places=12)
-        # The decision is insensitive to the ceilings: a further factor of a
-        # thousand in field and in speed still leaves the claim nine orders above.
-        extreme = b.surface_flux_ceiling(1e3*b.SURFACE_FIELD_CEILING, 1e3*b.SPEED_CEILING)
+        self.assertGreater(r['surface_flux_scale_W_m2'], r['sheet_radiated_flux_W_m2'])
+        self.assertAlmostEqual(r['claim_over_surface_scale']*r['surface_flux_scale_W_m2']/b.CLAIMED_PAIS_FLUX, 1, places=12)
+        # The decision is insensitive to the assumed field and speed: a further
+        # factor of a thousand in each still leaves the claim nine orders above.
+        extreme = b.surface_flux_scale(1e3*b.SURFACE_FIELD_CEILING, 1e3*b.SPEED_CEILING)
         self.assertGreater(b.CLAIMED_PAIS_FLUX/extreme, 1e9)
+
+    def test_scale_is_not_a_ceiling(self):
+        # The exact sphere solution exceeds the scale by a bounded factor at the
+        # surface and has no such bound at an interior focus. Both are recorded
+        # so this module cannot again be read as giving an upper limit.
+        from omega import max_sphere
+        for model, low, high in (('bound', 1.21, 1.22), ('conductor', 1.46, 1.47)):
+            gain, _ = max_sphere.surface_gain_maximum(model)
+            self.assertGreater(gain, low)
+            self.assertLess(gain, high)
+        self.assertGreater(max_sphere.sheet_ratio(1.5), 3.9)
+        self.assertGreater(max_sphere.sheet_ratio(40.0, 'conductor'), 3.9)
+        scale = b.surface_flux_scale()
+        self.assertGreater(max_sphere.focus_flux(1.0, 1e12), scale)
+        self.assertLess(max_sphere.focus_flux(0.1, 1e9), scale)
 
     def test_planck_force_is_the_only_scale(self):
         force = b.planck_force()
