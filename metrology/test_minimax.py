@@ -1,9 +1,9 @@
 from random import Random
 from unittest import TestCase, main
 from fractions import Fraction as F
-from certified_minimax import analyze_certified, min_error, verify
-from force_contrast import LABELS
-from test_forces import fixture
+from metrology.certified_minimax import analyze_certified, min_error, verify
+from metrology.force_contrast import LABELS
+from metrology.test_forces import fixture
 
 class Minimax(TestCase):
     def test_seeded_exact_certificate(self):

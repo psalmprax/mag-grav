@@ -2,7 +2,7 @@ from random import Random
 from unittest import TestCase
 from scipy.optimize import linprog
 from fractions import Fraction as F
-from paired_budget import analyze,budget,q
+from metrology.paired_budget import analyze,budget,q
 
 def row(m,r,em,er):
     return {"specimen":str(m),"reference":str(r),

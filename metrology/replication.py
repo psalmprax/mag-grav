@@ -3,8 +3,8 @@ from fractions import Fraction as F
 import hashlib
 import json
 import re
-from force_contrast import exact
-from certified_minimax import analyze_certified
+from metrology.force_contrast import exact
+from metrology.certified_minimax import analyze_certified
 
 _HEX = re.compile(r"[0-9a-f]{64}")
 _ID = re.compile(r"[A-Za-z0-9_-]{1,48}")

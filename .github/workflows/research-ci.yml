@@ -25,6 +25,18 @@ jobs:
           cache: pip
       - run: python -m pip install -r requirements.txt
       - run: python verify_unified.py
+  receipts:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python verify_receipts.py
   spectral:
     runs-on: ubuntu-latest
     steps:

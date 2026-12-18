@@ -1,0 +1,9 @@
+[tool.pytest.ini_options]
+# Physics regression TestCases live inside the r##_*.py research modules
+# themselves, not in separate test_*.py files; verify_all.py loads them by
+# that filename glob. Mirror it here so a plain `pytest` from the repository
+# root collects the same suite the CI gate runs.
+python_files = ["test_*.py", "r[0-9][0-9]_*.py"]
+testpaths = ["."]
+norecursedirs = [".git", "__pycache__", "verification_r22_shards",
+                 "verification_r22_timeout_probe"]

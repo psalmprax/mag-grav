@@ -1,6 +1,6 @@
 """Minimum-error linear contrast with an exact rational primal-dual certificate."""
 from fractions import Fraction as F
-from force_contrast import solve
+from metrology.force_contrast import solve
 
 def dot(a,b):
     return sum((x*y for x,y in zip(a,b,strict=True)),F(0))
@@ -54,7 +54,7 @@ def min_error(columns, target, limits):
 
 def analyze_certified(document):
     """Readout only; it cannot establish that the calibration assumptions hold."""
-    from force_contrast import analyze, exact, LABELS
+    from metrology.force_contrast import analyze, exact, LABELS
     base=analyze(document)
     if base["result"]=="not_identified":return base
     rows=document["readings"]; t0=exact(rows[0]["t"])

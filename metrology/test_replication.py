@@ -1,6 +1,6 @@
 from fractions import Fraction as F
-from test_forces import fixture
-from replication import evaluate,seal
+from metrology.test_forces import fixture
+from metrology.replication import evaluate,seal
 from unittest import TestCase
 
 def record(signal=0,push=0,jitter=0):

@@ -3,7 +3,7 @@ from fractions import Fraction as F
 from random import Random
 from unittest import TestCase, main
 
-from force_contrast import LABELS, analyze
+from metrology.force_contrast import LABELS, analyze
 
 
 def fixture(d=F(3,4), signal=0, artifact=F(3,4), jitter=0, error=None):

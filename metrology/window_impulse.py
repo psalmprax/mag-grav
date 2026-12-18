@@ -5,7 +5,7 @@ field momentum. Positive is up. See omega/R33_IMPULSE.md for the model.
 """
 from fractions import Fraction as Q
 import json
-from .force_contrast import LABELS, analyze, exact
+from metrology.force_contrast import LABELS, analyze, exact
 
 
 def bound(value):

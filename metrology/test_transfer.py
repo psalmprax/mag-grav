@@ -1,7 +1,7 @@
 from random import Random
 from unittest import TestCase
 from scipy.optimize import linprog
-from reference_transfer import solve,verify_witness,q
+from metrology.reference_transfer import solve,verify_witness,q
 
 def row(v,e):
     return {"estimate":str(v),"hard_error_bound":str(e)}

@@ -1,0 +1,17 @@
+{
+  "_comment": [
+    "Declared concessions for verify_receipts.py. Every entry widens or skips a",
+    "comparison, so each carries its reason and the default stays the strict rule",
+    "used by omega/r32_verify_receipt.mjs. Keep this file short: a growing list is",
+    "a sign that receipts are recording environment state instead of results."
+  ],
+  "provenance_paths": {
+    "results_r27.json.environment": "Records the interpreter and library versions the run used. Provenance, not a computed result: the values differ on every machine with different pins, so the key set is checked and the values are not."
+  },
+  "relative_tolerances": {
+    "results_r36.json.convergence_ratio": {
+      "tolerance": 1e-6,
+      "reason": "Ratio of successive residuals that are themselves of order 1e-10 to 1e-12. Dividing two near-zero quantities amplifies roundoff, so this field is reproducible to about 8 significant figures, not the 1e-9 the default rule asks for. Observed spread across NumPy 2.3.5 and 2.5.3 is 3.1e-8 relative."
+    }
+  }
+}

@@ -14,9 +14,13 @@ def main():
     subprocess.run([sys.executable, str(ROOT / "verify_all.py")], cwd=ROOT,
                    env=env, check=True)
     print("=== Bounded-force metrology suite ===", flush=True)
-    metrology = ROOT / "metrology"
-    sys.path.insert(0, str(metrology))
-    suite = unittest.defaultTestLoader.discover(str(metrology), pattern="test_*.py")
+    # Discover as the metrology package, not via a sys.path insert of its
+    # directory: the flat form shadowed intra-package names and left
+    # `import metrology.replication` broken outside this runner.
+    sys.path.insert(0, str(ROOT))
+    suite = unittest.defaultTestLoader.discover(str(ROOT / "metrology"),
+                                                pattern="test_*.py",
+                                                top_level_dir=str(ROOT))
     if not suite.countTestCases():
         raise RuntimeError("No metrology tests discovered")
     if not unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful():
