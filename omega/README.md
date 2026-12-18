@@ -1,5 +1,7 @@
 # MAG-GRAV OMEGA R1 — consolidated discovery foundation
 
+[Active research priorities](CONSOLIDATED_RESEARCH_TODO.md) · [R33 impulse benchmark](R33_IMPULSE.md)
+
 Goal: complete self-contained sustained lift, stable hover and safe return with onboard activation energy, no manufactured external support, aerodynamic/ionic lift, expelled mass or directed radiation. Natural external exchange allowed, isolated center-of-energy acceleration is not. Gravity modification and conventional lift are distinct. No antigravity evidence, scientific blocker closure or superiority over other laboratories claimed.
 
 ## Implemented
