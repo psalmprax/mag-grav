@@ -1,0 +1,25 @@
+test_bound (r25_bound.BoundTests.test_bound) ... ok
+test_budget (r25_bound.BoundTests.test_budget) ... ok
+test_contact (r25_bound.BoundTests.test_contact) ... ok
+test_controls (r25_bound.BoundTests.test_controls) ... ok
+test_defect (r25_bound.BoundTests.test_defect) ... ok
+test_endpoint (r25_bound.BoundTests.test_endpoint) ... ok
+test_energy (r25_bound.BoundTests.test_energy) ... ok
+test_free_limit (r25_bound.BoundTests.test_free_limit) ... ok
+test_initial_hit (r25_bound.BoundTests.test_initial_hit) ... ok
+test_near_boundary_no_premature_hit (r25_bound.BoundTests.test_near_boundary_no_premature_hit) ... ok
+test_radiation_only (r25_bound.BoundTests.test_radiation_only) ... ok
+test_small_oscillation (r25_bound.BoundTests.test_small_oscillation) ... ok
+test_static_equilibrium (r25_bound.BoundTests.test_static_equilibrium) ... ok
+test_static_invariant (r25_bound.BoundTests.test_static_invariant) ... ok
+test_static_stress (r25_bound.BoundTests.test_static_stress) ... ok
+test_support_reject (r25_bound.BoundTests.test_support_reject) ... ok
+test_symmetric_vacuum (r25_bound.BoundTests.test_symmetric_vacuum) ... ok
+test_vacuum_equilibrium (r25_bound.BoundTests.test_vacuum_equilibrium) ... ok
+test_zero_momentum (r25_bound.BoundTests.test_zero_momentum) ... ok
+test_zero_radiation (r25_bound.BoundTests.test_zero_radiation) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.168s
+
+OK

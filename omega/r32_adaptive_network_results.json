@@ -1,0 +1,604 @@
+{
+  "kernels": 630,
+  "adaptive": [
+    {
+      "targetHz": 63960.21490668313,
+      "scenario": 1,
+      "candidates": 13,
+      "feasible": 10,
+      "best": {
+        "lambda": 1.1,
+        "target": 134.5179641420417,
+        "seeds": 22.816077861982752,
+        "seedRatio": 0.05211861583500115,
+        "input": 460.58821544550284,
+        "efficiency": 0.2920568951420729,
+        "sourceOnlyLower": 0.25515988042694465,
+        "heat": 275.1839381740957,
+        "residual": 50.742661859269646,
+        "remainder": 0.14365044010865083,
+        "depth": 15,
+        "nodes": 437,
+        "error": 1.802015541944177e-9,
+        "evaluated": 1193598,
+        "policy": {
+          "1/0.025/0.4/16": 437
+        },
+        "rootSplit": [
+          292.7721375835201,
+          145
+        ]
+      },
+      "refinement": [
+        {
+          "step": 0.02,
+          "efficiency": 0.29205689629966747,
+          "seedRatio": 0.05211861591737613,
+          "error": 1.1244638269873465e-10
+        },
+        {
+          "step": 0.01,
+          "efficiency": 0.29205689637198595,
+          "seedRatio": 0.05211861592252232,
+          "error": 7.026888327849376e-12
+        }
+      ],
+      "incumbent": {
+        "efficiency": 0.2916404662938369,
+        "seedRatio": 0.06727657322732869
+      },
+      "searchEvaluations": 15516774
+    },
+    {
+      "targetHz": 63960.21490668313,
+      "scenario": 0.25,
+      "candidates": 13,
+      "feasible": 11,
+      "best": {
+        "lambda": 1,
+        "target": 354.55544312783786,
+        "seeds": 34.06693565842622,
+        "seedRatio": 0.077818875925896,
+        "input": 471.83907324194627,
+        "efficiency": 0.7514329847499328,
+        "sourceOnlyLower": 0.7320897790309174,
+        "heat": 107.66394789376749,
+        "residual": 9.105520820946701,
+        "remainder": 0.5141599334995921,
+        "depth": 15,
+        "nodes": 437,
+        "error": 3.1067681964135375e-9,
+        "evaluated": 1193598,
+        "policy": {
+          "0.25/0.025/0.4/16": 436,
+          "0.25/0.001/0.4/24": 1
+        },
+        "rootSplit": [
+          292.7721375835201,
+          145
+        ]
+      },
+      "refinement": [
+        {
+          "step": 0.02,
+          "efficiency": 0.75143298757979,
+          "seedRatio": 0.07781887606928303,
+          "error": 1.936821830727339e-10
+        },
+        {
+          "step": 0.01,
+          "efficiency": 0.7514329877562815,
+          "seedRatio": 0.07781887607822562,
+          "error": 1.2121813335012517e-11
+        }
+      ],
+      "incumbent": {
+        "efficiency": 0.7500231015002468,
+        "seedRatio": 0.0972953836297368
+      },
+      "searchEvaluations": 15516774
+    },
+    {
+      "targetHz": 63960.21490668313,
+      "scenario": 0.05,
+      "candidates": 13,
+      "feasible": 11,
+      "best": {
+        "lambda": 1,
+        "target": 448.4669054548932,
+        "seeds": 38.01978412350738,
+        "seedRatio": 0.08684834154447255,
+        "input": 475.7919217070274,
+        "efficiency": 0.9425693985007173,
+        "sourceOnlyLower": 0.937581646006603,
+        "heat": 24.297584347654155,
+        "residual": 2.312828097669509,
+        "remainder": 0.714602101280371,
+        "depth": 14,
+        "nodes": 437,
+        "error": 3.5846135805811547e-9,
+        "evaluated": 1193598,
+        "policy": {
+          "0.05/0.025/0.4/16": 436,
+          "0.05/0.001/0.4/24": 1
+        },
+        "rootSplit": [
+          292.7721375835201,
+          145
+        ]
+      },
+      "refinement": [
+        {
+          "step": 0.02,
+          "efficiency": 0.9425694019647443,
+          "seedRatio": 0.08684834170813975,
+          "error": 2.2344066138278157e-10
+        },
+        {
+          "step": 0.01,
+          "efficiency": 0.942569402180736,
+          "seedRatio": 0.08684834171834473,
+          "error": 1.3937820386695368e-11
+        }
+      ],
+      "incumbent": {
+        "efficiency": 0.904790695557076,
+        "seedRatio": 0.0040574897578465
+      },
+      "searchEvaluations": 15516774
+    },
+    {
+      "targetHz": 63960.21490668313,
+      "scenario": "frequencyLoss",
+      "candidates": 13,
+      "feasible": 11,
+      "best": {
+        "lambda": 1,
+        "target": 56.55317777850382,
+        "seeds": 37.076548600895705,
+        "seedRatio": 0.08469371487540611,
+        "input": 474.8486861844158,
+        "efficiency": 0.11909726071462776,
+        "sourceOnlyLower": 0.04449033528062823,
+        "heat": 392.4314559572547,
+        "residual": 25.81760736785912,
+        "remainder": 0.04644457440003368,
+        "depth": 15,
+        "nodes": 437,
+        "error": 1.0664410269801773e-9,
+        "evaluated": 1193598,
+        "policy": {
+          "4/0.05/0.4/16": 4,
+          "2/0.05/0.4/16": 44,
+          "1/0.025/0.4/16": 76,
+          "1/1/0.4/6": 187,
+          "1/0.1/0.4/12": 124,
+          "2/4/0.4/4": 2
+        },
+        "rootSplit": [
+          383.7721375835201,
+          54
+        ]
+      },
+      "refinement": [
+        {
+          "step": 0.02,
+          "efficiency": 0.11909726134820557,
+          "seedRatio": 0.08469371508313236,
+          "error": 6.620056085976237e-11
+        },
+        {
+          "step": 0.01,
+          "efficiency": 0.11909726138748856,
+          "seedRatio": 0.08469371509600218,
+          "error": 4.118852177203202e-12
+        }
+      ],
+      "incumbent": null,
+      "searchEvaluations": 15516774
+    },
+    {
+      "targetHz": 182670,
+      "scenario": 1,
+      "candidates": 13,
+      "feasible": 10,
+      "best": {
+        "lambda": 1.1,
+        "target": 57.77735024709007,
+        "seeds": 7.315030216921859,
+        "seedRatio": 0.04772273463303985,
+        "input": 160.5969046352719,
+        "efficiency": 0.3597662755599614,
+        "sourceOnlyLower": 0.3292125714253866,
+        "heat": 86.81045981274217,
+        "residual": 15.931894250149416,
+        "remainder": 0.07720006477633704,
+        "depth": 11,
+        "nodes": 153,
+        "error": 1.62216021125975e-9,
+        "evaluated": 406350,
+        "policy": {
+          "1/0.025/0.4/16": 153
+        },
+        "rootSplit": [
+          102.28187441835004,
+          51
+        ]
+      },
+      "refinement": [
+        {
+          "step": 0.02,
+          "efficiency": 0.3597662767379287,
+          "seedRatio": 0.047722734696576535,
+          "error": 1.0122357128616741e-10
+        },
+        {
+          "step": 0.01,
+          "efficiency": 0.35976627681151985,
+          "seedRatio": 0.04772273470054585,
+          "error": 6.325449612370128e-12
+        }
+      ],
+      "incumbent": {
+        "efficiency": 0.3591013542696536,
+        "seedRatio": 0.05957078550168601
+      },
+      "searchEvaluations": 5282550
+    },
+    {
+      "targetHz": 182670,
+      "scenario": 0.25,
+      "candidates": 13,
+      "feasible": 11,
+      "best": {
+        "lambda": 1,
+        "target": 128.82574865929433,
+        "seeds": 10.20821323780988,
+        "seedRatio": 0.06659765400538324,
+        "input": 163.49008765615991,
+        "efficiency": 0.7879728398594475,
+        "sourceOnlyLower": 0.7738523284086629,
+        "heat": 31.76980632736312,
+        "residual": 2.6715504710454794,
+        "remainder": 0.2229817679717856,
+        "depth": 11,
+        "nodes": 153,
+        "error": 2.63309660947744e-9,
+        "evaluated": 406350,
+        "policy": {
+          "0.25/0.025/0.4/16": 153
+        },
+        "rootSplit": [
+          102.28187441835004,
+          51
+        ]
+      },
+      "refinement": [
+        {
+          "step": 0.02,
+          "efficiency": 0.787972842317231,
+          "seedRatio": 0.06659765410524882,
+          "error": 1.6415263978432472e-10
+        },
+        {
+          "step": 0.01,
+          "efficiency": 0.7879728424705172,
+          "seedRatio": 0.06659765411147711,
+          "error": 1.0273485929145778e-11
+        }
+      ],
+      "incumbent": {
+        "efficiency": 0.7867095981890804,
+        "seedRatio": 0.08049186713422217
+      },
+      "searchEvaluations": 5282550
+    },
+    {
+      "targetHz": 182670,
+      "scenario": 0.05,
+      "candidates": 13,
+      "feasible": 11,
+      "best": {
+        "lambda": 1,
+        "target": 156.44741419073998,
+        "seeds": 11.137913159427498,
+        "seedRatio": 0.07266294988687932,
+        "input": 164.41978757777753,
+        "efficiency": 0.9515120807264984,
+        "sourceOnlyLower": 0.947988805478209,
+        "heat": 7.032652073656022,
+        "residual": 0.6679872869039297,
+        "remainder": 0.27173353524385185,
+        "depth": 11,
+        "nodes": 153,
+        "error": 2.9876802122432452e-9,
+        "evaluated": 406350,
+        "policy": {
+          "0.05/0.025/0.4/16": 152,
+          "0.05/0.001/0.4/24": 1
+        },
+        "rootSplit": [
+          102.28187441835004,
+          51
+        ]
+      },
+      "refinement": [
+        {
+          "step": 0.02,
+          "efficiency": 0.9515120836281176,
+          "seedRatio": 0.07266294999740515,
+          "error": 1.8623195694931564e-10
+        },
+        {
+          "step": 0.01,
+          "efficiency": 0.9515120838090418,
+          "seedRatio": 0.07266295000429665,
+          "error": 1.1616825387358231e-11
+        }
+      ],
+      "incumbent": {
+        "efficiency": 0.9512441808199005,
+        "seedRatio": 0.08732240336965273
+      },
+      "searchEvaluations": 5282550
+    },
+    {
+      "targetHz": 182670,
+      "scenario": "frequencyLoss",
+      "candidates": 13,
+      "feasible": 10,
+      "best": {
+        "lambda": 1.1,
+        "target": 28.127147778913525,
+        "seeds": 9.029294766370683,
+        "seedRatio": 0.05890647410617616,
+        "input": 162.3111691847207,
+        "efficiency": 0.1732915111153133,
+        "sourceOnlyLower": 0.12459302892147145,
+        "heat": 127.0509284567286,
+        "residual": 7.096719890788352,
+        "remainder": 0.036372900781254706,
+        "depth": 10,
+        "nodes": 153,
+        "error": 9.704136939236221e-10,
+        "evaluated": 406350,
+        "policy": {
+          "4/0.05/0.4/16": 1,
+          "2/0.05/0.4/16": 14,
+          "1/0.025/0.4/16": 138
+        },
+        "rootSplit": [
+          77,
+          76.28187441835004
+        ]
+      },
+      "refinement": [
+        {
+          "step": 0.02,
+          "efficiency": 0.173291511565559,
+          "seedRatio": 0.05890647413800401,
+          "error": 6.04440074150946e-11
+        },
+        {
+          "step": 0.01,
+          "efficiency": 0.1732915115936201,
+          "seedRatio": 0.05890647413998462,
+          "error": 3.762177646293235e-12
+        }
+      ],
+      "incumbent": null,
+      "searchEvaluations": 5282550
+    }
+  ],
+  "coherent": {
+    "evaluated": 180,
+    "bestDual": {
+      "T": 24,
+      "overlap": 0.75,
+      "phase": 1.5707963267948966,
+      "branch": "dual",
+      "lossScale": 1,
+      "steps": 750,
+      "initialEnergy": 4.075,
+      "seedEnergy": 0.07500000000000018,
+      "finalAction": [
+        0.015559970619635474,
+        0.0010267511122061222,
+        0.002534581993874743,
+        1.567392702446405,
+        1.5870583989767597
+      ],
+      "target": 3.154451101423165,
+      "residual": 0.06936254869070363,
+      "positiveWork": 4.155303940108971e-21,
+      "negativeWork": 2.088512450015961e-19,
+      "dissipation": 0.8511863487558257,
+      "efficiency": 0.7740984297970956,
+      "maxEnergy": 2.7819513560781875e-10,
+      "maxAction": 2.7819513563952603e-10,
+      "maxCoupling": 0.33798989873223334,
+      "minD": 0.01679796362976308
+    },
+    "bestSingle": {
+      "T": 24,
+      "overlap": 0.5,
+      "phase": 0,
+      "branch": "single",
+      "lossScale": 1,
+      "steps": 900,
+      "initialEnergy": 4.075,
+      "seedEnergy": 0.07500000000000018,
+      "finalAction": [
+        0.003995169692736881,
+        0.027032522307195,
+        0.6276846534516457,
+        0.7259476275312083,
+        0.7446916673372335
+      ],
+      "target": 1.470639294868442,
+      "residual": 1.325415030288629,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipation": 1.278945674454201,
+      "efficiency": 0.36089307849532315,
+      "maxEnergy": 9.543831301256253e-11,
+      "maxAction": 9.543874892835134e-11,
+      "maxCoupling": 0.28,
+      "minD": 0.01679796362976308
+    },
+    "fine": {
+      "T": 24,
+      "overlap": 0.75,
+      "phase": 1.5707963267948966,
+      "branch": "dual",
+      "lossScale": 1,
+      "steps": 3000,
+      "initialEnergy": 4.075,
+      "seedEnergy": 0.07500000000000018,
+      "finalAction": [
+        0.015559970607051618,
+        0.001026751147876792,
+        0.002534582048786181,
+        1.5673927028991521,
+        1.587058399425823
+      ],
+      "target": 3.154451102324975,
+      "residual": 0.06936254882153242,
+      "positiveWork": 4.155297405028732e-21,
+      "negativeWork": 2.0885123861155749e-19,
+      "dissipation": 0.8511863488491033,
+      "efficiency": 0.7740984300183987,
+      "maxEnergy": 1.080853167804327e-12,
+      "maxAction": 1.080853198354091e-12,
+      "maxCoupling": 0.33798989873223334,
+      "minD": 0.016797966881847665
+    },
+    "matchedSingle": {
+      "T": 24,
+      "overlap": 0.75,
+      "phase": 0,
+      "branch": "single",
+      "lossScale": 1,
+      "steps": 3000,
+      "initialEnergy": 4.075,
+      "seedEnergy": 0.07500000000000018,
+      "finalAction": [
+        0.0067136023738214,
+        0.2725937073451676,
+        0.7056668714960944,
+        0.5228624017628996,
+        0.542528098289563
+      ],
+      "target": 1.0653905000524626,
+      "residual": 1.9833755671778097,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipation": 1.0262339327682437,
+      "efficiency": 0.2614455214852669,
+      "maxEnergy": 3.6507947312827233e-13,
+      "maxAction": 3.6464355733946243e-13,
+      "maxCoupling": 0.33798989873223334,
+      "minD": 0.016797966881847665
+    },
+    "phaseScan": [
+      {
+        "phase": 0,
+        "target": 1.0410143779019638,
+        "positiveWork": 0.00006759537209696742,
+        "negativeWork": 0.00137181964477306,
+        "efficiency": 0.25545941350376744
+      },
+      {
+        "phase": 0.7853981633974483,
+        "target": 2.63044099777912,
+        "positiveWork": 0.00004790528336329505,
+        "negativeWork": 0.0019606654067029867,
+        "efficiency": 0.6454994048950227
+      },
+      {
+        "phase": 1.5707963267948966,
+        "target": 3.154451101423165,
+        "positiveWork": 4.155303940108971e-21,
+        "negativeWork": 2.088512450015961e-19,
+        "efficiency": 0.7740984297970956
+      },
+      {
+        "phase": 2.356194490192345,
+        "target": 2.63044099777912,
+        "positiveWork": 0.001960665406702991,
+        "negativeWork": 0.00004790528336329536,
+        "efficiency": 0.6451965602951719
+      },
+      {
+        "phase": 3.141592653589793,
+        "target": 1.0410143779019643,
+        "positiveWork": 0.0013718196447730408,
+        "negativeWork": 0.00006759537209696758,
+        "efficiency": 0.255377679946939
+      },
+      {
+        "phase": 3.9269908169872414,
+        "target": 0.13978424755054045,
+        "positiveWork": 0.0003588030922726581,
+        "negativeWork": 0.00004782942287109086,
+        "efficiency": 0.03429986273711063
+      },
+      {
+        "phase": 4.71238898038469,
+        "target": 0.019666008777174622,
+        "positiveWork": 5.763587543981752e-20,
+        "negativeWork": 1.2440932791733688e-20,
+        "efficiency": 0.0048260144238465325
+      },
+      {
+        "phase": 5.497787143782138,
+        "target": 0.13978424755054009,
+        "positiveWork": 0.000047829422871090635,
+        "negativeWork": 0.00035880309227266015,
+        "efficiency": 0.03430248021661553
+      }
+    ],
+    "phaseReflection": {
+      "pairs": 120,
+      "step": 0.02,
+      "maxTargetDelta": 1.3322676295501878e-15,
+      "maxActionDelta": 8.881784197001252e-16,
+      "maxWorkSwapDelta": 6.938893903907228e-17,
+      "maxEfficiencyDelta": 0.00038632339484834244,
+      "seedControl": {
+        "phase": 0.37,
+        "seedPhase": 0.1,
+        "lossScale": 1,
+        "brokenTargetDelta": 0.8618754382732159,
+        "restoredTargetDelta": 0
+      }
+    },
+    "recycle": [
+      {
+        "eta": 0,
+        "charge": 0.98,
+        "cycles": 20,
+        "output": 0.7586164612011537,
+        "remaining": 0,
+        "loss": 0.24138353879884628
+      },
+      {
+        "eta": 0.9,
+        "charge": 0.98,
+        "cycles": 20,
+        "output": 0.7701791212143787,
+        "remaining": 3.3831425304827377e-37,
+        "loss": 0.2298208787856213
+      },
+      {
+        "eta": 0.99,
+        "charge": 0.98,
+        "cycles": 20,
+        "output": 0.7713548027068612,
+        "remaining": 2.2760091202383885e-36,
+        "loss": 0.22864519729313879
+      }
+    ]
+  },
+  "physicalSuccess": false
+}

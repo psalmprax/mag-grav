@@ -1,0 +1,1418 @@
+{
+  "reference": {
+    "highHz": 28000000,
+    "lowHz": 63960.21490668313,
+    "pumpHz": 27936039.78509332,
+    "ratio": 437.7721375835201,
+    "oneStepDownconversionEnergyCeiling": 0.0022842933895243977
+  },
+  "evaluated": 216,
+  "winners": [
+    {
+      "direction": "down",
+      "seed": 0.25,
+      "g": 0.4,
+      "T": 12,
+      "det": 0,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 600,
+      "initialAction": [
+        1,
+        0,
+        0.25
+      ],
+      "finalAction": [
+        0.09232897479635695,
+        0.8394187713314077,
+        0.9750390793348424
+      ],
+      "actionLoss": [
+        0.02493726535773327,
+        0.043314988467706705,
+        0.1576946804705409
+      ],
+      "converted": 0.8394187713314077,
+      "targetEnergy": 0.8394187713314077,
+      "initialEnergy": 546.9651719794001,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 79.83679762427833,
+      "finalBareEnergy": 467.12837433737405,
+      "grossEfficiency": 0.001534684134080519,
+      "maxMR": 4.768563321988495e-11,
+      "maxEnergy": 3.3257284171596194e-11,
+      "minDamping": 3.838406486090358,
+      "pumpActionChange": 0.7250390793348424,
+      "pumpEnergyChange": 316.6768685126665
+    },
+    {
+      "direction": "down",
+      "seed": 1,
+      "g": 0.4,
+      "T": 6,
+      "det": 0,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 300,
+      "initialAction": [
+        1,
+        0,
+        1
+      ],
+      "finalAction": [
+        0.03832949105686122,
+        0.9279551442248806,
+        1.7855659700359454
+      ],
+      "actionLoss": [
+        0.013595173961005748,
+        0.020120190641345397,
+        0.16250936480282194
+      ],
+      "converted": 0.9279551442248806,
+      "targetEnergy": 0.9279551442248806,
+      "initialEnergy": 874.5442751670402,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 76.95127119863922,
+      "finalBareEnergy": 797.5930039056668,
+      "grossEfficiency": 0.0010610728016573418,
+      "maxMR": 1.4353318533721904e-10,
+      "maxEnergy": 7.181732492124268e-11,
+      "minDamping": 10.289248296338377,
+      "pumpActionChange": 0.7855659700359454,
+      "pumpEnergyChange": 343.1133279454714
+    },
+    {
+      "direction": "down",
+      "seed": 4,
+      "g": 0.4,
+      "T": 4,
+      "det": 0,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 200,
+      "initialAction": [
+        1,
+        0,
+        4
+      ],
+      "finalAction": [
+        0.008817525814553197,
+        0.9673340579567138,
+        4.636278742642528
+      ],
+      "actionLoss": [
+        0.007828175118525548,
+        0.016020240753572813,
+        0.34707555576219806
+      ],
+      "converted": 0.9673340579567138,
+      "targetEnergy": 0.9673340579567138,
+      "initialEnergy": 2184.8606879176004,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 155.0359095890119,
+      "finalBareEnergy": 2029.8247780390031,
+      "grossEfficiency": 0.0004427440446460153,
+      "maxMR": 6.67738753179492e-10,
+      "maxEnergy": 1.336517957498923e-10,
+      "minDamping": 36.13625994147743,
+      "pumpActionChange": 0.6362787426425278,
+      "pumpEnergyChange": 277.90882652293135
+    },
+    {
+      "direction": "down",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": 0,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 100,
+      "initialAction": [
+        1,
+        0,
+        16
+      ],
+      "finalAction": [
+        0.0014086915427966667,
+        0.9866204956047966,
+        16.347345381872305
+      ],
+      "actionLoss": [
+        0.00394822488873988,
+        0.008022586103634072,
+        0.6472976933116956
+      ],
+      "converted": 0.9866204956047966,
+      "targetEnergy": 0.9866204956047966,
+      "initialEnergy": 7426.126338919841,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 284.45804259593876,
+      "finalBareEnergy": 7141.668292659943,
+      "grossEfficiency": 0.00013285802726436033,
+      "maxMR": 8.462794909291915e-9,
+      "maxEnergy": 4.980052779470256e-10,
+      "minDamping": 140.22225518343143,
+      "pumpActionChange": 0.3473453818723051,
+      "pumpEnergyChange": 151.71078492013078
+    },
+    {
+      "direction": "up",
+      "seed": 0.25,
+      "g": 0.4,
+      "T": 8,
+      "det": 0,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 400,
+      "initialAction": [
+        0,
+        1,
+        0.25
+      ],
+      "finalAction": [
+        0.22550498149993228,
+        0.7160546315597394,
+        0.0013943009100029424
+      ],
+      "actionLoss": [
+        0.003615588859192805,
+        0.05482479808980017,
+        0.01948512873608891
+      ],
+      "converted": 0.22550498149993228,
+      "targetEnergy": 98.7197977869575,
+      "initialEnergy": 110.19303439588002,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 10.14819019075342,
+      "finalBareEnergy": 100.04484420741387,
+      "grossEfficiency": 0.8958805638503091,
+      "maxMR": 8.665068662594422e-12,
+      "maxEnergy": 2.0757026172440413e-11,
+      "minDamping": 0.41278747260505594,
+      "pumpActionChange": -0.24860569908999705,
+      "pumpEnergyChange": -108.58404260698339
+    },
+    {
+      "direction": "up",
+      "seed": 1,
+      "g": 0.4,
+      "T": 12,
+      "det": 0,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 600,
+      "initialAction": [
+        0,
+        1,
+        1
+      ],
+      "finalAction": [
+        0.864512640641869,
+        0.06690285017944166,
+        0.010160166700116581
+      ],
+      "actionLoss": [
+        0.023609528871611718,
+        0.04497498033812428,
+        0.1017176638188168
+      ],
+      "converted": 0.864512640641869,
+      "targetEnergy": 378.4595466617645,
+      "initialEnergy": 437.7721375835201,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 54.80801035794994,
+      "finalBareEnergy": 382.96412723975874,
+      "grossEfficiency": 0.8645126406418688,
+      "maxMR": 3.241407142695607e-11,
+      "maxEnergy": 3.241099129046435e-11,
+      "minDamping": 1.6031269701991613,
+      "pumpActionChange": -0.9898398332998835,
+      "pumpEnergyChange": -432.3344598557053
+    },
+    {
+      "direction": "up",
+      "seed": 4,
+      "g": 0.4,
+      "T": 4,
+      "det": 0,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 200,
+      "initialAction": [
+        0,
+        1,
+        4
+      ],
+      "finalAction": [
+        0.9659413553376667,
+        0.01015366664648245,
+        2.756496530736477
+      ],
+      "actionLoss": [
+        0.007652934297483514,
+        0.016252044020479396,
+        0.2699091802048489
+      ],
+      "converted": 0.9659413553376667,
+      "targetEnergy": 422.86221190649286,
+      "initialEnergy": 1748.0885503340803,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 121.2553030417033,
+      "finalBareEnergy": 1626.8332475444677,
+      "grossEfficiency": 0.2418997663623384,
+      "maxMR": 5.764757560200451e-10,
+      "maxEnergy": 1.4420926111425338e-10,
+      "minDamping": 25.770748094449395,
+      "pumpActionChange": -1.2435034692635232,
+      "pumpEnergyChange": -543.127668362752
+    },
+    {
+      "direction": "up",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": 0,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 100,
+      "initialAction": [
+        0,
+        1,
+        16
+      ],
+      "finalAction": [
+        0.9879524876881333,
+        0.00012510270018574669,
+        14.400379297900725
+      ],
+      "actionLoss": [
+        0.003967115513533678,
+        0.007955295025183771,
+        0.6077011065152913
+      ],
+      "converted": 0.9879524876881333,
+      "targetEnergy": 432.4980723661904,
+      "initialEnergy": 6989.354201336321,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 267.17155923798003,
+      "finalBareEnergy": 6722.182645426461,
+      "grossEfficiency": 0.06187954708083036,
+      "maxMR": 7.61768248480621e-9,
+      "maxEnergy": 4.761698038610736e-10,
+      "minDamping": 127.52368263723437,
+      "pumpActionChange": -1.5996207020992745,
+      "pumpEnergyChange": -698.6697533787514
+    }
+  ],
+  "bestDown": {
+    "direction": "down",
+    "seed": 16,
+    "g": 0.4,
+    "T": 2,
+    "det": 0,
+    "loss": [
+      0.004,
+      0.008,
+      0.02
+    ],
+    "steps": 100,
+    "initialAction": [
+      1,
+      0,
+      16
+    ],
+    "finalAction": [
+      0.0014086915427966667,
+      0.9866204956047966,
+      16.347345381872305
+    ],
+    "actionLoss": [
+      0.00394822488873988,
+      0.008022586103634072,
+      0.6472976933116956
+    ],
+    "converted": 0.9866204956047966,
+    "targetEnergy": 0.9866204956047966,
+    "initialEnergy": 7426.126338919841,
+    "positiveWork": 0,
+    "negativeWork": 0,
+    "dissipatedEnergy": 284.45804259593876,
+    "finalBareEnergy": 7141.668292659943,
+    "grossEfficiency": 0.00013285802726436033,
+    "maxMR": 8.462794909291915e-9,
+    "maxEnergy": 4.980052779470256e-10,
+    "minDamping": 140.22225518343143,
+    "pumpActionChange": 0.3473453818723051,
+    "pumpEnergyChange": 151.71078492013078
+  },
+  "bestUp": {
+    "direction": "up",
+    "seed": 16,
+    "g": 0.4,
+    "T": 2,
+    "det": 0,
+    "loss": [
+      0.004,
+      0.008,
+      0.02
+    ],
+    "steps": 100,
+    "initialAction": [
+      0,
+      1,
+      16
+    ],
+    "finalAction": [
+      0.9879524876881333,
+      0.00012510270018574669,
+      14.400379297900725
+    ],
+    "actionLoss": [
+      0.003967115513533678,
+      0.007955295025183771,
+      0.6077011065152913
+    ],
+    "converted": 0.9879524876881333,
+    "targetEnergy": 432.4980723661904,
+    "initialEnergy": 6989.354201336321,
+    "positiveWork": 0,
+    "negativeWork": 0,
+    "dissipatedEnergy": 267.17155923798003,
+    "finalBareEnergy": 6722.182645426461,
+    "grossEfficiency": 0.06187954708083036,
+    "maxMR": 7.61768248480621e-9,
+    "maxEnergy": 4.761698038610736e-10,
+    "minDamping": 127.52368263723437,
+    "pumpActionChange": -1.5996207020992745,
+    "pumpEnergyChange": -698.6697533787514
+  },
+  "bestGrossDown": {
+    "direction": "down",
+    "seed": 0.25,
+    "g": 0.4,
+    "T": 12,
+    "det": 0,
+    "loss": [
+      0.004,
+      0.008,
+      0.02
+    ],
+    "steps": 600,
+    "initialAction": [
+      1,
+      0,
+      0.25
+    ],
+    "finalAction": [
+      0.09232897479635695,
+      0.8394187713314077,
+      0.9750390793348424
+    ],
+    "actionLoss": [
+      0.02493726535773327,
+      0.043314988467706705,
+      0.1576946804705409
+    ],
+    "converted": 0.8394187713314077,
+    "targetEnergy": 0.8394187713314077,
+    "initialEnergy": 546.9651719794001,
+    "positiveWork": 0,
+    "negativeWork": 0,
+    "dissipatedEnergy": 79.83679762427833,
+    "finalBareEnergy": 467.12837433737405,
+    "grossEfficiency": 0.001534684134080519,
+    "maxMR": 4.768563321988495e-11,
+    "maxEnergy": 3.3257284171596194e-11,
+    "minDamping": 3.838406486090358,
+    "pumpActionChange": 0.7250390793348424,
+    "pumpEnergyChange": 316.6768685126665
+  },
+  "bestGrossUp": {
+    "direction": "up",
+    "seed": 0.25,
+    "g": 0.4,
+    "T": 8,
+    "det": 0,
+    "loss": [
+      0.004,
+      0.008,
+      0.02
+    ],
+    "steps": 400,
+    "initialAction": [
+      0,
+      1,
+      0.25
+    ],
+    "finalAction": [
+      0.22550498149993228,
+      0.7160546315597394,
+      0.0013943009100029424
+    ],
+    "actionLoss": [
+      0.003615588859192805,
+      0.05482479808980017,
+      0.01948512873608891
+    ],
+    "converted": 0.22550498149993228,
+    "targetEnergy": 98.7197977869575,
+    "initialEnergy": 110.19303439588002,
+    "positiveWork": 0,
+    "negativeWork": 0,
+    "dissipatedEnergy": 10.14819019075342,
+    "finalBareEnergy": 100.04484420741387,
+    "grossEfficiency": 0.8958805638503091,
+    "maxMR": 8.665068662594422e-12,
+    "maxEnergy": 2.0757026172440413e-11,
+    "minDamping": 0.41278747260505594,
+    "pumpActionChange": -0.24860569908999705,
+    "pumpEnergyChange": -108.58404260698339
+  },
+  "refined": [
+    {
+      "direction": "down",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": 0,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 400,
+      "initialAction": [
+        1,
+        0,
+        16
+      ],
+      "finalAction": [
+        0.0014086920943351194,
+        0.9866204969388571,
+        16.347345389494265
+      ],
+      "actionLoss": [
+        0.003948224862656936,
+        0.00802258609889131,
+        0.6472976935170741
+      ],
+      "converted": 0.9866204969388571,
+      "targetEnergy": 0.9866204969388571,
+      "initialEnergy": 7426.126338919841,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 284.4580426742194,
+      "finalBareEnergy": 7141.6682962317855,
+      "grossEfficiency": 0.00013285802744400453,
+      "maxMR": 3.175415486111888e-11,
+      "maxEnergy": 1.868437262847053e-12,
+      "minDamping": 140.22301832285714,
+      "pumpActionChange": 0.3473453894942651,
+      "pumpEnergyChange": 151.71078824919053
+    },
+    {
+      "direction": "up",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": 0,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 400,
+      "initialAction": [
+        0,
+        1,
+        16
+      ],
+      "finalAction": [
+        0.9879524869623344,
+        0.00012510257245679113,
+        14.40037929123415
+      ],
+      "actionLoss": [
+        0.003967115502113415,
+        0.007955294968367861,
+        0.6077011063321159
+      ],
+      "converted": 0.9879524869623344,
+      "targetEnergy": 432.49807204845587,
+      "initialEnergy": 6989.354201336321,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 267.1715591529176,
+      "finalBareEnergy": 6722.1826421968235,
+      "grossEfficiency": 0.06187954703537058,
+      "maxMR": 3.071676246690913e-11,
+      "maxEnergy": 1.9202651528945278e-12,
+      "minDamping": 127.5236821959927,
+      "pumpActionChange": -1.5996207087658494,
+      "pumpEnergyChange": -698.6697562905255
+    },
+    {
+      "direction": "down",
+      "seed": 0.25,
+      "g": 0.4,
+      "T": 12,
+      "det": 0,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 2400,
+      "initialAction": [
+        1,
+        0,
+        0.25
+      ],
+      "finalAction": [
+        0.09232897482722748,
+        0.8394187713452107,
+        0.9750390793406004
+      ],
+      "actionLoss": [
+        0.024937265358189128,
+        0.043314988469188104,
+        0.15769468047382362
+      ],
+      "converted": 0.8394187713452107,
+      "targetEnergy": 0.8394187713452107,
+      "initialEnergy": 546.9651719794001,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 79.83679762591339,
+      "finalBareEnergy": 467.12837435341703,
+      "grossEfficiency": 0.0015346841341057544,
+      "maxMR": 1.8829382497642655e-13,
+      "maxEnergy": 1.2990639480549245e-13,
+      "minDamping": 3.8384107715552234,
+      "pumpActionChange": 0.7250390793406004,
+      "pumpEnergyChange": 316.67686851518147
+    },
+    {
+      "direction": "up",
+      "seed": 0.25,
+      "g": 0.4,
+      "T": 8,
+      "det": 0,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 1600,
+      "initialAction": [
+        0,
+        1,
+        0.25
+      ],
+      "finalAction": [
+        0.22550498149590203,
+        0.7160546315554605,
+        0.0013943009094830182
+      ],
+      "actionLoss": [
+        0.003615588859094988,
+        0.0548247980895788,
+        0.01948512873554152
+      ],
+      "converted": 0.22550498149590203,
+      "targetEnergy": 98.71979778519318,
+      "initialEnergy": 110.19303439588002,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 10.148190190471302,
+      "finalBareEnergy": 100.04484420541819,
+      "grossEfficiency": 0.8958805638342979,
+      "maxMR": 3.6415315207705135e-14,
+      "maxEnergy": 8.588954185908504e-14,
+      "minDamping": 0.41278746410143,
+      "pumpActionChange": -0.24860569909051697,
+      "pumpEnergyChange": -108.58404260721046
+    }
+  ],
+  "oracle": {
+    "actual": 0.5800256583859854,
+    "expected": 0.5800256583859739,
+    "error": 1.1546319456101628e-14
+  },
+  "zeroCoupling": 0,
+  "unseededClassical": 0,
+  "stress": [
+    {
+      "direction": "down",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": -0.2,
+      "loss": [
+        0.002,
+        0.004,
+        0.01
+      ],
+      "steps": 100,
+      "initialAction": [
+        1,
+        0,
+        16
+      ],
+      "finalAction": [
+        0.007968527340190771,
+        0.9860320122906009,
+        16.66321415363801
+      ],
+      "actionLoss": [
+        0.00198026065347277,
+        0.004019197667577969,
+        0.3268370496422157
+      ],
+      "converted": 0.9860320122906009,
+      "targetEnergy": 0.9860320122906009,
+      "initialEnergy": 7425.926338919841,
+      "positiveWork": 0.21978496968632322,
+      "negativeWork": 0.022763473131066286,
+      "dissipatedEnergy": 143.6228541493722,
+      "finalBareEnergy": 7282.50050245037,
+      "grossEfficiency": 0.0001327784285200889,
+      "maxMR": 8.809209361970716e-9,
+      "maxEnergy": 5.189674277657038e-10,
+      "minDamping": 70.48120773118616,
+      "pumpActionChange": 0.663214153638009,
+      "pumpEnergyChange": 289.67346356011825
+    },
+    {
+      "direction": "down",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": -0.2,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 100,
+      "initialAction": [
+        1,
+        0,
+        16
+      ],
+      "finalAction": [
+        0.007229903459217133,
+        0.9808155226120054,
+        16.341588810964645
+      ],
+      "actionLoss": [
+        0.003964516608445632,
+        0.007990055411788035,
+        0.6472167603476224
+      ],
+      "converted": 0.9808155226120054,
+      "targetEnergy": 0.9808155226120054,
+      "initialEnergy": 7425.926338919841,
+      "positiveWork": 0.2184002354659197,
+      "negativeWork": 0.02260104924056266,
+      "dissipatedEnergy": 284.4270380260803,
+      "finalBareEnergy": 7141.695096309746,
+      "grossEfficiency": 0.00013207600404561588,
+      "maxMR": 8.700510534254136e-9,
+      "maxEnergy": 5.125570554462706e-10,
+      "minDamping": 140.2211583386974,
+      "pumpActionChange": 0.34158881096464455,
+      "pumpEnergyChange": 149.19647513964077
+    },
+    {
+      "direction": "down",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": -0.2,
+      "loss": [
+        0.008,
+        0.016,
+        0.04
+      ],
+      "steps": 100,
+      "initialAction": [
+        1,
+        0,
+        16
+      ],
+      "finalAction": [
+        0.0061900979946136366,
+        0.9700784579311043,
+        15.7167615833602
+      ],
+      "actionLoss": [
+        0.007946610593400646,
+        0.015784831840377673,
+        1.2691016996443143
+      ],
+      "converted": 0.9700784579311043,
+      "targetEnergy": 0.9700784579311043,
+      "initialEnergy": 7425.926338919841,
+      "positiveWork": 0.21559049903580815,
+      "negativeWork": 0.022279662290183872,
+      "dissipatedEnergy": 557.7974005553275,
+      "finalBareEnergy": 6868.322245524069,
+      "grossEfficiency": 0.0001306302070646011,
+      "maxMR": 8.483372226919528e-9,
+      "maxEnergy": 4.997497103397008e-10,
+      "minDamping": 274.62293445575926,
+      "pumpActionChange": -0.28323841663980076,
+      "pumpEnergyChange": -123.71064868153744
+    },
+    {
+      "direction": "down",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": 0,
+      "loss": [
+        0.002,
+        0.004,
+        0.01
+      ],
+      "steps": 100,
+      "initialAction": [
+        1,
+        0,
+        16
+      ],
+      "finalAction": [
+        0.002114718990564542,
+        0.9918776404198819,
+        16.669035320627497
+      ],
+      "actionLoss": [
+        0.0019720670975060125,
+        0.004035571495746553,
+        0.32687788479893287
+      ],
+      "converted": 0.9918776404198819,
+      "targetEnergy": 0.9918776404198819,
+      "initialEnergy": 7426.126338919841,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 143.63850407263865,
+      "finalBareEnergy": 7282.487831138977,
+      "grossEfficiency": 0.00013356595284697974,
+      "maxMR": 8.566253484332265e-9,
+      "maxEnergy": 5.04108929485339e-10,
+      "minDamping": 70.48166360021152,
+      "pumpActionChange": 0.669035320627497,
+      "pumpEnergyChange": 292.2159871093476
+    },
+    {
+      "direction": "down",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": 0,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 100,
+      "initialAction": [
+        1,
+        0,
+        16
+      ],
+      "finalAction": [
+        0.0014086915427966667,
+        0.9866204956047966,
+        16.347345381872305
+      ],
+      "actionLoss": [
+        0.00394822488873988,
+        0.008022586103634072,
+        0.6472976933116956
+      ],
+      "converted": 0.9866204956047966,
+      "targetEnergy": 0.9866204956047966,
+      "initialEnergy": 7426.126338919841,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 284.45804259593876,
+      "finalBareEnergy": 7141.668292659943,
+      "grossEfficiency": 0.00013285802726436033,
+      "maxMR": 8.462794909291915e-9,
+      "maxEnergy": 4.980052779470256e-10,
+      "minDamping": 140.22225518343143,
+      "pumpActionChange": 0.3473453818723051,
+      "pumpEnergyChange": 151.71078492013078
+    },
+    {
+      "direction": "down",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": 0,
+      "loss": [
+        0.008,
+        0.016,
+        0.04
+      ],
+      "steps": 100,
+      "initialAction": [
+        1,
+        0,
+        16
+      ],
+      "finalAction": [
+        0.0004354344193107872,
+        0.9758011319558872,
+        15.72238952116328
+      ],
+      "actionLoss": [
+        0.00791441315302553,
+        0.01584901887338672,
+        1.269260623082989
+      ],
+      "converted": 0.9758011319558872,
+      "targetEnergy": 0.9758011319558872,
+      "initialEnergy": 7426.126338919841,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 557.8582340771403,
+      "finalBareEnergy": 6868.268101267697,
+      "grossEfficiency": 0.00013140109492101924,
+      "maxMR": 8.255813810364998e-9,
+      "maxEnergy": 4.857966276752041e-10,
+      "minDamping": 274.70120644916244,
+      "pumpActionChange": -0.27761047883672063,
+      "pumpEnergyChange": -121.25252225709903
+    },
+    {
+      "direction": "down",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": 0.2,
+      "loss": [
+        0.002,
+        0.004,
+        0.01
+      ],
+      "steps": 100,
+      "initialAction": [
+        1,
+        0,
+        16
+      ],
+      "finalAction": [
+        0.007968527340190771,
+        0.9860320122906009,
+        16.66321415363801
+      ],
+      "actionLoss": [
+        0.00198026065347277,
+        0.004019197667577969,
+        0.3268370496422157
+      ],
+      "converted": 0.9860320122906009,
+      "targetEnergy": 0.9860320122906009,
+      "initialEnergy": 7426.326338919841,
+      "positiveWork": 0.022763473131066286,
+      "negativeWork": 0.21978496968632322,
+      "dissipatedEnergy": 143.62562375189293,
+      "finalBareEnergy": 7282.503689861306,
+      "grossEfficiency": 0.00013277479939272912,
+      "maxMR": 8.809209361970716e-9,
+      "maxEnergy": 5.178436996982907e-10,
+      "minDamping": 70.48207830065427,
+      "pumpActionChange": 0.663214153638009,
+      "pumpEnergyChange": 289.67346356011825
+    },
+    {
+      "direction": "down",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": 0.2,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 100,
+      "initialAction": [
+        1,
+        0,
+        16
+      ],
+      "finalAction": [
+        0.007229903459217133,
+        0.9808155226120054,
+        16.341588810964645
+      ],
+      "actionLoss": [
+        0.003964516608445632,
+        0.007990055411788035,
+        0.6472167603476224
+      ],
+      "converted": 0.9808155226120054,
+      "targetEnergy": 0.9808155226120054,
+      "initialEnergy": 7426.326338919841,
+      "positiveWork": 0.02260104924056266,
+      "negativeWork": 0.2184002354659197,
+      "dissipatedEnergy": 284.432547698896,
+      "finalBareEnergy": 7141.69798827113,
+      "grossEfficiency": 0.00013207237237846365,
+      "maxMR": 8.700510534254136e-9,
+      "maxEnergy": 5.114307333919487e-10,
+      "minDamping": 140.22306883114203,
+      "pumpActionChange": 0.34158881096464455,
+      "pumpEnergyChange": 149.19647513964077
+    },
+    {
+      "direction": "down",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": 0.2,
+      "loss": [
+        0.008,
+        0.016,
+        0.04
+      ],
+      "steps": 100,
+      "initialAction": [
+        1,
+        0,
+        16
+      ],
+      "finalAction": [
+        0.0061900979946136366,
+        0.9700784579311043,
+        15.7167615833602
+      ],
+      "actionLoss": [
+        0.007946610593400646,
+        0.015784831840377673,
+        1.2691016996443143
+      ],
+      "converted": 0.9700784579311043,
+      "targetEnergy": 0.9700784579311043,
+      "initialEnergy": 7426.326338919841,
+      "positiveWork": 0.022279662290183872,
+      "negativeWork": 0.21559049903580815,
+      "dissipatedEnergy": 557.8083028494387,
+      "finalBareEnergy": 6868.324721563267,
+      "grossEfficiency": 0.00013062657138176683,
+      "maxMR": 8.483372226919528e-9,
+      "maxEnergy": 4.986226315588833e-10,
+      "minDamping": 274.622954263573,
+      "pumpActionChange": -0.28323841663980076,
+      "pumpEnergyChange": -123.71064868153744
+    },
+    {
+      "direction": "up",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": -0.2,
+      "loss": [
+        0.002,
+        0.004,
+        0.01
+      ],
+      "steps": 100,
+      "initialAction": [
+        0,
+        1,
+        16
+      ],
+      "finalAction": [
+        0.9878300941498231,
+        0.006186809910095968,
+        14.703263313313087
+      ],
+      "actionLoss": [
+        0.0019892253571600596,
+        0.003993871408626857,
+        0.3069173749902422
+      ],
+      "converted": 0.9878300941498231,
+      "targetEnergy": 432.246925866468,
+      "initialEnergy": 6989.354201336321,
+      "positiveWork": 0.022609336396874034,
+      "negativeWork": 0.21959662561794058,
+      "dissipatedEnergy": 134.92835797834812,
+      "finalBareEnergy": 6854.2288594854845,
+      "grossEfficiency": 0.06184341430933165,
+      "maxMR": 7.810310620470773e-9,
+      "maxEnergy": 4.888480349529169e-10,
+      "minDamping": 65.08427594684795,
+      "pumpActionChange": -1.2967366866869128,
+      "pumpEnergyChange": -566.3784545272142
+    },
+    {
+      "direction": "up",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": -0.2,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 100,
+      "initialAction": [
+        0,
+        1,
+        16
+      ],
+      "finalAction": [
+        0.9818217764029967,
+        0.006238996336057327,
+        14.406443060377537
+      ],
+      "actionLoss": [
+        0.003950243956443898,
+        0.00798898422103456,
+        0.6077849270472276
+      ],
+      "converted": 0.9818217764029967,
+      "targetEnergy": 429.61785342670817,
+      "initialEnergy": 6989.354201336321,
+      "positiveWork": 0.022429202048288046,
+      "negativeWork": 0.21764921221150096,
+      "dissipatedEnergy": 267.2019618520655,
+      "finalBareEnergy": 6721.95702287941,
+      "grossEfficiency": 0.061467263267742385,
+      "maxMR": 7.784205280358947e-9,
+      "maxEnergy": 4.872148746104928e-10,
+      "minDamping": 127.5651799507284,
+      "pumpActionChange": -1.593556939622463,
+      "pumpEnergyChange": -696.0212708799555
+    },
+    {
+      "direction": "up",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": -0.2,
+      "loss": [
+        0.008,
+        0.016,
+        0.04
+      ],
+      "steps": 100,
+      "initialAction": [
+        0,
+        1,
+        16
+      ],
+      "finalAction": [
+        0.9695745734647467,
+        0.006653356317336574,
+        13.830782606735315
+      ],
+      "actionLoss": [
+        0.00778727971091831,
+        0.015984791594420622,
+        1.1918555478131432
+      ],
+      "converted": 0.9695745734647467,
+      "targetEnergy": 424.25881865759897,
+      "initialEnergy": 6989.354201336321,
+      "positiveWork": 0.02207328679425817,
+      "negativeWork": 0.21375125298147138,
+      "dissipatedEnergy": 523.9965711385096,
+      "finalBareEnergy": 6465.16595561067,
+      "grossEfficiency": 0.06070052633995242,
+      "maxMR": 7.724121786623073e-9,
+      "maxEnergy": 4.834559714324553e-10,
+      "minDamping": 245.03019734219976,
+      "pumpActionChange": -2.1692173932646845,
+      "pumpEnergyChange": -947.4537177395675
+    },
+    {
+      "direction": "up",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": 0,
+      "loss": [
+        0.002,
+        0.004,
+        0.01
+      ],
+      "steps": 100,
+      "initialAction": [
+        0,
+        1,
+        16
+      ],
+      "finalAction": [
+        0.9940107787081167,
+        0.000014614817925117595,
+        14.697116505027475
+      ],
+      "actionLoss": [
+        0.001997728416907948,
+        0.003976878893999038,
+        0.30687499548898806
+      ],
+      "converted": 0.9940107787081167,
+      "targetEnergy": 435.1502233761116,
+      "initialEnergy": 6989.354201336321,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 134.91297446893358,
+      "finalBareEnergy": 6854.441230205814,
+      "grossEfficiency": 0.062259002883687534,
+      "maxMR": 7.641489219167852e-9,
+      "maxEnergy": 4.77644388445515e-10,
+      "minDamping": 65.0632104945734,
+      "pumpActionChange": -1.3028834949725248,
+      "pumpEnergyChange": -569.0632091214371
+    },
+    {
+      "direction": "up",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": 0,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 100,
+      "initialAction": [
+        0,
+        1,
+        16
+      ],
+      "finalAction": [
+        0.9879524876881333,
+        0.00012510270018574669,
+        14.400379297900725
+      ],
+      "actionLoss": [
+        0.003967115513533678,
+        0.007955295025183771,
+        0.6077011065152913
+      ],
+      "converted": 0.9879524876881333,
+      "targetEnergy": 432.4980723661904,
+      "initialEnergy": 6989.354201336321,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 267.17155923798003,
+      "finalBareEnergy": 6722.182645426461,
+      "grossEfficiency": 0.06187954708083036,
+      "maxMR": 7.61768248480621e-9,
+      "maxEnergy": 4.761698038610736e-10,
+      "minDamping": 127.52368263723437,
+      "pumpActionChange": -1.5996207020992745,
+      "pumpEnergyChange": -698.6697533787514
+    },
+    {
+      "direction": "up",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": 0,
+      "loss": [
+        0.008,
+        0.016,
+        0.04
+      ],
+      "steps": 100,
+      "initialAction": [
+        0,
+        1,
+        16
+      ],
+      "finalAction": [
+        0.9756048789456838,
+        0.0006560436098095883,
+        13.824883016924066
+      ],
+      "actionLoss": [
+        0.007820484175615278,
+        0.01591859436534611,
+        1.191691627516725
+      ],
+      "converted": 0.9756048789456838,
+      "targetEnergy": 427.09263329296334,
+      "initialEnergy": 6989.354201336321,
+      "positiveWork": 0,
+      "negativeWork": 0,
+      "dissipatedEnergy": 523.9372081597268,
+      "finalBareEnergy": 6465.4169964806015,
+      "grossEfficiency": 0.0611061653180069,
+      "maxMR": 7.56208962116034e-9,
+      "maxEnergy": 4.727199109469624e-10,
+      "minDamping": 244.94970157567408,
+      "pumpActionChange": -2.1751169830759345,
+      "pumpEnergyChange": -950.0304941922932
+    },
+    {
+      "direction": "up",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": 0.2,
+      "loss": [
+        0.002,
+        0.004,
+        0.01
+      ],
+      "steps": 100,
+      "initialAction": [
+        0,
+        1,
+        16
+      ],
+      "finalAction": [
+        0.9878300941498231,
+        0.006186809910095968,
+        14.703263313313087
+      ],
+      "actionLoss": [
+        0.0019892253571600596,
+        0.003993871408626857,
+        0.3069173749902422
+      ],
+      "converted": 0.9878300941498231,
+      "targetEnergy": 432.6420579041279,
+      "initialEnergy": 6989.354201336321,
+      "positiveWork": 0.21959662561794058,
+      "negativeWork": 0.022609336396874034,
+      "dissipatedEnergy": 134.9272005099693,
+      "finalBareEnergy": 6854.6239915231445,
+      "grossEfficiency": 0.061898203010644255,
+      "maxMR": 7.810310620470773e-9,
+      "maxEnergy": 4.875373732248498e-10,
+      "minDamping": 65.08506621095088,
+      "pumpActionChange": -1.2967366866869128,
+      "pumpEnergyChange": -566.3784545272142
+    },
+    {
+      "direction": "up",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": 0.2,
+      "loss": [
+        0.004,
+        0.008,
+        0.02
+      ],
+      "steps": 100,
+      "initialAction": [
+        0,
+        1,
+        16
+      ],
+      "finalAction": [
+        0.9818217764029967,
+        0.006238996336057327,
+        14.406443060377537
+      ],
+      "actionLoss": [
+        0.003950243956443898,
+        0.00798898422103456,
+        0.6077849270472276
+      ],
+      "converted": 0.9818217764029967,
+      "targetEnergy": 430.01058213726935,
+      "initialEnergy": 6989.354201336321,
+      "positiveWork": 0.21764921221150096,
+      "negativeWork": 0.022429202048288046,
+      "dissipatedEnergy": 267.1996731528772,
+      "finalBareEnergy": 6722.349751589971,
+      "grossEfficiency": 0.0615217342824114,
+      "maxMR": 7.784205280358947e-9,
+      "maxEnergy": 4.859337865722362e-10,
+      "minDamping": 127.56675086556747,
+      "pumpActionChange": -1.593556939622463,
+      "pumpEnergyChange": -696.0212708799555
+    },
+    {
+      "direction": "up",
+      "seed": 16,
+      "g": 0.4,
+      "T": 2,
+      "det": 0.2,
+      "loss": [
+        0.008,
+        0.016,
+        0.04
+      ],
+      "steps": 100,
+      "initialAction": [
+        0,
+        1,
+        16
+      ],
+      "finalAction": [
+        0.9695745734647467,
+        0.006653356317336574,
+        13.830782606735315
+      ],
+      "actionLoss": [
+        0.00778727971091831,
+        0.015984791594420622,
+        1.1918555478131432
+      ],
+      "converted": 0.9695745734647467,
+      "targetEnergy": 424.6466484869848,
+      "initialEnergy": 6989.354201336321,
+      "positiveWork": 0.21375125298147138,
+      "negativeWork": 0.02207328679425817,
+      "dissipatedEnergy": 523.9920972329461,
+      "finalBareEnergy": 6465.553785440055,
+      "grossEfficiency": 0.06075434867611143,
+      "maxMR": 7.724121786623073e-9,
+      "maxEnergy": 4.822324524728749e-10,
+      "minDamping": 245.0332999806085,
+      "pumpActionChange": -2.1692173932646845,
+      "pumpEnergyChange": -947.4537177395675
+    }
+  ],
+  "physicalSuccess": false
+}

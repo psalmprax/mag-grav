@@ -1,0 +1,27 @@
+test_basis (r41_derivative.TestDerivative.test_basis) ... ok
+test_cones (r41_derivative.TestDerivative.test_cones) ... ok
+test_degenerate_cancellation (r41_derivative.TestDerivative.test_degenerate_cancellation) ... ok
+test_driven_energy_bound (r41_derivative.TestDerivative.test_driven_energy_bound) ... ok
+test_energy_work (r41_derivative.TestDerivative.test_energy_work) ... ok
+test_invalid_metric (r41_derivative.TestDerivative.test_invalid_metric) ... ok
+test_invalid_modes (r41_derivative.TestDerivative.test_invalid_modes) ... ok
+test_inverse (r41_derivative.TestDerivative.test_inverse) ... ok
+test_massless_bound_unavailable (r41_derivative.TestDerivative.test_massless_bound_unavailable) ... ok
+test_massless_zero (r41_derivative.TestDerivative.test_massless_zero) ... ok
+test_medium (r41_derivative.TestDerivative.test_medium) ... ok
+test_medium_invalid (r41_derivative.TestDerivative.test_medium_invalid) ... ok
+test_medium_superluminal (r41_derivative.TestDerivative.test_medium_superluminal) ... ok
+test_near_resonance (r41_derivative.TestDerivative.test_near_resonance) ... ok
+test_null_gradient (r41_derivative.TestDerivative.test_null_gradient) ... ok
+test_radial (r41_derivative.TestDerivative.test_radial) ... ok
+test_resonance (r41_derivative.TestDerivative.test_resonance) ... ok
+test_signature (r41_derivative.TestDerivative.test_signature) ... ok
+test_static (r41_derivative.TestDerivative.test_static) ... ok
+test_static_mixed (r41_derivative.TestDerivative.test_static_mixed) ... ok
+test_symbolic (r41_derivative.TestDerivative.test_symbolic) ... ok
+test_zero_time (r41_derivative.TestDerivative.test_zero_time) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.057s
+
+OK

@@ -1,0 +1,10 @@
+{
+  "scope": "Public source registry; no verification of classified technology or TR-3B existence.",
+  "sources": [
+    {"id":"TR-PATENT","url":"https://patents.google.com/patent/US20060145019A1/en","status":"abandoned application","claim":"static electric field and outward travelling electromagnetic field produce lift and propulsion","scope":"Not the alleged rotating plasma mechanism; no working apparatus established."},
+    {"id":"GPB","url":"https://www.nasa.gov/image-article/results-implications/","observable":"Earth frame-dragging precession","observed_mas_per_year":-37.2,"uncertainty_mas_per_year":7.2,"predicted_mas_per_year":-39.2,"scope":"Earth satellite gyroscope, not gravity shielding."},
+    {"id":"TAJMAR2011","url":"https://doi.org/10.1088/0953-2048/24/12/125011","observable":"reported frame-dragging-like coupling","niobium_liquid_helium_upper":4e-11,"superfluid_helium_upper":3e-10,"scope":"Historical experimental configuration; no conversion to universal gravity modification or plasma constraints."},
+    {"id":"GRAHAM2008","url":"https://doi.org/10.1016/j.physc.2007.11.011","observable":"enhanced frame-dragging near rotating lead superconductor","result":"null observation","scope":"Specific proposed enhancement and apparatus."},
+    {"id":"DRESDEN","url":"https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/forschung/forschungsfelder/raumfahrtantriebe-und-neue-konzepte/breakthrough-propulsion-physics","result":"Thermal and vibration isolation lowered earlier signals below noise","scope":"Research group retrospective, not universal exclusion."}
+  ]
+}

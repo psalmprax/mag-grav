@@ -1,0 +1,36 @@
+test_bound_applies (r37_breadth.BreadthTests.test_bound_applies) ... ok
+test_bound_wrong_operator (r37_breadth.BreadthTests.test_bound_wrong_operator) ... ok
+test_bound_wrong_range (r37_breadth.BreadthTests.test_bound_wrong_range) ... ok
+test_casimir_bad_gap (r37_breadth.BreadthTests.test_casimir_bad_gap) ... ok
+test_casimir_cycle (r37_breadth.BreadthTests.test_casimir_cycle) ... ok
+test_casimir_force (r37_breadth.BreadthTests.test_casimir_force) ... ok
+test_casimir_mass (r37_breadth.BreadthTests.test_casimir_mass) ... ok
+test_casimir_scale (r37_breadth.BreadthTests.test_casimir_scale) ... ok
+test_com_energy (r37_breadth.BreadthTests.test_com_energy) ... ok
+test_cylinder_plane (r37_breadth.BreadthTests.test_cylinder_plane) ... ok
+test_cylinder_quadrature (r37_breadth.BreadthTests.test_cylinder_quadrature) ... ok
+test_cylinder_vanish (r37_breadth.BreadthTests.test_cylinder_vanish) ... ok
+test_invalid_finite (r37_breadth.BreadthTests.test_invalid_finite) ... ok
+test_proxy (r37_breadth.BreadthTests.test_proxy) ... ok
+test_proxy_invalid (r37_breadth.BreadthTests.test_proxy_invalid) ... ok
+test_proxy_zero (r37_breadth.BreadthTests.test_proxy_zero) ... ok
+test_slab_gap (r37_breadth.BreadthTests.test_slab_gap) ... ok
+test_slab_invalid (r37_breadth.BreadthTests.test_slab_invalid) ... ok
+test_slab_thickness_average (r37_breadth.BreadthTests.test_slab_thickness_average) ... ok
+test_spin_reversal (r37_breadth.BreadthTests.test_spin_reversal) ... ok
+test_ssh_curvature (r37_breadth.BreadthTests.test_ssh_curvature) ... ok
+test_ssh_gap (r37_breadth.BreadthTests.test_ssh_gap) ... ok
+test_ssh_identical_dispersion (r37_breadth.BreadthTests.test_ssh_identical_dispersion) ... ok
+test_ssh_negative_mass (r37_breadth.BreadthTests.test_ssh_negative_mass) ... ok
+test_ssh_positive_mass (r37_breadth.BreadthTests.test_ssh_positive_mass) ... ok
+test_ssh_topology (r37_breadth.BreadthTests.test_ssh_topology) ... ok
+test_boost_reversal (r37_breadth.StressTests.test_boost_reversal) ... ok
+test_dec_necessary (r37_breadth.StressTests.test_dec_necessary) ... ok
+test_static_stress_axes (r37_breadth.StressTests.test_static_stress_axes) ... ok
+test_vacuum_not_closed (r37_breadth.StressTests.test_vacuum_not_closed) ... ok
+test_zero_boost (r37_breadth.StressTests.test_zero_boost) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.004s
+
+OK

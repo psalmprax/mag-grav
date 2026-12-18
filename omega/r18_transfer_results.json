@@ -1,0 +1,557 @@
+{
+  "sampleSize": 8,
+  "models": [
+    {
+      "family": "Newtonian"
+    },
+    {
+      "family": "RAR",
+      "a": 1.1220184543019636
+    },
+    {
+      "family": "MOND-simple",
+      "a": 1.1220184543019636
+    },
+    {
+      "family": "additive",
+      "a": 0.6309573444801934,
+      "p": 0.375
+    },
+    {
+      "family": "composed",
+      "a": 3.981071705534973,
+      "p": 1.5,
+      "q": 0.25
+    }
+  ],
+  "points": [
+    {
+      "id": "Fornax",
+      "gbar": 3.110709828651821e-12,
+      "gobs": 1.4300052726620073e-11,
+      "predictions": {
+        "Newtonian": 3.110709828651821e-12,
+        "RAR": 2.0280772200957235e-11,
+        "MOND-simple": 2.030226165336161e-11,
+        "additive": 2.0282766498208967e-11,
+        "composed": 1.9191642907183678e-11
+      }
+    },
+    {
+      "id": "Leo I",
+      "gbar": 7.025127534312755e-12,
+      "gobs": 2.2586935335711447e-11,
+      "predictions": {
+        "Newtonian": 7.025127534312756e-12,
+        "RAR": 3.173437305976797e-11,
+        "MOND-simple": 3.180691617096157e-11,
+        "additive": 3.0332608048834475e-11,
+        "composed": 3.1945750514858616e-11
+      }
+    },
+    {
+      "id": "Sculptor",
+      "gbar": 2.2676489466285525e-12,
+      "gobs": 2.1885603116375352e-11,
+      "predictions": {
+        "Newtonian": 2.2676489466285525e-12,
+        "RAR": 1.711168002107029e-11,
+        "MOND-simple": 1.712507065789448e-11,
+        "additive": 1.752014542738645e-11,
+        "composed": 1.5750036133129135e-11
+      }
+    },
+    {
+      "id": "Leo II",
+      "gbar": 1.898375546338354e-12,
+      "gobs": 1.804708966809331e-11,
+      "predictions": {
+        "Newtonian": 1.898375546338354e-12,
+        "RAR": 1.5564321429533733e-11,
+        "MOND-simple": 1.5574583393372222e-11,
+        "additive": 1.6167367698649437e-11,
+        "composed": 1.4093685555634492e-11
+      }
+    },
+    {
+      "id": "Sextans",
+      "gbar": 7.162752398432515e-14,
+      "gobs": 6.55732463648417e-12,
+      "predictions": {
+        "Newtonian": 7.162752398432515e-14,
+        "RAR": 2.8708791002131366e-12,
+        "MOND-simple": 2.8709544992722303e-12,
+        "additive": 4.2466130772798135e-12,
+        "composed": 1.8172941298420612e-12
+      }
+    },
+    {
+      "id": "Carina",
+      "gbar": 4.4965610477296466e-13,
+      "gobs": 1.2886882290634036e-11,
+      "predictions": {
+        "Newtonian": 4.4965610477296466e-13,
+        "RAR": 7.330174389869704e-12,
+        "MOND-simple": 7.33135972526463e-12,
+        "additive": 8.764042147856102e-12,
+        "composed": 5.728678239454741e-12
+      }
+    },
+    {
+      "id": "Ursa Minor",
+      "gbar": 6.533786769264096e-13,
+      "gobs": 3.6560041359044245e-11,
+      "predictions": {
+        "Newtonian": 6.533786769264096e-13,
+        "RAR": 8.892986921876045e-12,
+        "MOND-simple": 8.895062535269514e-12,
+        "additive": 1.0218420183002814e-11,
+        "composed": 7.235779383212032e-12
+      }
+    },
+    {
+      "id": "Draco",
+      "gbar": 4.3738572587635694e-13,
+      "gobs": 2.7446822688977173e-11,
+      "predictions": {
+        "Newtonian": 4.373857258763569e-13,
+        "RAR": 7.226358172713966e-12,
+        "MOND-simple": 7.227495340997703e-12,
+        "additive": 8.665953056701713e-12,
+        "composed": 5.6304658969201335e-12
+      }
+    }
+  ],
+  "sensitivity": [
+    {
+      "massToLight": 1,
+      "scores": [
+        {
+          "family": "Newtonian",
+          "rmse": 1.6463567572014608,
+          "meanBias": -1.5631140308085234,
+          "leaveOneOutRmse": [
+            1.5382837624821974,
+            1.7333157261620018
+          ],
+          "residuals": [
+            -0.9635081330428493,
+            -0.8082330913416789,
+            -1.2856126923683833,
+            -1.2790550408816916,
+            -2.2626767419250546,
+            -1.7582973633301004,
+            -2.048871716897519,
+            -2.0986574666809106
+          ]
+        },
+        {
+          "family": "RAR",
+          "rmse": 0.45718393613368097,
+          "meanBias": -0.36626427396138084,
+          "leaveOneOutRmse": [
+            0.39285649641341913,
+            0.4887380642610146
+          ],
+          "residuals": [
+            -0.009107330358549062,
+            -0.018190746955998358,
+            -0.26623978282107735,
+            -0.2229117742271185,
+            -0.5108279578573822,
+            -0.39953857387086933,
+            -0.76927473912114,
+            -0.7340232864789119
+          ]
+        },
+        {
+          "family": "MOND-simple",
+          "rmse": 0.4571369106409434,
+          "meanBias": -0.366114385259629,
+          "leaveOneOutRmse": [
+            0.3928082934461148,
+            0.4886884109987862
+          ],
+          "residuals": [
+            -0.00887125983934763,
+            -0.017674338757578876,
+            -0.26606611868794794,
+            -0.22276573592380225,
+            -0.51082223352261,
+            -0.39950312620336426,
+            -0.7692234738763656,
+            -0.7339887952660156
+          ]
+        },
+        {
+          "family": "additive",
+          "rmse": 0.37159140947400826,
+          "meanBias": -0.28821204939348904,
+          "leaveOneOutRmse": [
+            0.3040550822083111,
+            0.397208375126443
+          ],
+          "residuals": [
+            0.014830774252098826,
+            -0.021720168683144584,
+            -0.22973356686534632,
+            -0.1789635083367256,
+            -0.3041533148339166,
+            -0.2882351928849078,
+            -0.6763837325380619,
+            -0.6213376852579083
+          ]
+        },
+        {
+          "family": "composed",
+          "rmse": 0.5714218403248696,
+          "meanBias": -0.47227741084790226,
+          "leaveOneOutRmse": [
+            0.5094967220959159,
+            0.6107089704547891
+          ],
+          "residuals": [
+            -0.06041768733936375,
+            -0.03775222701308379,
+            -0.3310508764609463,
+            -0.2955494521877487,
+            -0.7454453779437714,
+            -0.5402398430817614,
+            -0.8916697752064415,
+            -0.8760940475501012
+          ]
+        }
+      ]
+    },
+    {
+      "massToLight": 2,
+      "scores": [
+        {
+          "family": "Newtonian",
+          "rmse": 1.3638259458006987,
+          "meanBias": -1.2620840351445424,
+          "leaveOneOutRmse": [
+            1.2553947430644337,
+            1.445333115496134
+          ],
+          "residuals": [
+            -0.6624781373788682,
+            -0.5072030956776976,
+            -0.9845826967044021,
+            -0.9780250452177105,
+            -1.9616467462610736,
+            -1.4572673676661192,
+            -1.7478417212335375,
+            -1.7976274710169293
+          ]
+        },
+        {
+          "family": "RAR",
+          "rmse": 0.34676213236884446,
+          "meanBias": -0.2086250431536188,
+          "leaveOneOutRmse": [
+            0.28908874749998476,
+            0.3699073785145762
+          ],
+          "residuals": [
+            0.15174684818215384,
+            0.14767261435073514,
+            -0.1068658686876128,
+            -0.06427698501969388,
+            -0.35871178134349824,
+            -0.24503355474370017,
+            -0.6139590247257013,
+            -0.5795725932416329
+          ]
+        },
+        {
+          "family": "MOND-simple",
+          "rmse": 0.34677622807103103,
+          "meanBias": -0.20833393550154544,
+          "leaveOneOutRmse": [
+            0.2891388140451631,
+            0.3699295694227942
+          ],
+          "residuals": [
+            0.15220678183344827,
+            0.14866425575307024,
+            -0.10652614719751076,
+            -0.06399073767379433,
+            -0.358700375441624,
+            -0.2449633322665296,
+            -0.6138576726972385,
+            -0.5795042563221847
+          ]
+        },
+        {
+          "family": "additive",
+          "rmse": 0.2897991393775543,
+          "meanBias": -0.1593715922982672,
+          "leaveOneOutRmse": [
+            0.22846381094428211,
+            0.3092817857504692
+          ],
+          "residuals": [
+            0.1517895521631267,
+            0.12805244477111166,
+            -0.09662081251742047,
+            -0.04776786045841983,
+            -0.18868399220383567,
+            -0.16744340417691825,
+            -0.5536229213945864,
+            -0.5006757445691953
+          ]
+        },
+        {
+          "family": "composed",
+          "rmse": 0.4292009042545561,
+          "meanBias": -0.2840991574170765,
+          "leaveOneOutRmse": [
+            0.3739299062730291,
+            0.45703646419953525
+          ],
+          "residuals": [
+            0.12777451547278718,
+            0.1505557871321306,
+            -0.14287696479245926,
+            -0.10738259843818986,
+            -0.5573014612683025,
+            -0.3520934315933558,
+            -0.703521361485161,
+            -0.6879477443640613
+          ]
+        }
+      ]
+    },
+    {
+      "massToLight": 3,
+      "scores": [
+        {
+          "family": "Newtonian",
+          "rmse": 1.2027241613893151,
+          "meanBias": -1.085992776088861,
+          "leaveOneOutRmse": [
+            1.0944114445169517,
+            1.2796611280650965
+          ],
+          "residuals": [
+            -0.48638687832318683,
+            -0.33111183662201654,
+            -0.8084914376487209,
+            -0.8019337861620293,
+            -1.7855554872053925,
+            -1.2811761086104378,
+            -1.5717504621778564,
+            -1.6215362119612482
+          ]
+        },
+        {
+          "family": "RAR",
+          "rmse": 0.30233437456893125,
+          "meanBias": -0.11515005120891819,
+          "leaveOneOutRmse": [
+            0.25593301509732064,
+            0.32317687035489795
+          ],
+          "residuals": [
+            0.24766772371907353,
+            0.24736404666743855,
+            -0.01206505868982666,
+            0.029963590525791634,
+            -0.2694388680654218,
+            -0.15393470920135793,
+            -0.5222419313405017,
+            -0.4885152032865412
+          ]
+        },
+        {
+          "family": "MOND-simple",
+          "rmse": 0.3024925807461361,
+          "meanBias": -0.11472330977154062,
+          "leaveOneOutRmse": [
+            0.25619044486288206,
+            0.3233486310115609
+          ],
+          "residuals": [
+            0.24834361918684322,
+            0.24880450968222653,
+            -0.0115642125675341,
+            0.03038626383093042,
+            -0.269421808443155,
+            -0.15383014983260881,
+            -0.5220912592434117,
+            -0.48841344078561555
+          ]
+        },
+        {
+          "family": "additive",
+          "rmse": 0.26071046058637126,
+          "meanBias": -0.08084217740995703,
+          "leaveOneOutRmse": [
+            0.21169151182615767,
+            0.27865604994447424
+          ],
+          "residuals": [
+            0.23662158654997223,
+            0.22216914105654467,
+            -0.014669522100658623,
+            0.03273069366695927,
+            -0.12054215730664421,
+            -0.09502963034958066,
+            -0.47965245836809084,
+            -0.42836507242815813
+          ]
+        },
+        {
+          "family": "composed",
+          "rmse": 0.365796947684816,
+          "meanBias": -0.17399748933518014,
+          "leaveOneOutRmse": [
+            0.3203271816056527,
+            0.39105205023655637
+          ],
+          "residuals": [
+            0.23789426783976733,
+            0.26082517310165826,
+            -0.03278087890995965,
+            0.0027043529216840547,
+            -0.44724420501283363,
+            -0.24203294477171797,
+            -0.5934582820689915,
+            -0.577887397781048
+          ]
+        }
+      ]
+    }
+  ],
+  "orbit": [
+    {
+      "planet": "Earth",
+      "baryonicAcceleration": 0.0059300835189571065,
+      "ephemerisResidualMasCentury": -0.2,
+      "quotedErrorMasCentury": 0.9,
+      "illustrativeEnvelope": 2.9000000000000004,
+      "models": [
+        {
+          "family": "Newtonian",
+          "fractionalCorrection": 0,
+          "anomalousPrecessionMasCentury": 0,
+          "exceedsIllustrativeEnvelope": false
+        },
+        {
+          "family": "RAR",
+          "fractionalCorrection": 0,
+          "anomalousPrecessionMasCentury": 0,
+          "exceedsIllustrativeEnvelope": false
+        },
+        {
+          "family": "MOND-simple",
+          "fractionalCorrection": 1.8920786351248833e-8,
+          "anomalousPrecessionMasCentury": -2452.1337487348037,
+          "exceedsIllustrativeEnvelope": true
+        },
+        {
+          "family": "additive",
+          "fractionalCorrection": 0.000008746554241684769,
+          "anomalousPrecessionMasCentury": -708458.8877194608,
+          "exceedsIllustrativeEnvelope": true
+        },
+        {
+          "family": "composed",
+          "fractionalCorrection": 4.348593313002232e-12,
+          "anomalousPrecessionMasCentury": -0.8453665400301723,
+          "exceedsIllustrativeEnvelope": false
+        }
+      ]
+    },
+    {
+      "planet": "Mars",
+      "baryonicAcceleration": 0.0025543114259735603,
+      "ephemerisResidualMasCentury": -0.04,
+      "quotedErrorMasCentury": 0.15,
+      "illustrativeEnvelope": 0.48999999999999994,
+      "models": [
+        {
+          "family": "Newtonian",
+          "fractionalCorrection": 0,
+          "anomalousPrecessionMasCentury": 0,
+          "exceedsIllustrativeEnvelope": false
+        },
+        {
+          "family": "RAR",
+          "fractionalCorrection": 0,
+          "anomalousPrecessionMasCentury": 0,
+          "exceedsIllustrativeEnvelope": false
+        },
+        {
+          "family": "MOND-simple",
+          "fractionalCorrection": 4.392645288301228e-8,
+          "anomalousPrecessionMasCentury": -3026.8496326437116,
+          "exceedsIllustrativeEnvelope": true
+        },
+        {
+          "family": "additive",
+          "fractionalCorrection": 0.000014806548932044373,
+          "anomalousPrecessionMasCentury": -637655.607846333,
+          "exceedsIllustrativeEnvelope": true
+        },
+        {
+          "family": "composed",
+          "fractionalCorrection": 1.5382582024409612e-11,
+          "anomalousPrecessionMasCentury": -1.5899566268873178,
+          "exceedsIllustrativeEnvelope": true
+        }
+      ]
+    }
+  ],
+  "earth": [
+    {
+      "family": "Newtonian",
+      "extraInwardAcceleration": 0
+    },
+    {
+      "family": "RAR",
+      "extraInwardAcceleration": 0
+    },
+    {
+      "family": "MOND-simple",
+      "extraInwardAcceleration": 1.1220184542891305e-10
+    },
+    {
+      "family": "additive",
+      "extraInwardAcceleration": 8.353642353394427e-7
+    },
+    {
+      "family": "composed",
+      "extraInwardAcceleration": 6.340237185935279e-16
+    }
+  ],
+  "asymptotes": [
+    {
+      "family": "Newtonian",
+      "lowAccelerationExponent": 1,
+      "isolatedFiniteMassCircularSpeedRadiusExponent": -0.5
+    },
+    {
+      "family": "RAR",
+      "lowAccelerationExponent": 0.5,
+      "isolatedFiniteMassCircularSpeedRadiusExponent": 0
+    },
+    {
+      "family": "MOND-simple",
+      "lowAccelerationExponent": 0.5,
+      "isolatedFiniteMassCircularSpeedRadiusExponent": 0
+    },
+    {
+      "family": "additive",
+      "lowAccelerationExponent": 0.375,
+      "isolatedFiniteMassCircularSpeedRadiusExponent": 0.125
+    },
+    {
+      "family": "composed",
+      "lowAccelerationExponent": 0.625,
+      "isolatedFiniteMassCircularSpeedRadiusExponent": -0.125
+    }
+  ],
+  "physicalSuccess": false
+}

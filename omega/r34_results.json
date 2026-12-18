@@ -1,0 +1,97 @@
+{
+  "physical_success": false,
+  "external_light_1W_1s": {
+    "import_J": 1,
+    "external_force_N": 3.3356409519815204e-09,
+    "stored_mass_equivalent_kg": 1.1126500560536185e-17
+  },
+  "synthetic_normal_form": [
+    {
+      "terms": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "coefficients": [
+        "1",
+        "-1"
+      ],
+      "worst_error": "0",
+      "passes": true
+    }
+  ],
+  "unit_mass_negative_damping": {
+    "oscillatory": false,
+    "pump_work": 26.457986951451275,
+    "energy_residual": -3.177262897224864e-10,
+    "position_error": 8.598233236511987e-12
+  },
+  "pais_eq2_unit_prefactor_ratio": 1000000000000,
+  "r16_internal_pair": [
+    {
+      "z_offset_m": 0,
+      "force_N": [
+        1.266359387235709e-11,
+        1.266359387235709e-11
+      ]
+    },
+    {
+      "z_offset_m": "3/5",
+      "force_N": [
+        1.4684142489092032e-11,
+        1.4684142489092032e-11
+      ]
+    },
+    {
+      "z_offset_m": "4/5",
+      "force_N": [
+        1.6837406447019976e-11,
+        1.6837406447019976e-11
+      ]
+    },
+    {
+      "z_offset_m": 1,
+      "force_N": [
+        2.08571875e-11,
+        2.08571875e-11
+      ]
+    }
+  ],
+  "r25_rod": {
+    "reference_Hz": 62000,
+    "predicted_Hz": 63960.21490668313,
+    "relative_error": 0.031616369462631244,
+    "inferred_modulus_Pa": 24568000000.00001
+  },
+  "illustrative_r32_budget": {
+    "gross_J": 4.727777777777778,
+    "net_J": 4.693096503367012,
+    "target_J": 3.154451102324975,
+    "losses_J": 1.538645401037647,
+    "residual_J": 4.389821839367869e-12,
+    "efficiency": 0.6721470781736212
+  },
+  "r32_phase_counterexample": {
+    "first": {
+      "phase": 1.5707963267948966,
+      "efficiency": 0.7740984297970956
+    },
+    "second": {
+      "phase": 4.71238898038469,
+      "efficiency": 0.0048260144238465325
+    },
+    "squared_drive_order": 0.5
+  },
+  "phase_fit": {
+    "cosine": 4.086677841422248e-05,
+    "sine": 0.38463620768662454,
+    "even_only_error": 0.32303012330096853,
+    "signed_error": 0.051051252555879056
+  }
+}

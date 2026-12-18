@@ -1,0 +1,25 @@
+test_alias_refinement (r21_recoil.Tests.test_alias_refinement) ... ok
+test_canonical_gradients (r21_recoil.Tests.test_canonical_gradients) ... ok
+test_comoving_wave (r21_recoil.Tests.test_comoving_wave) ... ok
+test_derivative (r21_recoil.Tests.test_derivative) ... ok
+test_energy (r21_recoil.Tests.test_energy) ... ok
+test_exact_wave (r21_recoil.Tests.test_exact_wave) ... ok
+test_force (r21_recoil.Tests.test_force) ... ok
+test_force_integral (r21_recoil.Tests.test_force_integral) ... ok
+test_free_body (r21_recoil.Tests.test_free_body) ... ok
+test_gauge (r21_recoil.Tests.test_gauge) ... ok
+test_hamiltonian_derivative (r21_recoil.Tests.test_hamiltonian_derivative) ... ok
+test_independent_shift_force (r21_recoil.Tests.test_independent_shift_force) ... ok
+test_invalid (r21_recoil.Tests.test_invalid) ... ok
+test_polarization (r21_recoil.Tests.test_polarization) ... ok
+test_recoil (r21_recoil.Tests.test_recoil) ... ok
+test_skew (r21_recoil.Tests.test_skew) ... ok
+test_translation (r21_recoil.Tests.test_translation) ... ok
+test_uniform (r21_recoil.Tests.test_uniform) ... ok
+test_vacuum (r21_recoil.Tests.test_vacuum) ... ok
+test_zero_total_momentum (r21_recoil.Tests.test_zero_total_momentum) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 2.897s
+
+OK

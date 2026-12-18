@@ -1,0 +1,136 @@
+{
+  "baseline": {
+    "n": 65,
+    "energy_initial": [
+      0.018454853281307224,
+      0.3600642108629221,
+      1.733336949948512e-34
+    ],
+    "energy_final": [
+      0.021353689029324534,
+      0.35716399685731637,
+      1.3782575882661681e-06
+    ],
+    "energy_error": 1.6653345369377348e-16,
+    "momentum_error": 0.0,
+    "independent_force_error": 1.1449174941446927e-16,
+    "field_momentum_initial": -0.16336281798666927,
+    "field_momentum_final": -0.15593783963446864,
+    "body_momentum_initial": 8.326672684688674e-17,
+    "body_momentum_final": -0.007424978352200545,
+    "integrated_field_force": 0.007424978352200568,
+    "body_displacement": 0.0006768666207426347
+  },
+  "refinement": [
+    {
+      "n": 17,
+      "energy_initial": [
+        0.01845485328130722,
+        0.5957994875448415,
+        1.925929944387236e-35
+      ],
+      "energy_final": [
+        0.07626926477737835,
+        0.5379264703620694,
+        5.860568652911706e-05
+      ],
+      "energy_error": 1.3432033263427456e-11,
+      "momentum_error": 0.0,
+      "independent_force_error": 7.951991243190792e-07,
+      "field_momentum_initial": -0.16336281798666927,
+      "field_momentum_final": -0.21178004076085036,
+      "body_momentum_initial": 2.7755575615628914e-17,
+      "body_momentum_final": 0.04841722277418112,
+      "integrated_field_force": -0.04841801797330541,
+      "body_displacement": 0.0026448658924494856
+    },
+    {
+      "n": 33,
+      "energy_initial": [
+        0.018454853281307228,
+        0.5957994875448146,
+        1.925929944387236e-35
+      ],
+      "energy_final": [
+        0.0762698299751824,
+        0.5379259025501332,
+        5.860830081830344e-05
+      ],
+      "energy_error": 5.309086503757499e-13,
+      "momentum_error": 0.0,
+      "independent_force_error": 6.6044392177389e-14,
+      "field_momentum_initial": -0.16336281798666924,
+      "field_momentum_final": -0.2117811206493209,
+      "body_momentum_initial": -2.7755575615628914e-17,
+      "body_momentum_final": 0.048418302662651624,
+      "integrated_field_force": -0.04841830266263055,
+      "body_displacement": 0.0026448685528026477
+    },
+    {
+      "n": 65,
+      "energy_initial": [
+        0.018454853281307224,
+        0.5957994875448146,
+        1.733336949948512e-34
+      ],
+      "energy_final": [
+        0.07626982997524318,
+        0.5379259025500602,
+        5.860830081828402e-05
+      ],
+      "energy_error": 2.3314683517128287e-15,
+      "momentum_error": 0.0,
+      "independent_force_error": 2.203098814490545e-16,
+      "field_momentum_initial": -0.16336281798666927,
+      "field_momentum_final": -0.2117811206493128,
+      "body_momentum_initial": 8.326672684688674e-17,
+      "body_momentum_final": 0.0484183026626436,
+      "integrated_field_force": -0.04841830266264368,
+      "body_displacement": 0.0026448685528016815
+    },
+    {
+      "n": 129,
+      "energy_initial": [
+        0.018454853281307228,
+        0.5957994875448145,
+        1.925929944387236e-35
+      ],
+      "energy_final": [
+        0.07626982997524316,
+        0.53792590255006,
+        5.860830081828402e-05
+      ],
+      "energy_error": 4.440892098500626e-16,
+      "momentum_error": 0.0,
+      "independent_force_error": 2.0816681711721685e-16,
+      "field_momentum_initial": -0.16336281798666918,
+      "field_momentum_final": -0.21178112064931282,
+      "body_momentum_initial": -2.7755575615628914e-17,
+      "body_momentum_final": 0.0484183026626436,
+      "integrated_field_force": -0.048418302662643714,
+      "body_displacement": 0.002644868552801669
+    }
+  ],
+  "zero_total": {
+    "n": 65,
+    "energy_initial": [
+      0.018454853281307224,
+      0.3600642108629221,
+      0.0006671852575136407
+    ],
+    "energy_final": [
+      0.0213754496550664,
+      0.35720570410464686,
+      0.0006050956420296093
+    ],
+    "energy_error": 2.220446049250313e-16,
+    "momentum_error": 5.551115123125783e-17,
+    "independent_force_error": 1.2836953722228372e-16,
+    "field_momentum_initial": -0.16336281798666927,
+    "field_momentum_final": -0.15557578758015134,
+    "body_momentum_initial": 0.16336281798666924,
+    "body_momentum_final": 0.15557578758015134,
+    "integrated_field_force": 0.0077870304065179195,
+    "body_displacement": 0.025180762173625127
+  }
+}

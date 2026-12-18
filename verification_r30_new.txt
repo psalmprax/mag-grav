@@ -1,0 +1,19 @@
+test_asymmetric (r30_return.TestReturning.test_asymmetric) ... ok
+test_balanced (r30_return.TestReturning.test_balanced) ... ok
+test_failed_state (r30_return.TestReturning.test_failed_state) ... ok
+test_first_outer_and_return (r30_return.TestReturning.test_first_outer_and_return) ... ok
+test_interface_symbolic (r30_return.TestReturning.test_interface_symbolic) ... ok
+test_invalid (r30_return.TestReturning.test_invalid) ... ok
+test_loaded_general (r30_return.TestReturning.test_loaded_general) ... ok
+test_long_ledger (r30_return.TestReturning.test_long_ledger) ... ok
+test_mirror (r30_return.TestReturning.test_mirror) ... ok
+test_pre_return (r30_return.TestReturning.test_pre_return) ... ok
+test_restart_sampling (r30_return.TestReturning.test_restart_sampling) ... ok
+test_short_rods (r30_return.TestReturning.test_short_rods) ... ok
+test_vacuum (r30_return.TestReturning.test_vacuum) ... ok
+test_weak_pulse (r30_return.TestReturning.test_weak_pulse) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.792s
+
+OK

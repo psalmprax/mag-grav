@@ -1,0 +1,23 @@
+test_active (r34_collective.CollectiveTests.test_active) ... ok
+test_bad_grid (r34_collective.CollectiveTests.test_bad_grid) ... ok
+test_decoupled (r34_collective.CollectiveTests.test_decoupled) ... ok
+test_energy (r34_collective.CollectiveTests.test_energy) ... ok
+test_exact_zero_seed (r34_collective.CollectiveTests.test_exact_zero_seed) ... ok
+test_gradient (r34_collective.CollectiveTests.test_gradient) ... ok
+test_grid_refinement (r34_collective.CollectiveTests.test_grid_refinement) ... ok
+test_ground (r34_collective.CollectiveTests.test_ground) ... ok
+test_hessian (r34_collective.CollectiveTests.test_hessian) ... ok
+test_invalid_time (r34_collective.CollectiveTests.test_invalid_time) ... ok
+test_margin (r34_collective.CollectiveTests.test_margin) ... ok
+test_no_drive (r34_collective.CollectiveTests.test_no_drive) ... ok
+test_noncoercive (r34_collective.CollectiveTests.test_noncoercive) ... ok
+test_reciprocity (r34_collective.CollectiveTests.test_reciprocity) ... ok
+test_threshold (r34_collective.CollectiveTests.test_threshold) ... ok
+test_volume (r34_collective.CollectiveTests.test_volume) ... ok
+test_work (r34_collective.CollectiveTests.test_work) ... ok
+test_z2 (r34_collective.CollectiveTests.test_z2) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.206s
+
+OK

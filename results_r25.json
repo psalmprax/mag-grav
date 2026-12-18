@@ -1,0 +1,66 @@
+{
+  "free": {
+    "max_energy_error": 0.0,
+    "max_momentum_error": 8.326672684688674e-17,
+    "max_center_defect": 6.900431831838305e-15,
+    "max_corrected_center_error": 6.900431831838305e-15,
+    "min_length": 2.0,
+    "max_length": 4.703189736740264,
+    "events": 5,
+    "final_length": 4.703189736740264,
+    "initial_total_momentum": 0.0,
+    "final_photon_energy": 0.13735999616659172
+  },
+  "bound": {
+    "max_energy_error": 3.552713678800501e-15,
+    "max_momentum_error": 6.245004513516506e-16,
+    "max_center_defect": 0.0005130000120406543,
+    "max_corrected_center_error": 5.832465586885771e-16,
+    "min_length": 1.9743292499481164,
+    "max_length": 2.164857168202052,
+    "events": 7,
+    "final_length": 2.1257086749278145,
+    "initial_total_momentum": 0.0,
+    "final_photon_energy": 0.2763695685562475
+  },
+  "static": {
+    "length": 2.0626767386836873,
+    "radiation": 0.387845552818192,
+    "elastic": 0.0058925603580348325,
+    "support_energy": 20.005892560358035,
+    "stress": -0.3878455528181934,
+    "stress_residual": -1.3877787807814457e-15,
+    "energy": 25.492172641470283,
+    "momentum": -15.29530358488217,
+    "energy_error": 0.0,
+    "momentum_error": 0.0,
+    "radiation_only_momentum_error": -0.29088416461364397,
+    "rest_energy": 20.393738113176227
+  },
+  "refinement": [
+    {
+      "rtol": 1e-05,
+      "atol": 1e-07,
+      "max_step": 0.5,
+      "energy_error": 1.7330137325188844e-11,
+      "center_defect": 0.0005130000120671597,
+      "corrected_center_error": 5.8739092149290295e-15
+    },
+    {
+      "rtol": 1e-08,
+      "atol": 1e-10,
+      "max_step": 0.2,
+      "energy_error": 3.552713678800501e-15,
+      "center_defect": 0.0005130000120410872,
+      "corrected_center_error": 4.3107878378023656e-16
+    },
+    {
+      "rtol": 1e-11,
+      "atol": 1e-13,
+      "max_step": 0.05,
+      "energy_error": 3.552713678800501e-15,
+      "center_defect": 0.0005130000120412944,
+      "corrected_center_error": 1.2110809317206206e-15
+    }
+  ]
+}

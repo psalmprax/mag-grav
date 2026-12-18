@@ -1,0 +1,23 @@
+test_benchmark (r39_entrainment.TestEntrainment.test_benchmark) ... ok
+test_boost (r39_entrainment.TestEntrainment.test_boost) ... ok
+test_bulk_inertia (r39_entrainment.TestEntrainment.test_bulk_inertia) ... ok
+test_component_changes (r39_entrainment.TestEntrainment.test_component_changes) ... ok
+test_counterflow (r39_entrainment.TestEntrainment.test_counterflow) ... ok
+test_energy_forms (r39_entrainment.TestEntrainment.test_energy_forms) ... ok
+test_invalid (r39_entrainment.TestEntrainment.test_invalid) ... ok
+test_pair_axis_symmetry (r39_entrainment.TestEntrainment.test_pair_axis_symmetry) ... ok
+test_pair_far_field (r39_entrainment.TestEntrainment.test_pair_far_field) ... ok
+test_pair_far_scaling (r39_entrainment.TestEntrainment.test_pair_far_scaling) ... ok
+test_pair_invalid (r39_entrainment.TestEntrainment.test_pair_invalid) ... ok
+test_pair_quadrature (r39_entrainment.TestEntrainment.test_pair_quadrature) ... ok
+test_pair_reversal (r39_entrainment.TestEntrainment.test_pair_reversal) ... ok
+test_pair_zero_equal_radius (r39_entrainment.TestEntrainment.test_pair_zero_equal_radius) ... ok
+test_positive_eigenvalues (r39_entrainment.TestEntrainment.test_positive_eigenvalues) ... ok
+test_row_sums (r39_entrainment.TestEntrainment.test_row_sums) ... ok
+test_stability (r39_entrainment.TestEntrainment.test_stability) ... ok
+test_symbolic (r39_entrainment.TestEntrainment.test_symbolic) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.128s
+
+OK

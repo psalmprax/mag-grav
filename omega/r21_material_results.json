@@ -1,0 +1,129 @@
+{
+  "mission": {
+    "mass": 100,
+    "active": 1,
+    "target": 981,
+    "E": 1000000
+  },
+  "field": {
+    "B": 1,
+    "V": 0.001,
+    "energy": 397.88735772973837,
+    "energyMass": 4.427093908810196e-15,
+    "externalEnergyWeight": 4.3429791245428017e-14,
+    "fieldStressDiagonal": [
+      397.88735772973837,
+      397.88735772973837,
+      -397.88735772973837
+    ],
+    "idealSupportStressDiagonal": [
+      -397.88735772973837,
+      -397.88735772973837,
+      397.88735772973837
+    ],
+    "totalStressDiagonal": [
+      0,
+      0,
+      0
+    ],
+    "fieldOnlyTolmanTerm": 8.854187817620392e-15
+  },
+  "geomagnetic": {
+    "B": 0.00005,
+    "moment": 100,
+    "radialGradient": 2.354418458640716e-11,
+    "optimisticRadialForce": 2.354418458640716e-9,
+    "fractionOfWeight": 2.400018816147519e-12,
+    "requiredMoment": 41666339999999.99
+  },
+  "cycle": {
+    "beta": 1,
+    "steps": [
+      0,
+      971.19,
+      9.809999999999945,
+      -981
+    ],
+    "activationWork": 9.809999999999945,
+    "translationWork": -9.809999999999945,
+    "cycleWork": 0,
+    "upwardCorrection": 9.81,
+    "netDownwardForce": 971.19
+  },
+  "hoverCycle": {
+    "beta": 100,
+    "steps": [
+      0,
+      0,
+      981,
+      -981
+    ],
+    "activationWork": 981,
+    "translationWork": -981,
+    "cycleWork": 0,
+    "upwardCorrection": 981,
+    "netDownwardForce": 0
+  },
+  "thermalCopper": {
+    "reportedFractionPerK": 2e-8,
+    "deltaK": 150,
+    "conditionalFraction": 0.000003,
+    "conditionalActiveForce": 0.000029430000000000005
+  },
+  "transition": {
+    "reportedEta": 0.002,
+    "conditionalActiveForce": 0.019620000000000002,
+    "conditionalFractionOfVehicleWeight": 0.00002,
+    "requiredFractionForHover": 100,
+    "ratioRequiredToReported": 50000
+  },
+  "nmr": {
+    "reportedMassResolutionKg": 3.8e-10,
+    "forceResolution": 3.7278e-9
+  },
+  "energyTransfer": {
+    "energy": 1000000,
+    "externalEnergyAddedWeight": 1.0915097049885997e-10,
+    "closedInternalRedistributionLeadingMassChange": 0,
+    "conditionalMassEnergyFraction": 1.1126500560536185e-13,
+    "hypotheticalDifferentialEnergyCouplingForHover": 8987551787368.176
+  },
+  "metrology": {
+    "nullCase": {
+      "train": 16,
+      "holdout": 16,
+      "coefficients": [
+        0.2,
+        1.3877787807814457e-17,
+        0.02999999999999997,
+        0.040000000000000036,
+        0.5,
+        0.7000000000000001,
+        0.25
+      ],
+      "maximumHeldoutResidual": 2.220446049250313e-16,
+      "naiveStateContrast": 2.7755575615628914e-17,
+      "stateContrastWithGradientAndThermalAtOne": 1.9000000000000001
+    },
+    "injected": {
+      "train": 16,
+      "holdout": 16,
+      "coefficients": [
+        0.19999999999999996,
+        0.010000000000000009,
+        0.030000000000000027,
+        0.040000000000000036,
+        0.5,
+        0.7,
+        0.25
+      ],
+      "maximumHeldoutResidual": 1.1102230246251565e-16,
+      "naiveStateContrast": 0.020000000000000018,
+      "stateContrastWithGradientAndThermalAtOne": 1.92
+    },
+    "rankDeficientRejected": true,
+    "unidentifiableStateOnlyArtifact": true,
+    "synthetic": true
+  },
+  "physicalSuccess": false
+}

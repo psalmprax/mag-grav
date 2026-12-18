@@ -1,0 +1,54 @@
+{
+  "scope": "abstract weak-field ring; no plasma or confinement design",
+  "reference": {
+    "mass_kg": 100.0,
+    "radius_m": 1.0,
+    "speed_m_s": 100.0
+  },
+  "axis": [
+    {
+      "z_m": 0.0,
+      "precession_rad_s": 1.485232053823733e-23,
+      "quadrature_rad_s": 1.4852320538237335e-23
+    },
+    {
+      "z_m": 0.5,
+      "precession_rad_s": 1.0627455471076778e-23,
+      "quadrature_rad_s": 1.0627455471076778e-23
+    },
+    {
+      "z_m": 1.0,
+      "precession_rad_s": 5.251088284471924e-24,
+      "quadrature_rad_s": 5.251088284471923e-24
+    },
+    {
+      "z_m": 2.0,
+      "precession_rad_s": 1.3284319338845972e-24,
+      "quadrature_rad_s": 1.3284319338845972e-24
+    },
+    {
+      "z_m": 10.0,
+      "precession_rad_s": 1.4632288412342365e-26,
+      "quadrature_rad_s": 1.4632288412342365e-26
+    }
+  ],
+  "central_precession_rad_s": 1.485232053823733e-23,
+  "earth_rotation_rad_s_reference": 7.292115e-05,
+  "relative_to_earth_rotation": 2.0367644418988632e-19,
+  "kinetic_energy_ledger": {
+    "kinetic_J": 500000.0000000417,
+    "reservoir_change_J": -500000.0000000417,
+    "total_change_J": 0.0,
+    "moving_subsystem_mass_energy_change_kg": 5.563250280268556e-12,
+    "closed_mass_change_kg": 0.0
+  },
+  "closed_mass_target_kg_for_1000kg_89pct": 890.0,
+  "equivalent_energy_J": 7.998921090757676e+19,
+  "maxwell_residuals": [
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "mean_transverse_cross_flux": "0"
+}

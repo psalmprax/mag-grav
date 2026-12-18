@@ -1,0 +1,1272 @@
+{
+  "harmonic": {
+    "evaluated": 7878,
+    "admitted": 5492,
+    "power": 0.01,
+    "maxPowerError": 3.2959746043559335e-17,
+    "maxEquationError": 3.3306690738754696e-16,
+    "sweep": [
+      {
+        "coupling": 0.1,
+        "single": {
+          "omega": 0.9099999999999999,
+          "coupling": 0.1,
+          "phaseDeg": 0,
+          "port": 1,
+          "outputAmplitude": 0.5020670655420794,
+          "displacement": [
+            0.2823460798083828,
+            0.5020670655420794
+          ],
+          "driveNorm": 0.2833223665753853,
+          "inputPower": 0.009999999999999995,
+          "feasible": true
+        },
+        "dual": {
+          "omega": 1.13,
+          "coupling": 0.1,
+          "phaseDeg": 209.99999999999997,
+          "port": 2,
+          "outputAmplitude": 0.43543690073958596,
+          "displacement": [
+            0.09944949526470574,
+            0.43543690073958596
+          ],
+          "driveNorm": 0.10130093612876621,
+          "inputPower": 0.010000000000000002,
+          "feasible": true
+        },
+        "dualToSingle": 0.8672883178852747
+      },
+      {
+        "coupling": 0.25,
+        "single": {
+          "omega": 0.83,
+          "coupling": 0.25,
+          "phaseDeg": 0,
+          "port": 1,
+          "outputAmplitude": 0.5097572545290695,
+          "displacement": [
+            0.4060441632689877,
+            0.5097572545290695
+          ],
+          "driveNorm": 0.28618978838258013,
+          "inputPower": 0.009999999999999997,
+          "feasible": true
+        },
+        "dual": {
+          "omega": 1.06,
+          "coupling": 0.25,
+          "phaseDeg": 195.00000000000003,
+          "port": 2,
+          "outputAmplitude": 0.465783723310813,
+          "displacement": [
+            0.09418817847076931,
+            0.465783723310813
+          ],
+          "driveNorm": 0.18252324226501754,
+          "inputPower": 0.01,
+          "feasible": true
+        },
+        "dualToSingle": 0.9137363307190582
+      },
+      {
+        "coupling": 0.4,
+        "single": {
+          "omega": 0.75,
+          "coupling": 0.4,
+          "phaseDeg": 0,
+          "port": 1,
+          "outputAmplitude": 0.5409803960629843,
+          "displacement": [
+            0.492803661544808,
+            0.5409803960629843
+          ],
+          "driveNorm": 0.28264060901117516,
+          "inputPower": 0.01,
+          "feasible": true
+        },
+        "dual": {
+          "omega": 0.98,
+          "coupling": 0.4,
+          "phaseDeg": 195.00000000000003,
+          "port": 2,
+          "outputAmplitude": 0.5001515098974366,
+          "displacement": [
+            0.12747813655326692,
+            0.5001515098974366
+          ],
+          "driveNorm": 0.2749733402429308,
+          "inputPower": 0.010000000000000004,
+          "feasible": true
+        },
+        "dualToSingle": 0.9245279746499462
+      }
+    ]
+  },
+  "mixing": {
+    "mixed": {
+      "coupling": 0.4,
+      "phase": 0,
+      "steps": 16384,
+      "maxLedgerError": 7.442784344391384e-8,
+      "work": 8.47289930197311,
+      "heat": 8.340852390181892,
+      "stored": 0.13204698621906086,
+      "mean": 5.74195299080698e-14,
+      "difference": 0.0121039295645791,
+      "sum": 0.00230332861566028,
+      "spectrum": [
+        {
+          "omega": 0.5,
+          "amplitude": 0.0121039295645791
+        },
+        {
+          "omega": 1,
+          "amplitude": 1.044654498168128e-12
+        },
+        {
+          "omega": 1.5,
+          "amplitude": 0.0000294470841403103
+        },
+        {
+          "omega": 2,
+          "amplitude": 1.5057866164255327e-13
+        },
+        {
+          "omega": 2.5,
+          "amplitude": 0.00230332861566028
+        },
+        {
+          "omega": 3,
+          "amplitude": 7.346328759997294e-14
+        },
+        {
+          "omega": 3.5,
+          "amplitude": 5.4577513681494414e-8
+        },
+        {
+          "omega": 4,
+          "amplitude": 5.1013698239048557e-14
+        },
+        {
+          "omega": 4.5,
+          "amplitude": 8.478972135147894e-7
+        },
+        {
+          "omega": 5,
+          "amplitude": 3.95450018905687e-14
+        }
+      ]
+    },
+    "refined": {
+      "coupling": 0.4,
+      "phase": 0,
+      "steps": 32768,
+      "maxLedgerError": 4.944752163282828e-9,
+      "work": 8.472899350893272,
+      "heat": 8.34085237111397,
+      "stored": 0.13204698472405388,
+      "mean": 5.684946826423819e-14,
+      "difference": 0.01210393033169775,
+      "sum": 0.0023033288590439743,
+      "spectrum": [
+        {
+          "omega": 0.5,
+          "amplitude": 0.01210393033169775
+        },
+        {
+          "omega": 1,
+          "amplitude": 1.044541513069131e-12
+        },
+        {
+          "omega": 1.5,
+          "amplitude": 0.000029447087694826225
+        },
+        {
+          "omega": 2,
+          "amplitude": 1.5107028287805979e-13
+        },
+        {
+          "omega": 2.5,
+          "amplitude": 0.0023033288590439743
+        },
+        {
+          "omega": 3,
+          "amplitude": 7.376915425345169e-14
+        },
+        {
+          "omega": 3.5,
+          "amplitude": 5.4577532012702924e-8
+        },
+        {
+          "omega": 4,
+          "amplitude": 5.124517644132696e-14
+        },
+        {
+          "omega": 4.5,
+          "amplitude": 8.478980152769903e-7
+        },
+        {
+          "omega": 5,
+          "amplitude": 3.972518109208616e-14
+        }
+      ]
+    },
+    "uncoupled": {
+      "coupling": 0,
+      "phase": 0,
+      "steps": 16384,
+      "maxLedgerError": 7.377212973835867e-8,
+      "work": 8.451797207638853,
+      "heat": 8.320047678540579,
+      "stored": 0.1317496028704038,
+      "mean": 0,
+      "difference": 0,
+      "sum": 0,
+      "spectrum": [
+        {
+          "omega": 0.5,
+          "amplitude": 0
+        },
+        {
+          "omega": 1,
+          "amplitude": 0
+        },
+        {
+          "omega": 1.5,
+          "amplitude": 0
+        },
+        {
+          "omega": 2,
+          "amplitude": 0
+        },
+        {
+          "omega": 2.5,
+          "amplitude": 0
+        },
+        {
+          "omega": 3,
+          "amplitude": 0
+        },
+        {
+          "omega": 3.5,
+          "amplitude": 0
+        },
+        {
+          "omega": 4,
+          "amplitude": 0
+        },
+        {
+          "omega": 4.5,
+          "amplitude": 0
+        },
+        {
+          "omega": 5,
+          "amplitude": 0
+        }
+      ]
+    },
+    "phaseShift": {
+      "coupling": 0.4,
+      "phase": 1.5707963267948966,
+      "steps": 16384,
+      "maxLedgerError": 7.448243444230229e-8,
+      "work": 8.480200989539455,
+      "heat": 8.34508016308373,
+      "stored": 0.13512090093815818,
+      "mean": 5.547122802735489e-14,
+      "difference": 0.012103929564620029,
+      "sum": 0.002303328615713633,
+      "spectrum": [
+        {
+          "omega": 0.5,
+          "amplitude": 0.012103929564620029
+        },
+        {
+          "omega": 1,
+          "amplitude": 7.680571833511501e-13
+        },
+        {
+          "omega": 1.5,
+          "amplitude": 0.00002944708372268871
+        },
+        {
+          "omega": 2,
+          "amplitude": 9.314627419584934e-14
+        },
+        {
+          "omega": 2.5,
+          "amplitude": 0.002303328615713633
+        },
+        {
+          "omega": 3,
+          "amplitude": 3.848565634942801e-14
+        },
+        {
+          "omega": 3.5,
+          "amplitude": 5.457759607929523e-8
+        },
+        {
+          "omega": 4,
+          "amplitude": 2.598593713036012e-14
+        },
+        {
+          "omega": 4.5,
+          "amplitude": 8.478971863519894e-7
+        },
+        {
+          "omega": 5,
+          "amplitude": 1.971667366415084e-14
+        }
+      ]
+    }
+  },
+  "floquet": {
+    "cases": 84,
+    "unstableCount": 13,
+    "stable": {
+      "modulation": 0,
+      "omega": 2,
+      "multiplierMagnitude": 0.9100572406809019,
+      "stable": true,
+      "detError": 8.877010237995364e-12
+    },
+    "unstable": {
+      "modulation": 0.2,
+      "omega": 2,
+      "multiplierMagnitude": 1.0647018457038757,
+      "stable": false,
+      "detError": 9.02333763264096e-12
+    },
+    "grid": [
+      {
+        "modulation": 0,
+        "omega": 1.6,
+        "multiplierMagnitude": 0.8888651657947765,
+        "stable": true,
+        "detError": 2.5619950605459962e-11
+      },
+      {
+        "modulation": 0,
+        "omega": 1.6400000000000001,
+        "multiplierMagnitude": 0.8914229109585298,
+        "stable": true,
+        "detError": 2.2799984122912065e-11
+      },
+      {
+        "modulation": 0,
+        "omega": 1.6800000000000002,
+        "multiplierMagnitude": 0.8938657010650469,
+        "stable": true,
+        "detError": 2.0345281015465844e-11
+      },
+      {
+        "modulation": 0,
+        "omega": 1.7200000000000002,
+        "multiplierMagnitude": 0.8962011070201976,
+        "stable": true,
+        "detError": 1.8197443552026016e-11
+      },
+      {
+        "modulation": 0,
+        "omega": 1.76,
+        "multiplierMagnitude": 0.8984360499340749,
+        "stable": true,
+        "detError": 1.631628165910115e-11
+      },
+      {
+        "modulation": 0,
+        "omega": 1.8,
+        "multiplierMagnitude": 0.9005768692902907,
+        "stable": true,
+        "detError": 1.4665491043786005e-11
+      },
+      {
+        "modulation": 0,
+        "omega": 1.84,
+        "multiplierMagnitude": 0.9026293827197615,
+        "stable": true,
+        "detError": 1.3209655591595038e-11
+      },
+      {
+        "modulation": 0,
+        "omega": 1.8800000000000001,
+        "multiplierMagnitude": 0.9045989385595793,
+        "stable": true,
+        "detError": 1.1924794485196344e-11
+      },
+      {
+        "modulation": 0,
+        "omega": 1.9200000000000002,
+        "multiplierMagnitude": 0.9064904621917793,
+        "stable": true,
+        "detError": 1.0788481219492496e-11
+      },
+      {
+        "modulation": 0,
+        "omega": 1.96,
+        "multiplierMagnitude": 0.9083084970032891,
+        "stable": true,
+        "detError": 9.777401110966366e-12
+      },
+      {
+        "modulation": 0,
+        "omega": 2,
+        "multiplierMagnitude": 0.9100572406809019,
+        "stable": true,
+        "detError": 8.877010237995364e-12
+      },
+      {
+        "modulation": 0,
+        "omega": 2.04,
+        "multiplierMagnitude": 0.9117405774489598,
+        "stable": true,
+        "detError": 8.074874102703689e-12
+      },
+      {
+        "modulation": 0,
+        "omega": 2.08,
+        "multiplierMagnitude": 0.913362106768724,
+        "stable": true,
+        "detError": 7.358891274122925e-12
+      },
+      {
+        "modulation": 0,
+        "omega": 2.12,
+        "multiplierMagnitude": 0.9149251689439708,
+        "stable": true,
+        "detError": 6.716183165167422e-12
+      },
+      {
+        "modulation": 0,
+        "omega": 2.16,
+        "multiplierMagnitude": 0.9164328680147092,
+        "stable": true,
+        "detError": 6.1425309283436036e-12
+      },
+      {
+        "modulation": 0,
+        "omega": 2.2,
+        "multiplierMagnitude": 0.9178880922679991,
+        "stable": true,
+        "detError": 5.6245008650535055e-12
+      },
+      {
+        "modulation": 0,
+        "omega": 2.24,
+        "multiplierMagnitude": 0.9192935326501025,
+        "stable": true,
+        "detError": 5.15909537313064e-12
+      },
+      {
+        "modulation": 0,
+        "omega": 2.2800000000000002,
+        "multiplierMagnitude": 0.9206516993260714,
+        "stable": true,
+        "detError": 4.739542092124793e-12
+      },
+      {
+        "modulation": 0,
+        "omega": 2.3200000000000003,
+        "multiplierMagnitude": 0.9219649366005143,
+        "stable": true,
+        "detError": 4.358402527770977e-12
+      },
+      {
+        "modulation": 0,
+        "omega": 2.3600000000000003,
+        "multiplierMagnitude": 0.9232354363855549,
+        "stable": true,
+        "detError": 4.014122367834716e-12
+      },
+      {
+        "modulation": 0,
+        "omega": 2.4000000000000004,
+        "multiplierMagnitude": 0.924465250378258,
+        "stable": true,
+        "detError": 3.7018166310076595e-12
+      },
+      {
+        "modulation": 0.08,
+        "omega": 1.6,
+        "multiplierMagnitude": 0.8888651657948154,
+        "stable": true,
+        "detError": 2.568911749989411e-11
+      },
+      {
+        "modulation": 0.08,
+        "omega": 1.6400000000000001,
+        "multiplierMagnitude": 0.8914229109585641,
+        "stable": true,
+        "detError": 2.286115741156891e-11
+      },
+      {
+        "modulation": 0.08,
+        "omega": 1.6800000000000002,
+        "multiplierMagnitude": 0.8938657010650755,
+        "stable": true,
+        "detError": 2.03963512745986e-11
+      },
+      {
+        "modulation": 0.08,
+        "omega": 1.7200000000000002,
+        "multiplierMagnitude": 0.8962011070202248,
+        "stable": true,
+        "detError": 1.8246293365109523e-11
+      },
+      {
+        "modulation": 0.08,
+        "omega": 1.76,
+        "multiplierMagnitude": 0.8984360499341001,
+        "stable": true,
+        "detError": 1.636168978080832e-11
+      },
+      {
+        "modulation": 0.08,
+        "omega": 1.8,
+        "multiplierMagnitude": 0.9005768692903124,
+        "stable": true,
+        "detError": 1.470457089425281e-11
+      },
+      {
+        "modulation": 0.08,
+        "omega": 1.84,
+        "multiplierMagnitude": 0.9026293827197814,
+        "stable": true,
+        "detError": 1.3245626817592893e-11
+      },
+      {
+        "modulation": 0.08,
+        "omega": 1.8800000000000001,
+        "multiplierMagnitude": 0.9045989385595977,
+        "stable": true,
+        "detError": 1.1958101175935099e-11
+      },
+      {
+        "modulation": 0.08,
+        "omega": 1.9200000000000002,
+        "multiplierMagnitude": 0.9064904621917941,
+        "stable": true,
+        "detError": 1.0815237594385962e-11
+      },
+      {
+        "modulation": 0.08,
+        "omega": 1.96,
+        "multiplierMagnitude": 0.9220550123555576,
+        "stable": true,
+        "detError": 9.80182601750812e-12
+      },
+      {
+        "modulation": 0.08,
+        "omega": 2,
+        "multiplierMagnitude": 0.9690661475550693,
+        "stable": true,
+        "detError": 8.90021389921003e-12
+      },
+      {
+        "modulation": 0.08,
+        "omega": 2.04,
+        "multiplierMagnitude": 0.9117405774489719,
+        "stable": true,
+        "detError": 8.096856518591267e-12
+      },
+      {
+        "modulation": 0.08,
+        "omega": 2.08,
+        "multiplierMagnitude": 0.9133621067687352,
+        "stable": true,
+        "detError": 7.37943040007849e-12
+      },
+      {
+        "modulation": 0.08,
+        "omega": 2.12,
+        "multiplierMagnitude": 0.9149251689439817,
+        "stable": true,
+        "detError": 6.736167179610675e-12
+      },
+      {
+        "modulation": 0.08,
+        "omega": 2.16,
+        "multiplierMagnitude": 0.9164328680147182,
+        "stable": true,
+        "detError": 6.1590732514105184e-12
+      },
+      {
+        "modulation": 0.08,
+        "omega": 2.2,
+        "multiplierMagnitude": 0.9178880922680073,
+        "stable": true,
+        "detError": 5.639488875885945e-12
+      },
+      {
+        "modulation": 0.08,
+        "omega": 2.24,
+        "multiplierMagnitude": 0.9192935326501103,
+        "stable": true,
+        "detError": 5.1734172501483044e-12
+      },
+      {
+        "modulation": 0.08,
+        "omega": 2.2800000000000002,
+        "multiplierMagnitude": 0.9206516993260777,
+        "stable": true,
+        "detError": 4.7511994338833574e-12
+      },
+      {
+        "modulation": 0.08,
+        "omega": 2.3200000000000003,
+        "multiplierMagnitude": 0.9219649366005208,
+        "stable": true,
+        "detError": 4.370392936436929e-12
+      },
+      {
+        "modulation": 0.08,
+        "omega": 2.3600000000000003,
+        "multiplierMagnitude": 0.9232354363855608,
+        "stable": true,
+        "detError": 4.02489153117358e-12
+      },
+      {
+        "modulation": 0.08,
+        "omega": 2.4000000000000004,
+        "multiplierMagnitude": 0.9244652503782644,
+        "stable": true,
+        "detError": 3.713807039673611e-12
+      },
+      {
+        "modulation": 0.2,
+        "omega": 1.6,
+        "multiplierMagnitude": 0.8888651657950151,
+        "stable": true,
+        "detError": 2.604394477856431e-11
+      },
+      {
+        "modulation": 0.2,
+        "omega": 1.6400000000000001,
+        "multiplierMagnitude": 0.8914229109587409,
+        "stable": true,
+        "detError": 2.3176460750562455e-11
+      },
+      {
+        "modulation": 0.2,
+        "omega": 1.6800000000000002,
+        "multiplierMagnitude": 0.8938657010652341,
+        "stable": true,
+        "detError": 2.0679902235087866e-11
+      },
+      {
+        "modulation": 0.2,
+        "omega": 1.7200000000000002,
+        "multiplierMagnitude": 0.8962011070203663,
+        "stable": true,
+        "detError": 1.8499757281631446e-11
+      },
+      {
+        "modulation": 0.2,
+        "omega": 1.76,
+        "multiplierMagnitude": 0.8984360499342253,
+        "stable": true,
+        "detError": 1.6586620965597376e-11
+      },
+      {
+        "modulation": 0.2,
+        "omega": 1.8,
+        "multiplierMagnitude": 0.9005768692904266,
+        "stable": true,
+        "detError": 1.4910295220715852e-11
+      },
+      {
+        "modulation": 0.2,
+        "omega": 1.84,
+        "multiplierMagnitude": 0.9026293827198832,
+        "stable": true,
+        "detError": 1.3429479750470819e-11
+      },
+      {
+        "modulation": 0.2,
+        "omega": 1.8800000000000001,
+        "multiplierMagnitude": 0.9045989385596883,
+        "stable": true,
+        "detError": 1.2122081116672234e-11
+      },
+      {
+        "modulation": 0.2,
+        "omega": 1.9200000000000002,
+        "multiplierMagnitude": 1.0043777499317577,
+        "stable": false,
+        "detError": 1.0965117702710359e-11
+      },
+      {
+        "modulation": 0.2,
+        "omega": 1.96,
+        "multiplierMagnitude": 1.0534535458529213,
+        "stable": false,
+        "detError": 9.938605494141939e-12
+      },
+      {
+        "modulation": 0.2,
+        "omega": 2,
+        "multiplierMagnitude": 1.0647018457038757,
+        "stable": false,
+        "detError": 9.02333763264096e-12
+      },
+      {
+        "modulation": 0.2,
+        "omega": 2.04,
+        "multiplierMagnitude": 1.048292332223559,
+        "stable": false,
+        "detError": 8.210765400917808e-12
+      },
+      {
+        "modulation": 0.2,
+        "omega": 2.08,
+        "multiplierMagnitude": 0.9954271692953176,
+        "stable": true,
+        "detError": 7.48223705215878e-12
+      },
+      {
+        "modulation": 0.2,
+        "omega": 2.12,
+        "multiplierMagnitude": 0.9149251689440318,
+        "stable": true,
+        "detError": 6.82776057914225e-12
+      },
+      {
+        "modulation": 0.2,
+        "omega": 2.16,
+        "multiplierMagnitude": 0.9164328680147643,
+        "stable": true,
+        "detError": 6.24345020128203e-12
+      },
+      {
+        "modulation": 0.2,
+        "omega": 2.2,
+        "multiplierMagnitude": 0.9178880922680498,
+        "stable": true,
+        "detError": 5.717537554517094e-12
+      },
+      {
+        "modulation": 0.2,
+        "omega": 2.24,
+        "multiplierMagnitude": 0.9192935326501487,
+        "stable": true,
+        "detError": 5.243916412212002e-12
+      },
+      {
+        "modulation": 0.2,
+        "omega": 2.2800000000000002,
+        "multiplierMagnitude": 0.9206516993261129,
+        "stable": true,
+        "detError": 4.816147480823929e-12
+      },
+      {
+        "modulation": 0.2,
+        "omega": 2.3200000000000003,
+        "multiplierMagnitude": 0.9219649366005541,
+        "stable": true,
+        "detError": 4.4317882696987e-12
+      },
+      {
+        "modulation": 0.2,
+        "omega": 2.3600000000000003,
+        "multiplierMagnitude": 0.9232354363855918,
+        "stable": true,
+        "detError": 4.0820680169417756e-12
+      },
+      {
+        "modulation": 0.2,
+        "omega": 2.4000000000000004,
+        "multiplierMagnitude": 0.9244652503782912,
+        "stable": true,
+        "detError": 3.763211964269431e-12
+      },
+      {
+        "modulation": 0.4,
+        "omega": 1.6,
+        "multiplierMagnitude": 0.8888651657957327,
+        "stable": true,
+        "detError": 2.731981307846354e-11
+      },
+      {
+        "modulation": 0.4,
+        "omega": 1.6400000000000001,
+        "multiplierMagnitude": 0.8914229109593774,
+        "stable": true,
+        "detError": 2.4311219704031828e-11
+      },
+      {
+        "modulation": 0.4,
+        "omega": 1.6800000000000002,
+        "multiplierMagnitude": 0.8938657010657994,
+        "stable": true,
+        "detError": 2.1690649276706608e-11
+      },
+      {
+        "modulation": 0.4,
+        "omega": 1.7200000000000002,
+        "multiplierMagnitude": 0.8962011070208701,
+        "stable": true,
+        "detError": 1.9402812689861548e-11
+      },
+      {
+        "modulation": 0.4,
+        "omega": 1.76,
+        "multiplierMagnitude": 0.8984360499346767,
+        "stable": true,
+        "detError": 1.7397860929690978e-11
+      },
+      {
+        "modulation": 0.4,
+        "omega": 1.8,
+        "multiplierMagnitude": 0.9730667150064881,
+        "stable": true,
+        "detError": 1.5635825967308392e-11
+      },
+      {
+        "modulation": 0.4,
+        "omega": 1.84,
+        "multiplierMagnitude": 1.1194215805671608,
+        "stable": false,
+        "detError": 1.4087619959468611e-11
+      },
+      {
+        "modulation": 0.4,
+        "omega": 1.8800000000000001,
+        "multiplierMagnitude": 1.188168975023378,
+        "stable": false,
+        "detError": 1.2714940211822068e-11
+      },
+      {
+        "modulation": 0.4,
+        "omega": 1.9200000000000002,
+        "multiplierMagnitude": 1.2266176897854237,
+        "stable": false,
+        "detError": 1.1501355423604309e-11
+      },
+      {
+        "modulation": 0.4,
+        "omega": 1.96,
+        "multiplierMagnitude": 1.244034721896202,
+        "stable": false,
+        "detError": 1.0424772156625295e-11
+      },
+      {
+        "modulation": 0.4,
+        "omega": 2,
+        "multiplierMagnitude": 1.24427965448964,
+        "stable": false,
+        "detError": 9.465872530256547e-12
+      },
+      {
+        "modulation": 0.4,
+        "omega": 2.04,
+        "multiplierMagnitude": 1.2290696786111193,
+        "stable": false,
+        "detError": 8.610889778992714e-12
+      },
+      {
+        "modulation": 0.4,
+        "omega": 2.08,
+        "multiplierMagnitude": 1.1985619954452678,
+        "stable": false,
+        "detError": 7.845613048118594e-12
+      },
+      {
+        "modulation": 0.4,
+        "omega": 2.12,
+        "multiplierMagnitude": 1.1506841321696317,
+        "stable": false,
+        "detError": 7.16182668725196e-12
+      },
+      {
+        "modulation": 0.4,
+        "omega": 2.16,
+        "multiplierMagnitude": 1.0769095223126164,
+        "stable": false,
+        "detError": 6.548206421541636e-12
+      },
+      {
+        "modulation": 0.4,
+        "omega": 2.2,
+        "multiplierMagnitude": 0.9178880922682008,
+        "stable": true,
+        "detError": 5.994760243765995e-12
+      },
+      {
+        "modulation": 0.4,
+        "omega": 2.24,
+        "multiplierMagnitude": 0.9192935326502876,
+        "stable": true,
+        "detError": 5.499267707875788e-12
+      },
+      {
+        "modulation": 0.4,
+        "omega": 2.2800000000000002,
+        "multiplierMagnitude": 0.920651699326241,
+        "stable": true,
+        "detError": 5.052069873556775e-12
+      },
+      {
+        "modulation": 0.4,
+        "omega": 2.3200000000000003,
+        "multiplierMagnitude": 0.9219649366006696,
+        "stable": true,
+        "detError": 4.644729045821805e-12
+      },
+      {
+        "modulation": 0.4,
+        "omega": 2.3600000000000003,
+        "multiplierMagnitude": 0.9232354363856969,
+        "stable": true,
+        "detError": 4.2762460239487154e-12
+      },
+      {
+        "modulation": 0.4,
+        "omega": 2.4000000000000004,
+        "multiplierMagnitude": 0.9244652503783891,
+        "stable": true,
+        "detError": 3.944289339585794e-12
+      }
+    ]
+  },
+  "scalar": [
+    {
+      "rangeM": 1,
+      "thresholdHz": 47713451.59236942,
+      "cases": [
+        {
+          "ratio": 0,
+          "frequencyHz": 0,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.049787068367863944,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 0.5,
+          "frequencyHz": 23856725.79618471,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.07441660241090339,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 0.9,
+          "frequencyHz": 42942106.433132485,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.2704495558139607,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 1,
+          "frequencyHz": 47713451.59236942,
+          "regime": "threshold",
+          "relativeAmplitude": 1,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 1.1,
+          "frequencyHz": 52484796.75160637,
+          "regime": "propagating",
+          "relativeAmplitude": 1,
+          "phaseRad": 1.3747727084867527,
+          "fluxRatio": 0.4165977904505311
+        },
+        {
+          "ratio": 2,
+          "frequencyHz": 95426903.18473884,
+          "regime": "propagating",
+          "relativeAmplitude": 1,
+          "phaseRad": 5.196152422706632,
+          "fluxRatio": 0.8660254037844386
+        }
+      ]
+    },
+    {
+      "rangeM": 100,
+      "thresholdHz": 477134.51592369424,
+      "cases": [
+        {
+          "ratio": 0,
+          "frequencyHz": 0,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.049787068367863944,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 0.5,
+          "frequencyHz": 238567.25796184712,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.07441660241090339,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 0.9,
+          "frequencyHz": 429421.06433132483,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.2704495558139607,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 1,
+          "frequencyHz": 477134.51592369424,
+          "regime": "threshold",
+          "relativeAmplitude": 1,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 1.1,
+          "frequencyHz": 524847.9675160637,
+          "regime": "propagating",
+          "relativeAmplitude": 1,
+          "phaseRad": 1.3747727084867527,
+          "fluxRatio": 0.4165977904505311
+        },
+        {
+          "ratio": 2,
+          "frequencyHz": 954269.0318473885,
+          "regime": "propagating",
+          "relativeAmplitude": 1,
+          "phaseRad": 5.196152422706632,
+          "fluxRatio": 0.8660254037844386
+        }
+      ]
+    },
+    {
+      "rangeM": 10000,
+      "thresholdHz": 4771.345159236942,
+      "cases": [
+        {
+          "ratio": 0,
+          "frequencyHz": 0,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.049787068367863944,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 0.5,
+          "frequencyHz": 2385.672579618471,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.07441660241090339,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 0.9,
+          "frequencyHz": 4294.210643313248,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.2704495558139607,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 1,
+          "frequencyHz": 4771.345159236942,
+          "regime": "threshold",
+          "relativeAmplitude": 1,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 1.1,
+          "frequencyHz": 5248.479675160636,
+          "regime": "propagating",
+          "relativeAmplitude": 1,
+          "phaseRad": 1.3747727084867527,
+          "fluxRatio": 0.4165977904505311
+        },
+        {
+          "ratio": 2,
+          "frequencyHz": 9542.690318473884,
+          "regime": "propagating",
+          "relativeAmplitude": 1,
+          "phaseRad": 5.196152422706632,
+          "fluxRatio": 0.8660254037844386
+        }
+      ]
+    },
+    {
+      "rangeM": 1000000,
+      "thresholdHz": 47.713451592369424,
+      "cases": [
+        {
+          "ratio": 0,
+          "frequencyHz": 0,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.049787068367863944,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 0.5,
+          "frequencyHz": 23.856725796184712,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.07441660241090339,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 0.9,
+          "frequencyHz": 42.94210643313248,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.2704495558139607,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 1,
+          "frequencyHz": 47.713451592369424,
+          "regime": "threshold",
+          "relativeAmplitude": 1,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 1.1,
+          "frequencyHz": 52.48479675160637,
+          "regime": "propagating",
+          "relativeAmplitude": 1,
+          "phaseRad": 1.3747727084867527,
+          "fluxRatio": 0.4165977904505311
+        },
+        {
+          "ratio": 2,
+          "frequencyHz": 95.42690318473885,
+          "regime": "propagating",
+          "relativeAmplitude": 1,
+          "phaseRad": 5.196152422706632,
+          "fluxRatio": 0.8660254037844386
+        }
+      ]
+    },
+    {
+      "rangeM": 6371000,
+      "thresholdHz": 7.489162076968989,
+      "cases": [
+        {
+          "ratio": 0,
+          "frequencyHz": 0,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.049787068367863944,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 0.5,
+          "frequencyHz": 3.7445810384844944,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.07441660241090339,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 0.9,
+          "frequencyHz": 6.74024586927209,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.2704495558139607,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 1,
+          "frequencyHz": 7.489162076968989,
+          "regime": "threshold",
+          "relativeAmplitude": 1,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 1.1,
+          "frequencyHz": 8.238078284665889,
+          "regime": "propagating",
+          "relativeAmplitude": 1,
+          "phaseRad": 1.3747727084867527,
+          "fluxRatio": 0.4165977904505311
+        },
+        {
+          "ratio": 2,
+          "frequencyHz": 14.978324153937978,
+          "regime": "propagating",
+          "relativeAmplitude": 1,
+          "phaseRad": 5.196152422706632,
+          "fluxRatio": 0.8660254037844386
+        }
+      ]
+    },
+    {
+      "rangeM": 100000000,
+      "thresholdHz": 0.47713451592369427,
+      "cases": [
+        {
+          "ratio": 0,
+          "frequencyHz": 0,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.049787068367863944,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 0.5,
+          "frequencyHz": 0.23856725796184713,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.07441660241090339,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 0.9,
+          "frequencyHz": 0.4294210643313249,
+          "regime": "evanescent",
+          "relativeAmplitude": 0.2704495558139607,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 1,
+          "frequencyHz": 0.47713451592369427,
+          "regime": "threshold",
+          "relativeAmplitude": 1,
+          "phaseRad": 0,
+          "fluxRatio": 0
+        },
+        {
+          "ratio": 1.1,
+          "frequencyHz": 0.5248479675160638,
+          "regime": "propagating",
+          "relativeAmplitude": 1,
+          "phaseRad": 1.3747727084867527,
+          "fluxRatio": 0.4165977904505311
+        },
+        {
+          "ratio": 2,
+          "frequencyHz": 0.9542690318473885,
+          "regime": "propagating",
+          "relativeAmplitude": 1,
+          "phaseRad": 5.196152422706632,
+          "fluxRatio": 0.8660254037844386
+        }
+      ]
+    }
+  ],
+  "momentum": {
+    "steps": 10000,
+    "meanInternalForce": 0.30063332622613376,
+    "maxMomentumResidual": 9.592326932761353e-14,
+    "maxCOMDisplacement": 1.3869794202037155e-12
+  },
+  "naturalField": {
+    "gradient": 2.354418458640716e-11,
+    "assumedMaximumMoment": 100,
+    "maxRadialForce": 2.354418458640716e-9,
+    "fractionOf981N": 2.400018816147519e-12
+  },
+  "physicalSuccess": false
+}

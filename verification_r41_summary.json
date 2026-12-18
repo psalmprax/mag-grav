@@ -1,0 +1,11 @@
+{
+  "baseline": 826,
+  "new": 22,
+  "total": 848,
+  "inherited_python_unchanged": 98,
+  "combined_run": false,
+  "exit_codes": {
+    "baseline": 0,
+    "new": 0
+  }
+}

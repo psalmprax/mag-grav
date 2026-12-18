@@ -1,0 +1,23 @@
+# OMEGA R9 — scalar field evolution, stress-energy, homogeneous gravity and uncertain curvature
+
+R8 exact-head CI passed at b17317c4eecd55ca54df407ba4465ace1d521550 (run 50044269226). Preserves previous engines. No verified physical antigravity or new field law.
+
+## Discovery-to-evolution bridge
+Recompute R8 field-source discovery on declared training and held-out records. Require exactly one held-out match, reject absent or ambiguous matches. Map coefficients to the five-term canonical potential V=a phi^2+b chi^2+d phi^4+e phi^2 chi^2+f chi^4. All coefficients nonnegative. Synthetic fixture recovers (1,0,0,2,0), then invokes both evolution solvers. This is a pipeline for recovered hypotheses, not a demonstration of physical field existence or independently measured observations.
+
+## Flat-spacetime evolution
+Canonical scalar fields in normalized units c=1, with one spatial coordinate and periodic boundaries. 4..4096 grid points. Second-order centered Laplacian and velocity Verlet time update. Time step CFL and local potential curvature guards are conservative numerical checks, not a global nonlinear stability proof. Discrete Hamiltonian uses forward links; exact semidiscrete local energy-rate/link-flux identity evaluated numerically. Time discretization does not preserve energy exactly. Free Fourier mode convergence checked against exact semidiscrete solution, approximately second order in time. No spatial convergence proof or independent nonlinear PDE solver.
+
+Synthetic benchmark: 64 points on period 2*pi, phi=.2 sin(x), chi=.3 cos(x), zero initial time derivatives, V=phi^2+2 phi^2 chi^2; dt=.002, 1000 steps. Initial discrete energy .33535813376658474, final .33535794341971265, maximum relative drift 2.037910619595765e-6. All values normalized, not SI forces or field magnitudes.
+
+## Stress-energy
+Sample symmetric continuum canonical T^{mu nu} in Minkowski signature (+---), gradients in one spatial direction and zero transverse derivatives. Components T00=K+D+V, T11=K+D-V, T01=-sum(p_i grad_i), T22=T33=K-D-V. K and D are half squared temporal and spatial derivatives. Sampled stress uses centered derivatives, distinct from link Hamiltonian; not a claim of exact discrete covariant tensor conservation. Uniform positive potential and flux bounds checked in test. No general metric variation or tensor-field discovery.
+
+## Gravitational backreaction reference
+Spatially flat homogeneous expanding FLRW spacetime with only two canonical scalar fields. Integrates qdot=p, pdot=-3Hp-grad V, Hdot=-kappa p.p/2, d log(a)/dt=H; initial Friedmann constraint 3H^2=kappa rho with rho=p.p/2+V, monitor residual independently of evolving H. Normalized kappa=8*pi*G with c=1; not calibrated gravity. Analytic massless homogeneous control checked. Synthetic nonlinear control q=(.2,.3), p=0, V as above, kappa=1, duration 3, 101 samples: H .1254325848148452 to .08170816952530224, scale factor ratio 1.3538506510827562, maximum sampled Friedmann residual 6.01327321270162e-12. This is homogeneous cosmological backreaction only, not the gravitational field of a finite apparatus, nor local Earth gravity cancellation. No general Einstein PDE solver, local spacetime engineering, matter source coupling or anti-gravity inference.
+
+## Uncertain curvature
+R8 rational interval Hessian evaluation at each declared coefficient vertex. Component extrema enclose every convex combination because Hessian depends affinely on coefficients. Sufficient Sylvester test with combined component intervals. Up to 128 supplied vertices and three terms. Does not verify completeness or provenance of supplied feasible region. R7 potential with interaction coefficient in [.99,1.01], other coefficients fixed (-4,3), r in [.999,1.001], s in [.499,.501]: determinant lower bound 1.5723596109364453, uniform positive Hessian certified. Broader coefficient interval including zero not certified. Convexity is not proof of equilibrium existence for each parameter, global dynamics or hover.
+
+## Verification and remaining limitations
+17 local tests passed in .500 s (8 existing R8, 9 new R9). Local action.py and r8.py hashes b634977affcbb7b4f86fba58609ab57b7c15eac3 and ae0eba5da4bf9ef8cb691d397e9d386803ec2806 match previous published blobs. Exact new source/test blob identity checked before ref update. Unified runner now contains 83 OMEGA cases; R9 full CI separate. Remaining: 3D nonlinear PDE with calibrated sources and boundary conditions, verified error bounds, tensor/covariant extended-body and local gravity dynamics, causal material law, actual APEDP/SCIENTIA-X/AXIOM-GTC integration, published measurements, complete-system feasibility. No scientific blocker closed, no claim of superiority, no stage merge.

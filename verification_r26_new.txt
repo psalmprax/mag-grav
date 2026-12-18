@@ -1,0 +1,22 @@
+test_analytic_local_identity (r26_elastic.TestRod.test_analytic_local_identity) ... ok
+test_boost (r26_elastic.TestRod.test_boost) ... ok
+test_center (r26_elastic.TestRod.test_center) ... ok
+test_dominant_energy (r26_elastic.TestRod.test_dominant_energy) ... ok
+test_dynamic_length (r26_elastic.TestRod.test_dynamic_length) ... ok
+test_energy_momentum (r26_elastic.TestRod.test_energy_momentum) ... ok
+test_event_inverse (r26_elastic.TestRod.test_event_inverse) ... ok
+test_free_ends (r26_elastic.TestRod.test_free_ends) ... ok
+test_invalid (r26_elastic.TestRod.test_invalid) ... ok
+test_jacobian (r26_elastic.TestRod.test_jacobian) ... ok
+test_local_convergence (r26_elastic.TestRod.test_local_convergence) ... ok
+test_null_characteristics (r26_elastic.TestRod.test_null_characteristics) ... ok
+test_perfect_fluid_tensor (r26_elastic.TestRod.test_perfect_fluid_tensor) ... ok
+test_primitive (r26_elastic.TestRod.test_primitive) ... ok
+test_primitive_integral (r26_elastic.TestRod.test_primitive_integral) ... ok
+test_static (r26_elastic.TestRod.test_static) ... ok
+test_uniform_boost (r26_elastic.TestRod.test_uniform_boost) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.736s
+
+OK

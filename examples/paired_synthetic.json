@@ -1,0 +1,18 @@
+{
+  "transfer_bound": "1/4",
+  "minimum_meaningful_effect": "1",
+  "blocks": [
+    {
+      "specimen": "8",
+      "reference": "7",
+      "specimen_bound": "1/10",
+      "reference_bound": "1/10"
+    },
+    {
+      "specimen": "-4",
+      "reference": "-5",
+      "specimen_bound": "1/5",
+      "reference_bound": "1/5"
+    }
+  ]
+}

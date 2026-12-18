@@ -1,0 +1,556 @@
+{
+  "model": {
+    "family": "transition-bump",
+    "a": 1.4125375446227548,
+    "p": 1.5,
+    "h": 2,
+    "c": 0.5,
+    "train": 0.14043974123203573,
+    "development": 0.11070220026362038
+  },
+  "fields": [
+    {
+      "externalAcceleration": 1e-12,
+      "mu": 0.007079456151468743,
+      "L": 0.9999992803264455,
+      "parallelTangent": 0.014158907208040115,
+      "perpendicularTangent": 0.007079456151468743,
+      "inverseMuMinusOne": 140.25378822955693,
+      "axisBoost": 141.25378822955693,
+      "equatorialBoost": 99.88152949593369,
+      "equatorialMinusOne": 98.88152949593375,
+      "slope": 0.5000001799184534
+    },
+    {
+      "externalAcceleration": 1.0000000000000001e-11,
+      "mu": 0.07077606722450032,
+      "L": 0.9991908177140596,
+      "parallelTangent": 0.14149486370913406,
+      "perpendicularTangent": 0.07077606722450032,
+      "inverseMuMinusOne": 13.129069884994024,
+      "axisBoost": 14.129069884994024,
+      "equatorialBoost": 9.992782827761966,
+      "equatorialMinusOne": 8.992782827761967,
+      "slope": 0.5002023774516096
+    },
+    {
+      "externalAcceleration": 1e-10,
+      "mu": 0.5472351762805765,
+      "L": 0.4684335024074917,
+      "parallelTangent": 0.8035784665462681,
+      "perpendicularTangent": 0.5472351762805765,
+      "inverseMuMinusOne": 0.82736790934522,
+      "axisBoost": 1.82736790934522,
+      "equatorialBoost": 1.507991354709353,
+      "equatorialMinusOne": 0.5079913547093532,
+      "slope": 0.6809978104970388
+    },
+    {
+      "externalAcceleration": 1e-9,
+      "mu": 0.9723050515868685,
+      "L": 0.047821511337208245,
+      "parallelTangent": 1.0188021486345549,
+      "perpendicularTangent": 0.9723050515868685,
+      "inverseMuMinusOne": 0.02848380594951291,
+      "axisBoost": 1.028483805949513,
+      "equatorialBoost": 1.0047402554175007,
+      "equatorialMinusOne": 0.004740255417500543,
+      "slope": 0.9543610139515274
+    },
+    {
+      "externalAcceleration": 9.81,
+      "mu": 1,
+      "L": 0,
+      "parallelTangent": 1,
+      "perpendicularTangent": 1,
+      "inverseMuMinusOne": 1.8212841418870777e-17,
+      "axisBoost": 1,
+      "equatorialBoost": 1,
+      "equatorialMinusOne": 1.8212841418870777e-17,
+      "slope": 1
+    }
+  ],
+  "controls": {
+    "maxDivergence": 6.689135356729992e-12,
+    "maxFluxError": 5.9604560509463056e-8,
+    "maxDerivativeError": 1.397779669787269e-10
+  },
+  "planar": [
+    {
+      "backgroundNewtonian": 0.01,
+      "backgroundPhysical": 0.11887679489324622,
+      "errors": [
+        {
+          "relativeFluxPerturbation": 0.1,
+          "maxLinearizationError": 0.00015619961794370585,
+          "maxSignal": 0.00610417345112188,
+          "relativeSignalError": 0.025588987468073678,
+          "maxFluxDerivativeResidual": 1.7389867757594546e-12
+        },
+        {
+          "relativeFluxPerturbation": 0.05,
+          "maxLinearizationError": 0.00003802649041097228,
+          "maxSignal": 0.0030120134070000665,
+          "relativeSignalError": 0.01262494062031625,
+          "maxFluxDerivativeResidual": 9.024665780302255e-13
+        },
+        {
+          "relativeFluxPerturbation": 0.025,
+          "maxLinearizationError": 0.000009384871408682494,
+          "maxSignal": 0.0014963783297032296,
+          "relativeSignalError": 0.006271723682702459,
+          "maxFluxDerivativeResidual": 5.32638278101516e-13
+        }
+      ]
+    },
+    {
+      "backgroundNewtonian": 0.1,
+      "backgroundPhysical": 0.37912199747150627,
+      "errors": [
+        {
+          "relativeFluxPerturbation": 0.1,
+          "maxLinearizationError": 0.00045477893660589297,
+          "maxSignal": 0.019947588119962834,
+          "relativeSignalError": 0.022798692948285133,
+          "maxFluxDerivativeResidual": 1.711231503720434e-11
+        },
+        {
+          "relativeFluxPerturbation": 0.05,
+          "maxLinearizationError": 0.00011042866675503582,
+          "maxSignal": 0.009856833258433506,
+          "relativeSignalError": 0.011203260099845258,
+          "maxFluxDerivativeResidual": 8.65081010298363e-12
+        },
+        {
+          "relativeFluxPerturbation": 0.025,
+          "maxLinearizationError": 0.000027218502607673223,
+          "maxSignal": 0.004900420798446936,
+          "relativeSignalError": 0.005554319460953115,
+          "maxFluxDerivativeResidual": 4.50359281117807e-12
+        }
+      ]
+    },
+    {
+      "backgroundNewtonian": 1,
+      "backgroundPhysical": 1.5521726463941172,
+      "errors": [
+        {
+          "relativeFluxPerturbation": 0.1,
+          "maxLinearizationError": 0.0012557212810173635,
+          "maxSignal": 0.11919248275433292,
+          "relativeSignalError": 0.010535238900976036,
+          "maxFluxDerivativeResidual": 1.6865389640408068e-10
+        },
+        {
+          "relativeFluxPerturbation": 0.05,
+          "maxLinearizationError": 0.0003081568257023992,
+          "maxSignal": 0.059319065124105785,
+          "relativeSignalError": 0.005194903612484142,
+          "maxFluxDerivativeResidual": 8.396561917978218e-11
+        },
+        {
+          "relativeFluxPerturbation": 0.025,
+          "maxLinearizationError": 0.00007623312726878773,
+          "maxSignal": 0.029587019207107046,
+          "relativeSignalError": 0.002576573420092143,
+          "maxFluxDerivativeResidual": 4.321520571948234e-11
+        }
+      ]
+    },
+    {
+      "backgroundNewtonian": 10,
+      "backgroundPhysical": 10.271954429325259,
+      "errors": [
+        {
+          "relativeFluxPerturbation": 0.1,
+          "maxLinearizationError": 0.0015760419437977902,
+          "maxSignal": 0.9837056290156028,
+          "relativeSignalError": 0.0016021479366494428,
+          "maxFluxDerivativeResidual": 1.679312355840068e-9
+        },
+        {
+          "relativeFluxPerturbation": 0.05,
+          "maxLinearizationError": 0.00037681045204251973,
+          "maxSignal": 0.4915332062238811,
+          "relativeSignalError": 0.000766602230065596,
+          "maxFluxDerivativeResidual": 8.440970700185346e-10
+        },
+        {
+          "relativeFluxPerturbation": 0.025,
+          "maxLinearizationError": 0.0000921871382466577,
+          "maxSignal": 0.24568176600863012,
+          "relativeSignalError": 0.0003752298745826315,
+          "maxFluxDerivativeResidual": 4.325203251109855e-10
+        }
+      ]
+    }
+  ],
+  "dwarfSensitivity": [
+    {
+      "hostCircularSpeedKmS": 180,
+      "rows": [
+        {
+          "id": "Fornax",
+          "galactocentricKpc": 149.05084084901918,
+          "external": 7.044659954945057e-12,
+          "observed": 1.4300052726620073e-11,
+          "isolated": 2.0989751040990407e-11,
+          "linearRadialProxy": [
+            4.411158635303162e-11,
+            6.237895008786236e-11
+          ],
+          "maxPredictedInternalToExternal": 8.854785111959158,
+          "observedToExternal": 2.029913838010312,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Leo I",
+          "galactocentricKpc": 257.8328987766733,
+          "external": 4.072453495119961e-12,
+          "observed": 2.2586935335711447e-11,
+          "isolated": 3.165616898533288e-11,
+          "linearRadialProxy": [
+            1.723041839038599e-10,
+            2.436718258056532e-10
+          ],
+          "maxPredictedInternalToExternal": 59.83415798305523,
+          "observedToExternal": 5.546272133684883,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Sculptor",
+          "galactocentricKpc": 86.09671991125178,
+          "external": 1.2195731624414075e-11,
+          "observed": 2.1885603116375352e-11,
+          "isolated": 1.7911749518073807e-11,
+          "linearRadialProxy": [
+            1.858775042102045e-11,
+            2.6277147587646255e-11
+          ],
+          "maxPredictedInternalToExternal": 2.1546183859148917,
+          "observedToExternal": 1.7945297412550116,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Leo II",
+          "galactocentricKpc": 235.55538724690834,
+          "external": 4.4576033774993014e-12,
+          "observed": 1.804708966809331e-11,
+          "isolated": 1.6385347011027555e-11,
+          "linearRadialProxy": [
+            4.253853148114612e-11,
+            6.015756326559393e-11
+          ],
+          "maxPredictedInternalToExternal": 13.495494814377606,
+          "observedToExternal": 4.048608218306237,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Sextans",
+          "galactocentricKpc": 89.04450805535464,
+          "external": 1.1791996078267205e-11,
+          "observed": 6.55732463648417e-12,
+          "isolated": 3.180838931475528e-12,
+          "linearRadialProxy": [
+            6.071754022756977e-13,
+            8.583847033284899e-13
+          ],
+          "maxPredictedInternalToExternal": 0.07279384233433588,
+          "observedToExternal": 0.556082667680784,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Carina",
+          "galactocentricKpc": 106.61164036696485,
+          "external": 9.84894788379352e-12,
+          "observed": 1.2886882290634036e-11,
+          "isolated": 7.970185799703633e-12,
+          "linearRadialProxy": [
+            4.56213154849256e-12,
+            6.450583540235294e-12
+          ],
+          "maxPredictedInternalToExternal": 0.6549515355695762,
+          "observedToExternal": 1.308452683747007,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Ursa Minor",
+          "galactocentricKpc": 77.9210790233932,
+          "external": 1.3475333028495962e-11,
+          "observed": 3.6560041359044245e-11,
+          "isolated": 9.607992581962006e-12,
+          "linearRadialProxy": [
+            4.8486557639026265e-12,
+            6.853499379972442e-12
+          ],
+          "maxPredictedInternalToExternal": 0.5085959185928475,
+          "observedToExternal": 2.713108557816835,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Draco",
+          "galactocentricKpc": 76.01563976265619,
+          "external": 1.3813111263135201e-11,
+          "observed": 2.7446822688977173e-11,
+          "isolated": 7.860665689409536e-12,
+          "linearRadialProxy": [
+            3.166724236339181e-12,
+            4.475927876771043e-12
+          ],
+          "maxPredictedInternalToExternal": 0.32403473710636926,
+          "observedToExternal": 1.9870123512454418,
+          "eligibleProxy": false
+        }
+      ],
+      "eligibleCount": 0
+    },
+    {
+      "hostCircularSpeedKmS": 200,
+      "rows": [
+        {
+          "id": "Fornax",
+          "galactocentricKpc": 149.05084084901918,
+          "external": 8.697111055487724e-12,
+          "observed": 1.4300052726620073e-11,
+          "isolated": 2.0989751040990407e-11,
+          "linearRadialProxy": [
+            3.5735525559670764e-11,
+            5.0531045000475e-11
+          ],
+          "maxPredictedInternalToExternal": 5.810095407323884,
+          "observedToExternal": 1.644230208788353,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Leo I",
+          "galactocentricKpc": 257.8328987766733,
+          "external": 5.027720364345631e-12,
+          "observed": 2.2586935335711447e-11,
+          "isolated": 3.165616898533288e-11,
+          "linearRadialProxy": [
+            1.395700840391927e-10,
+            1.9737713923740554e-10
+          ],
+          "maxPredictedInternalToExternal": 39.2577798552833,
+          "observedToExternal": 4.492480428284755,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Sculptor",
+          "galactocentricKpc": 86.09671991125178,
+          "external": 1.505645879557293e-11,
+          "observed": 2.1885603116375352e-11,
+          "isolated": 1.7911749518073807e-11,
+          "linearRadialProxy": [
+            1.5068216682922153e-11,
+            2.1294079136145428e-11
+          ],
+          "maxPredictedInternalToExternal": 1.4142820317355467,
+          "observedToExternal": 1.4535690904165595,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Leo II",
+          "galactocentricKpc": 235.55538724690834,
+          "external": 5.503214046295433e-12,
+          "observed": 1.804708966809331e-11,
+          "isolated": 1.6385347011027555e-11,
+          "linearRadialProxy": [
+            3.4457414581428254e-11,
+            4.872859017166033e-11
+          ],
+          "maxPredictedInternalToExternal": 8.85456930472524,
+          "observedToExternal": 3.279372656828052,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Sextans",
+          "galactocentricKpc": 89.04450805535464,
+          "external": 1.45580198497126e-11,
+          "observed": 6.55732463648417e-12,
+          "isolated": 3.180838931475528e-12,
+          "linearRadialProxy": [
+            4.921684721987698e-13,
+            6.955733305137763e-13
+          ],
+          "maxPredictedInternalToExternal": 0.047779391544620554,
+          "observedToExternal": 0.450426960821435,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Carina",
+          "galactocentricKpc": 106.61164036696485,
+          "external": 1.2159194918263606e-11,
+          "observed": 1.2886882290634036e-11,
+          "isolated": 7.970185799703633e-12,
+          "linearRadialProxy": [
+            3.6968433973740135e-12,
+            5.226175341971477e-12
+          ],
+          "maxPredictedInternalToExternal": 0.42981261317898184,
+          "observedToExternal": 1.0598466738350756,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Ursa Minor",
+          "galactocentricKpc": 77.9210790233932,
+          "external": 1.6636213615427114e-11,
+          "observed": 3.6560041359044245e-11,
+          "isolated": 9.607992581962006e-12,
+          "linearRadialProxy": [
+            3.931758428152748e-12,
+            5.554762424040235e-12
+          ],
+          "maxPredictedInternalToExternal": 0.3338958342593765,
+          "observedToExternal": 2.1976179318316365,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Draco",
+          "galactocentricKpc": 76.01563976265619,
+          "external": 1.7053223781648396e-11,
+          "observed": 2.7446822688977173e-11,
+          "isolated": 7.860665689409536e-12,
+          "linearRadialProxy": [
+            2.5681187177095906e-12,
+            3.6279228488566657e-12
+          ],
+          "maxPredictedInternalToExternal": 0.2127411740623968,
+          "observedToExternal": 1.609480004508808,
+          "eligibleProxy": false
+        }
+      ],
+      "eligibleCount": 0
+    },
+    {
+      "hostCircularSpeedKmS": 220,
+      "rows": [
+        {
+          "id": "Fornax",
+          "galactocentricKpc": 149.05084084901918,
+          "external": 1.0523504377140146e-11,
+          "observed": 1.4300052726620073e-11,
+          "isolated": 2.0989751040990407e-11,
+          "linearRadialProxy": [
+            2.9540659579105394e-11,
+            4.176688896727137e-11
+          ],
+          "maxPredictedInternalToExternal": 3.9689144861288006,
+          "observedToExternal": 1.358867941147399,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Leo I",
+          "galactocentricKpc": 257.8328987766733,
+          "external": 6.083541640858213e-12,
+          "observed": 2.2586935335711447e-11,
+          "isolated": 3.165616898533288e-11,
+          "linearRadialProxy": [
+            1.1535228124210584e-10,
+            1.631256849320029e-10
+          ],
+          "maxPredictedInternalToExternal": 26.81426290179721,
+          "observedToExternal": 3.7127937423840955,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Sculptor",
+          "galactocentricKpc": 86.09671991125178,
+          "external": 1.8218315142643247e-11,
+          "observed": 2.1885603116375352e-11,
+          "isolated": 1.7911749518073807e-11,
+          "linearRadialProxy": [
+            1.2470211264731338e-11,
+            1.7611901568610315e-11
+          ],
+          "maxPredictedInternalToExternal": 0.9667140693700312,
+          "observedToExternal": 1.2012967689393053,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Leo II",
+          "galactocentricKpc": 235.55538724690834,
+          "external": 6.658888996017475e-12,
+          "observed": 1.804708966809331e-11,
+          "isolated": 1.6385347011027555e-11,
+          "linearRadialProxy": [
+            2.8478867573341427e-11,
+            4.0272892885442707e-11
+          ],
+          "maxPredictedInternalToExternal": 6.047989823757233,
+          "observedToExternal": 2.7102253362215305,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Sextans",
+          "galactocentricKpc": 89.04450805535464,
+          "external": 1.7615204018152243e-11,
+          "observed": 6.55732463648417e-12,
+          "isolated": 3.180838931475528e-12,
+          "linearRadialProxy": [
+            4.072536112767964e-13,
+            5.752499705163713e-13
+          ],
+          "maxPredictedInternalToExternal": 0.03265644666525483,
+          "observedToExternal": 0.37225368662928515,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Carina",
+          "galactocentricKpc": 106.61164036696485,
+          "external": 1.4712625851098963e-11,
+          "observed": 1.2886882290634036e-11,
+          "isolated": 7.970185799703633e-12,
+          "linearRadialProxy": [
+            3.057373153107351e-12,
+            4.320836858743835e-12
+          ],
+          "maxPredictedInternalToExternal": 0.29368223609255234,
+          "observedToExternal": 0.8759063420124591,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Ursa Minor",
+          "galactocentricKpc": 77.9210790233932,
+          "external": 2.012981847466681e-11,
+          "observed": 3.6560041359044245e-11,
+          "isolated": 9.607992581962006e-12,
+          "linearRadialProxy": [
+            3.2555399709347143e-12,
+            4.5955453200093474e-12
+          ],
+          "maxPredictedInternalToExternal": 0.2282954178545027,
+          "observedToExternal": 1.816213166803005,
+          "eligibleProxy": false
+        },
+        {
+          "id": "Draco",
+          "galactocentricKpc": 76.01563976265619,
+          "external": 2.063440077579456e-11,
+          "observed": 2.7446822688977173e-11,
+          "isolated": 7.860665689409536e-12,
+          "linearRadialProxy": [
+            2.1267627061105307e-12,
+            3.0016986111676035e-12
+          ],
+          "maxPredictedInternalToExternal": 0.14547059756098094,
+          "observedToExternal": 1.330148764056866,
+          "eligibleProxy": false
+        }
+      ],
+      "eligibleCount": 0
+    }
+  ],
+  "laboratory": {
+    "sourceMassKg": 1,
+    "separationM": 1,
+    "externalAcceleration": 9.81,
+    "newtonianAcceleration": 6.6743e-11,
+    "axisExtraAcceleration": 1.2155796748196922e-27,
+    "equatorialExtraAcceleration": 3.038931889772962e-28,
+    "axisToEquatorialAccelerationDifference": 9.11686485842396e-28,
+    "uniformFieldNotShielded": true,
+    "highFieldApproximation": "evaluate small correction at x=y; relative correction error of order correction, not a certified interval"
+  },
+  "physicalSuccess": false
+}

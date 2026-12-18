@@ -1,0 +1,286 @@
+{
+  "rawRows": 3391,
+  "filteredRows": 2700,
+  "split": {
+    "train": {
+      "rows": 1720,
+      "galaxies": 92
+    },
+    "development": {
+      "rows": 526,
+      "galaxies": 29
+    },
+    "test": {
+      "rows": 454,
+      "galaxies": 28
+    }
+  },
+  "generated": 8113,
+  "admitted": 3866,
+  "rejected": 4247,
+  "winner": {
+    "family": "transition-bump",
+    "a": 1.4125375446227548,
+    "p": 1.5,
+    "h": 2,
+    "c": 0.5,
+    "train": 0.14043974123203573,
+    "development": 0.11070220026362038
+  },
+  "metrics": [
+    {
+      "family": "Newtonian",
+      "train": 0.5100388016409825,
+      "development": 0.5361233763622817,
+      "test": 0.5057895204857947,
+      "testGalaxyBalanced": 0.5353242671718345
+    },
+    {
+      "family": "RAR",
+      "a": 1.1220184543019636,
+      "train": 0.13621812722050602,
+      "development": 0.1100159674566971,
+      "test": 0.14317252646194956,
+      "testGalaxyBalanced": 0.1479904694972337
+    },
+    {
+      "family": "MOND-simple",
+      "a": 1.1220184543019636,
+      "train": 0.1360366441289112,
+      "development": 0.11041141610343475,
+      "test": 0.1428616515521364,
+      "testGalaxyBalanced": 0.1483357261730034
+    },
+    {
+      "family": "additive",
+      "a": 0.6309573444801934,
+      "p": 0.375,
+      "train": 0.13868152774842077,
+      "development": 0.11170242795722467,
+      "test": 0.14555954373146723,
+      "testGalaxyBalanced": 0.14899829254556948
+    },
+    {
+      "family": "composed",
+      "a": 3.981071705534973,
+      "p": 1.5,
+      "q": 0.25,
+      "train": 0.1352907258638643,
+      "development": 0.11410805901938814,
+      "test": 0.14288752662319754,
+      "testGalaxyBalanced": 0.14675158920954937
+    },
+    {
+      "family": "transition",
+      "a": 1.4125375446227548,
+      "p": 1.5,
+      "h": 2,
+      "c": 0,
+      "train": 0.1459781266727871,
+      "development": 0.11648629626531415,
+      "test": 0.15525987676206587,
+      "testGalaxyBalanced": 0.15475630817079078
+    },
+    {
+      "family": "transition-bump",
+      "a": 1.4125375446227548,
+      "p": 1.5,
+      "h": 2,
+      "c": 0.5,
+      "train": 0.14043974123203573,
+      "development": 0.11070220026362038,
+      "test": 0.14727589260279522,
+      "testGalaxyBalanced": 0.15114589955043617
+    }
+  ],
+  "transfer": [
+    {
+      "massToLight": 1,
+      "scores": [
+        {
+          "family": "Newtonian",
+          "rmse": 1.6463567572014608
+        },
+        {
+          "family": "RAR",
+          "rmse": 0.45718393613368097
+        },
+        {
+          "family": "MOND-simple",
+          "rmse": 0.4571369106409434
+        },
+        {
+          "family": "additive",
+          "rmse": 0.37159140947400826
+        },
+        {
+          "family": "composed",
+          "rmse": 0.5714218403248696
+        },
+        {
+          "family": "transition",
+          "rmse": 0.4263502432662759
+        },
+        {
+          "family": "transition-bump",
+          "rmse": 0.42634820852257915
+        }
+      ]
+    },
+    {
+      "massToLight": 2,
+      "scores": [
+        {
+          "family": "Newtonian",
+          "rmse": 1.3638259458006987
+        },
+        {
+          "family": "RAR",
+          "rmse": 0.34676213236884446
+        },
+        {
+          "family": "MOND-simple",
+          "rmse": 0.34677622807103103
+        },
+        {
+          "family": "additive",
+          "rmse": 0.2897991393775543
+        },
+        {
+          "family": "composed",
+          "rmse": 0.4292009042545561
+        },
+        {
+          "family": "transition",
+          "rmse": 0.3225699893664487
+        },
+        {
+          "family": "transition-bump",
+          "rmse": 0.3226028957479072
+        }
+      ]
+    },
+    {
+      "massToLight": 3,
+      "scores": [
+        {
+          "family": "Newtonian",
+          "rmse": 1.2027241613893154
+        },
+        {
+          "family": "RAR",
+          "rmse": 0.3023343745689313
+        },
+        {
+          "family": "MOND-simple",
+          "rmse": 0.30249258074613605
+        },
+        {
+          "family": "additive",
+          "rmse": 0.26071046058637126
+        },
+        {
+          "family": "composed",
+          "rmse": 0.3657969476848161
+        },
+        {
+          "family": "transition",
+          "rmse": 0.2823193362157863
+        },
+        {
+          "family": "transition-bump",
+          "rmse": 0.2824692841358717
+        }
+      ]
+    }
+  ],
+  "orbit": [
+    {
+      "family": "transition",
+      "screen": [
+        {
+          "planet": "Earth",
+          "precession": -0.23822305560472828,
+          "bound": 2.9,
+          "correction": 1.2254272407714454e-12,
+          "pass": true
+        },
+        {
+          "planet": "Mars",
+          "precession": -0.44804745399847823,
+          "bound": 0.49,
+          "correction": 4.334789135144956e-12,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "family": "transition-bump",
+      "screen": [
+        {
+          "planet": "Earth",
+          "precession": -0.23829658879044724,
+          "bound": 2.9,
+          "correction": 1.2257109336175856e-12,
+          "pass": true
+        },
+        {
+          "planet": "Mars",
+          "precession": -0.4482581794953048,
+          "bound": 0.49,
+          "correction": 4.336318187345779e-12,
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "bootstrap": {
+    "draws": 2000,
+    "metric": "galaxy-balanced RMSE winner minus RAR",
+    "percentile95": [
+      -0.003077421939849667,
+      0.0097142993152807
+    ]
+  },
+  "maxDerivativeError": 2.5493829269862545e-11,
+  "conservation": {
+    "steps": 4000,
+    "dt": 0.001,
+    "energyAbsoluteDrift": 4.923661478528629e-11,
+    "angularMomentumAbsoluteDrift": 9.08162434143378e-14
+  },
+  "earthExtraInward": 1.7866797431912242e-16,
+  "predictions": [
+    {
+      "gbar": 1e-13,
+      "generated": 3.7583985827587205e-12,
+      "rar": 3.399903169767814e-12
+    },
+    {
+      "gbar": 1e-12,
+      "generated": 1.1887679489324629e-11,
+      "rar": 1.11004032573855e-11
+    },
+    {
+      "gbar": 1.0000000000000001e-11,
+      "generated": 3.791219974715063e-11,
+      "rar": 3.87449570379865e-11
+    },
+    {
+      "gbar": 1e-10,
+      "generated": 1.5521726463941173e-10,
+      "rar": 1.6367811182214753e-10
+    },
+    {
+      "gbar": 1e-9,
+      "generated": 1.027195442932526e-9,
+      "rar": 1.053208260223313e-9
+    },
+    {
+      "gbar": 1e-8,
+      "generated": 1.000659072543819e-8,
+      "rar": 1.0000794383485043e-8
+    }
+  ],
+  "physicalSuccess": false
+}

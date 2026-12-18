@@ -1,0 +1,59 @@
+{
+  "scope": "normalized synthetic spherical canonical scalar field; no evidence of gravity control",
+  "benchmark": {
+    "amplitude": 0.04,
+    "mu": 2,
+    "lam": 20,
+    "time": 0.6
+  },
+  "resolution": [
+    {
+      "cells": 100,
+      "initial_mass": 0.003974775089292554,
+      "max_mass_drift": 1.0807780062497066e-05,
+      "flux_residual": -3.304367315931937e-06,
+      "peak_compactness": 0.011491307127488009,
+      "initial_mass_error": 2.9539865654725286e-06
+    },
+    {
+      "cells": 200,
+      "initial_mass": 0.003976987662185142,
+      "max_mass_drift": 2.7223026566342706e-06,
+      "flux_residual": -8.34881841337053e-07,
+      "peak_compactness": 0.011521148005342582,
+      "initial_mass_error": 7.414136728844251e-07
+    },
+    {
+      "cells": 400,
+      "initial_mass": 0.003977543536139937,
+      "max_mass_drift": 6.819280746689707e-07,
+      "flux_residual": -2.0948488717282372e-07,
+      "peak_compactness": 0.011534128794278582,
+      "initial_mass_error": 1.855397180894336e-07
+    },
+    {
+      "cells": 800,
+      "initial_mass": 0.0039776826792220984,
+      "max_mass_drift": 1.705673848525005e-07,
+      "flux_residual": -5.241125205194966e-08,
+      "peak_compactness": 0.011535879025344345,
+      "initial_mass_error": 4.6396635928168395e-08
+    }
+  ],
+  "weak_massive_relative_amplitude_error": 4.3292372813506464e-05,
+  "quartic_comparison": {
+    "amplitude": 0.06,
+    "mu": 1,
+    "time": 0.5,
+    "lambda0_mass": 0.0073684329012825775,
+    "lambda20_mass": 0.007375744511613654,
+    "max_field_difference": 5.474631604736671e-05
+  },
+  "regression": {
+    "baseline": 354,
+    "added": 20,
+    "total": 374
+  },
+  "open_workstreams": 14,
+  "scientific_blockers": 4
+}

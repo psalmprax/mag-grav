@@ -1,0 +1,61 @@
+{
+  "scope": "manufactured weak-field spherical massless scalar; no physical material calibration",
+  "amplitude": 0.04,
+  "time": 0.8,
+  "radius": 4,
+  "rows": [
+    {
+      "cells": 100,
+      "spacing": 0.04,
+      "steps": 100,
+      "initial_mass": 0.0030663657158224488,
+      "max_mass_drift": 1.0793590441153262e-05,
+      "flux_residual": -3.555591185493601e-06,
+      "peak_compactness": 0.008280758260982716,
+      "final_center": -0.019332978721078135
+    },
+    {
+      "cells": 200,
+      "spacing": 0.02,
+      "steps": 200,
+      "initial_mass": 0.0030690074112222675,
+      "max_mass_drift": 2.718320108313632e-06,
+      "flux_residual": -8.80305606663326e-07,
+      "peak_compactness": 0.008314600772047601,
+      "final_center": -0.019120704289117493
+    },
+    {
+      "cells": 400,
+      "spacing": 0.01,
+      "steps": 400,
+      "initial_mass": 0.00306966957684393,
+      "max_mass_drift": 6.809136463923476e-07,
+      "flux_residual": -2.1934129764236178e-07,
+      "peak_compactness": 0.008324752747255726,
+      "final_center": -0.01906713908636989
+    },
+    {
+      "cells": 800,
+      "spacing": 0.005,
+      "steps": 800,
+      "initial_mass": 0.0030698352308604023,
+      "max_mass_drift": 1.703116589563125e-07,
+      "flux_residual": -5.4794138256656494e-08,
+      "peak_compactness": 0.008326608238619694,
+      "final_center": -0.019053728596232805
+    }
+  ],
+  "successive_grid_field_errors": [
+    0.0002200085166316791,
+    5.8159730522582e-05,
+    1.5138728942057367e-05
+  ],
+  "observed_orders": [
+    1.9194668824254093,
+    1.9417765039317822
+  ],
+  "weak_field_relative_to_initial_amplitude_error": 0.00011528252973064047,
+  "initial_data_reference_mass": 0.0030698904589609426,
+  "tests_total": 354,
+  "tests_added": 20
+}

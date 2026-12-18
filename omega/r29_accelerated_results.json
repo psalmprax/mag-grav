@@ -1,0 +1,2263 @@
+{
+  "model": {
+    "carrier": 200,
+    "nominal": {
+      "loss": [
+        0.004,
+        0.8,
+        0.08,
+        0.008
+      ],
+      "det": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mismatch": 0,
+      "directError": 0
+    },
+    "costs": [
+      0,
+      1,
+      5,
+      20
+    ],
+    "actionUnits": "normalized",
+    "energyUnits": "normalized common carrier",
+    "physicalPumpCostCalibrated": false
+  },
+  "evaluated": 504,
+  "admitted": 494,
+  "replay": {
+    "p": {
+      "low": 0,
+      "cd": 0,
+      "shape": "linear",
+      "strength": 1
+    },
+    "T": 20,
+    "steps": 500,
+    "transfer": 0.7964436849680562,
+    "final": [
+      0.0007891137632480648,
+      0.004771589377454375,
+      0,
+      0.7964436849680562
+    ],
+    "actionLoss": [
+      0.03898118101977402,
+      0.09322250813730353,
+      0,
+      0.06579192304690572
+    ],
+    "peakIntermediate": 0.014060631918834396,
+    "peakHigh": 0.014060631918834396,
+    "initialEnergy": 200,
+    "finalBareEnergy": 160.4008776217517,
+    "targetEnergy": 159.28873699361122,
+    "positiveControlWork": 0,
+    "negativeControlWork": 0,
+    "dissipatedEnergy": 39.599122440796705,
+    "couplingIntegral": 19.99999999999975,
+    "slewIntegral": 0.12337005501361642,
+    "maxCoupling": 1,
+    "actionError": 3.127418324311293e-10,
+    "energyError": 6.254839490793529e-8,
+    "efficiencies": [
+      {
+        "rho": 0,
+        "efficiency": 0.7964436849680561,
+        "input": 200
+      },
+      {
+        "rho": 1,
+        "efficiency": 0.7239991136934673,
+        "input": 220.0123370055011
+      },
+      {
+        "rho": 5,
+        "efficiency": 0.5308533043097782,
+        "input": 300.0616850275056
+      },
+      {
+        "rho": 20,
+        "efficiency": 0.2653720984214165,
+        "input": 600.2467401100222
+      }
+    ]
+  },
+  "oracle": {
+    "p": {
+      "low": 0,
+      "cd": 1,
+      "shape": "linear",
+      "strength": 0.75
+    },
+    "T": 3,
+    "steps": 300,
+    "transfer": 0.9999999999999123,
+    "final": [
+      1.2005239109142444e-22,
+      2.3433534077089224e-22,
+      0,
+      0.9999999999999123
+    ],
+    "actionLoss": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "peakIntermediate": 2.3433534077089224e-22,
+    "peakHigh": 2.3433534077089224e-22,
+    "initialEnergy": 200,
+    "finalBareEnergy": 199.99999999998246,
+    "targetEnergy": 199.99999999998246,
+    "positiveControlWork": 0,
+    "negativeControlWork": 0,
+    "dissipatedEnergy": 0,
+    "couplingIntegral": 2.0473293271230553,
+    "slewIntegral": 0.33580295235053914,
+    "maxCoupling": 0.8261011494006146,
+    "actionError": 8.770761894538737e-14,
+    "energyError": 1.7536194718559273e-11,
+    "efficiencies": [
+      {
+        "rho": 0,
+        "efficiency": 0.9999999999999123,
+        "input": 200
+      },
+      {
+        "rho": 1,
+        "efficiency": 0.9897025917675035,
+        "input": 202.08090962235812
+      },
+      {
+        "rho": 5,
+        "efficiency": 0.9505497946447431,
+        "input": 210.40454811179055
+      },
+      {
+        "rho": 20,
+        "efficiency": 0.827752239905193,
+        "input": 241.61819244716216
+      }
+    ]
+  },
+  "best": {
+    "original": {
+      "p": {
+        "low": 0,
+        "cd": 0,
+        "shape": "linear",
+        "strength": 1
+      },
+      "T": 20,
+      "steps": 500,
+      "transfer": 0.7964436849680562,
+      "final": [
+        0.0007891137632480648,
+        0.004771589377454375,
+        0,
+        0.7964436849680562
+      ],
+      "actionLoss": [
+        0.03898118101977402,
+        0.09322250813730353,
+        0,
+        0.06579192304690572
+      ],
+      "peakIntermediate": 0.014060631918834396,
+      "peakHigh": 0.014060631918834396,
+      "initialEnergy": 200,
+      "finalBareEnergy": 160.4008776217517,
+      "targetEnergy": 159.28873699361122,
+      "positiveControlWork": 0,
+      "negativeControlWork": 0,
+      "dissipatedEnergy": 39.599122440796705,
+      "couplingIntegral": 19.99999999999975,
+      "slewIntegral": 0.12337005501361642,
+      "maxCoupling": 1,
+      "actionError": 3.127418324311293e-10,
+      "energyError": 6.254839490793529e-8,
+      "efficiencies": [
+        {
+          "rho": 0,
+          "efficiency": 0.7964436849680561,
+          "input": 200
+        },
+        {
+          "rho": 1,
+          "efficiency": 0.7239991136934673,
+          "input": 220.0123370055011
+        },
+        {
+          "rho": 5,
+          "efficiency": 0.5308533043097782,
+          "input": 300.0616850275056
+        },
+        {
+          "rho": 20,
+          "efficiency": 0.2653720984214165,
+          "input": 600.2467401100222
+        }
+      ]
+    },
+    "parallel": {
+      "p": {
+        "low": 0.5,
+        "cd": 0,
+        "shape": "cosine",
+        "strength": 1
+      },
+      "T": 16,
+      "steps": 400,
+      "transfer": 0.8645553139723675,
+      "final": [
+        0.001221863184418033,
+        0.001932387599607142,
+        0.0023315326254060667,
+        0.8645553139723675
+      ],
+      "actionLoss": [
+        0.03112494898005996,
+        0.023174688388237545,
+        0.019749423958555008,
+        0.05590984134162747
+      ],
+      "peakIntermediate": 0.03035931831822786,
+      "peakHigh": 0.005729167376681534,
+      "initialEnergy": 200,
+      "finalBareEnergy": 174.00821947635976,
+      "targetEnergy": 172.9110627944735,
+      "positiveControlWork": 0,
+      "negativeControlWork": 0,
+      "dissipatedEnergy": 25.991780533696005,
+      "couplingIntegral": 15.999999999999835,
+      "slewIntegral": 0.19025213092578586,
+      "maxCoupling": 1.0000000000000002,
+      "actionError": 5.0281334651458565e-11,
+      "energyError": 1.0056282917503268e-8,
+      "efficiencies": [
+        {
+          "rho": 0,
+          "efficiency": 0.8645553139723675,
+          "input": 200
+        },
+        {
+          "rho": 1,
+          "efficiency": 0.8004436767729372,
+          "input": 216.01902521309242
+        },
+        {
+          "rho": 5,
+          "efficiency": 0.6173297808618841,
+          "input": 280.0951260654621
+        },
+        {
+          "rho": 20,
+          "efficiency": 0.3322781337470457,
+          "input": 520.3805042618483
+        }
+      ]
+    },
+    "lowLoss": {
+      "p": {
+        "low": 1,
+        "cd": 0,
+        "shape": "linear",
+        "strength": 1
+      },
+      "T": 6,
+      "steps": 150,
+      "transfer": 0.9264649560087445,
+      "final": [
+        0.0003800091174590791,
+        0,
+        0.00046180066910184587,
+        0.9264649560087445
+      ],
+      "actionLoss": [
+        0.011027731001570333,
+        0,
+        0.04148416680277798,
+        0.02018133672721705
+      ],
+      "peakIntermediate": 0.22371212348790911,
+      "peakHigh": 0,
+      "initialEnergy": 200,
+      "finalBareEnergy": 185.46135315906108,
+      "targetEnergy": 185.2929912017489,
+      "positiveControlWork": 0,
+      "negativeControlWork": 0,
+      "dissipatedEnergy": 14.538646906313067,
+      "couplingIntegral": 6.000000000000004,
+      "slewIntegral": 0.41123351671205566,
+      "maxCoupling": 1,
+      "actionError": 3.2687075268711396e-10,
+      "energyError": 6.537413810292492e-8,
+      "efficiencies": [
+        {
+          "rho": 0,
+          "efficiency": 0.9264649560087445,
+          "input": 200
+        },
+        {
+          "rho": 1,
+          "efficiency": 0.8993010142227317,
+          "input": 206.04112335167122
+        },
+        {
+          "rho": 5,
+          "efficiency": 0.804902129717576,
+          "input": 230.20561675835606
+        },
+        {
+          "rho": 20,
+          "efficiency": 0.5775561571953267,
+          "input": 320.82246703342423
+        }
+      ]
+    },
+    "shortcut": {
+      "p": {
+        "low": 0,
+        "cd": 1,
+        "shape": "linear",
+        "strength": 0.5
+      },
+      "T": 2,
+      "steps": 50,
+      "transfer": 0.9880732888455873,
+      "final": [
+        0.0000014559049820518731,
+        9.371251666377331e-8,
+        0,
+        0.9880732888455873
+      ],
+      "actionLoss": [
+        0.003992168075019083,
+        2.994481581921132e-8,
+        0,
+        0.007932963095234887
+      ],
+      "peakIntermediate": 9.371251666377331e-8,
+      "peakHigh": 9.371251666377331e-8,
+      "initialEnergy": 200,
+      "finalBareEnergy": 197.6149676926172,
+      "targetEnergy": 197.61465776911746,
+      "positiveControlWork": 0,
+      "negativeControlWork": 0,
+      "dissipatedEnergy": 2.3850322230139573,
+      "couplingIntegral": 1.4252754126021265,
+      "slewIntegral": 0.11817300660825636,
+      "maxCoupling": 0.8441787170386752,
+      "actionError": 4.218441151948582e-10,
+      "energyError": 8.436884968432423e-8,
+      "efficiencies": [
+        {
+          "rho": 0,
+          "efficiency": 0.9880732888455873,
+          "input": 200
+        },
+        {
+          "rho": 1,
+          "efficiency": 0.9810241753757508,
+          "input": 201.43709271326296
+        },
+        {
+          "rho": 5,
+          "efficiency": 0.9538056114919765,
+          "input": 207.18546356631475
+        },
+        {
+          "rho": 20,
+          "efficiency": 0.8639199782823954,
+          "input": 228.74185426525906
+        }
+      ]
+    },
+    "directOnly": {
+      "p": {
+        "low": 0,
+        "cd": 1,
+        "shape": "linear",
+        "strength": 0
+      },
+      "T": 2,
+      "steps": 50,
+      "transfer": 0.9880733144859644,
+      "final": [
+        0.000001605041450530444,
+        0,
+        0,
+        0.9880733144859644
+      ],
+      "actionLoss": [
+        0.003992219791370692,
+        0,
+        0,
+        0.007932860259334628
+      ],
+      "peakIntermediate": 0,
+      "peakHigh": 0,
+      "initialEnergy": 200,
+      "finalBareEnergy": 197.614983905483,
+      "targetEnergy": 197.6146628971929,
+      "positiveControlWork": 0,
+      "negativeControlWork": 0,
+      "dissipatedEnergy": 2.3850160101410642,
+      "couplingIntegral": 1.23370055013617,
+      "slewIntegral": 0,
+      "maxCoupling": 0.7853981633974483,
+      "actionError": 4.2187975335394867e-10,
+      "energyError": 8.43759266899724e-8,
+      "efficiencies": [
+        {
+          "rho": 0,
+          "efficiency": 0.9880733144859645,
+          "input": 200
+        },
+        {
+          "rho": 1,
+          "efficiency": 0.9820157476454018,
+          "input": 201.23370055013618
+        },
+        {
+          "rho": 5,
+          "efficiency": 0.9585104429660039,
+          "input": 206.16850275068086
+        },
+        {
+          "rho": 20,
+          "efficiency": 0.8795617348674898,
+          "input": 224.6740110027234
+        }
+      ]
+    }
+  },
+  "refined": {
+    "original": {
+      "p": {
+        "low": 0,
+        "cd": 0,
+        "shape": "linear",
+        "strength": 1
+      },
+      "T": 20,
+      "steps": 2000,
+      "transfer": 0.7964436848857588,
+      "final": [
+        0.0007891137706009553,
+        0.0047715894649952946,
+        0,
+        0.7964436848857588
+      ],
+      "actionLoss": [
+        0.03898118101909481,
+        0.09322250781549186,
+        0,
+        0.06579192304533463
+      ],
+      "peakIntermediate": 0.014061286858835093,
+      "peakHigh": 0.014061286858835093,
+      "initialEnergy": 200,
+      "finalBareEnergy": 160.400877624271,
+      "targetEnergy": 159.28873697715176,
+      "positiveControlWork": 0,
+      "negativeControlWork": 0,
+      "dissipatedEnergy": 39.59912237598428,
+      "couplingIntegral": 20.000000000000327,
+      "slewIntegral": 0.12337005501361634,
+      "maxCoupling": 1,
+      "actionError": 1.27675647831893e-12,
+      "energyError": 2.553974809416104e-10,
+      "efficiencies": [
+        {
+          "rho": 0,
+          "efficiency": 0.7964436848857588,
+          "input": 200
+        },
+        {
+          "rho": 1,
+          "efficiency": 0.7239991136186537,
+          "input": 220.0123370055017
+        },
+        {
+          "rho": 5,
+          "efficiency": 0.5308533042549194,
+          "input": 300.0616850275085
+        },
+        {
+          "rho": 20,
+          "efficiency": 0.26537209839399023,
+          "input": 600.2467401100338
+        }
+      ]
+    },
+    "parallel": {
+      "p": {
+        "low": 0.5,
+        "cd": 0,
+        "shape": "cosine",
+        "strength": 1
+      },
+      "T": 16,
+      "steps": 1600,
+      "transfer": 0.864555314050192,
+      "final": [
+        0.0012218631681921938,
+        0.0019323874825901556,
+        0.0023315327591920116,
+        0.864555314050192
+      ],
+      "actionLoss": [
+        0.03112494898290512,
+        0.023174688270062964,
+        0.01974942393813722,
+        0.05590984134895696
+      ],
+      "peakIntermediate": 0.03035945330081871,
+      "peakHigh": 0.005729211196294995,
+      "initialEnergy": 200,
+      "finalBareEnergy": 174.00821949203328,
+      "targetEnergy": 172.9110628100384,
+      "positiveControlWork": 0,
+      "negativeControlWork": 0,
+      "dissipatedEnergy": 25.991780508012468,
+      "couplingIntegral": 15.999999999999703,
+      "slewIntegral": 0.19025213092578597,
+      "maxCoupling": 1.0000000000000002,
+      "actionError": 2.289279876777073e-13,
+      "energyError": 4.581579560181126e-11,
+      "efficiencies": [
+        {
+          "rho": 0,
+          "efficiency": 0.864555314050192,
+          "input": 200
+        },
+        {
+          "rho": 1,
+          "efficiency": 0.800443676844991,
+          "input": 216.0190252130923
+        },
+        {
+          "rho": 5,
+          "efficiency": 0.6173297809174555,
+          "input": 280.09512606546144
+        },
+        {
+          "rho": 20,
+          "efficiency": 0.332278133776958,
+          "input": 520.3805042618457
+        }
+      ]
+    },
+    "lowLoss": {
+      "p": {
+        "low": 1,
+        "cd": 0,
+        "shape": "linear",
+        "strength": 1
+      },
+      "T": 6,
+      "steps": 600,
+      "transfer": 0.9264649568307324,
+      "final": [
+        0.0003800080012808847,
+        0,
+        0.0004618006362374617,
+        0.9264649568307324
+      ],
+      "actionLoss": [
+        0.011027730915156795,
+        0,
+        0.041484166595798046,
+        0.02018133702356769
+      ],
+      "peakIntermediate": 0.22371619568840473,
+      "peakHigh": 0,
+      "initialEnergy": 200,
+      "finalBareEnergy": 185.46135309365016,
+      "targetEnergy": 185.29299136614648,
+      "positiveControlWork": 0,
+      "negativeControlWork": 0,
+      "dissipatedEnergy": 14.538646906904514,
+      "couplingIntegral": 5.9999999999999165,
+      "slewIntegral": 0.41123351671205977,
+      "maxCoupling": 1,
+      "actionError": 2.773337115513641e-12,
+      "energyError": 5.546780812437646e-10,
+      "efficiencies": [
+        {
+          "rho": 0,
+          "efficiency": 0.9264649568307324,
+          "input": 200
+        },
+        {
+          "rho": 1,
+          "efficiency": 0.8993010150206193,
+          "input": 206.04112335167113
+        },
+        {
+          "rho": 5,
+          "efficiency": 0.8049021304317113,
+          "input": 230.2056167583556
+        },
+        {
+          "rho": 20,
+          "efficiency": 0.5775561577077555,
+          "input": 320.8224670334224
+        }
+      ]
+    },
+    "shortcut": {
+      "p": {
+        "low": 0,
+        "cd": 1,
+        "shape": "linear",
+        "strength": 0.5
+      },
+      "T": 2,
+      "steps": 200,
+      "transfer": 0.9880732890253178,
+      "final": [
+        0.0000014558734233748988,
+        9.370969849383403e-8,
+        0,
+        0.9880732890253178
+      ],
+      "actionLoss": [
+        0.003992168120611129,
+        2.994466534446955e-8,
+        0,
+        0.007932963326583033
+      ],
+      "peakIntermediate": 9.370969849383403e-8,
+      "peakHigh": 9.370969849383403e-8,
+      "initialEnergy": 200,
+      "finalBareEnergy": 197.61496772168792,
+      "targetEnergy": 197.61465780506356,
+      "positiveControlWork": 0,
+      "negativeControlWork": 0,
+      "dissipatedEnergy": 2.3850322783718996,
+      "couplingIntegral": 1.4252754126021243,
+      "slewIntegral": 0.11817300660825689,
+      "maxCoupling": 0.8441787170386752,
+      "actionError": 2.9909408283401717e-13,
+      "energyError": 5.982769835100044e-11,
+      "efficiencies": [
+        {
+          "rho": 0,
+          "efficiency": 0.9880732890253178,
+          "input": 200
+        },
+        {
+          "rho": 1,
+          "efficiency": 0.9810241755541991,
+          "input": 201.43709271326296
+        },
+        {
+          "rho": 5,
+          "efficiency": 0.9538056116654738,
+          "input": 207.18546356631472
+        },
+        {
+          "rho": 20,
+          "efficiency": 0.8639199784395426,
+          "input": 228.741854265259
+        }
+      ]
+    },
+    "directOnly": {
+      "p": {
+        "low": 0,
+        "cd": 1,
+        "shape": "linear",
+        "strength": 0
+      },
+      "T": 2,
+      "steps": 200,
+      "transfer": 0.988073314665688,
+      "final": [
+        0.0000016050094584748163,
+        0,
+        0,
+        0.988073314665688
+      ],
+      "actionLoss": [
+        0.003992219839503608,
+        0,
+        0,
+        0.007932860485648641
+      ],
+      "peakIntermediate": 0,
+      "peakHigh": 0,
+      "initialEnergy": 200,
+      "finalBareEnergy": 197.6149839350293,
+      "targetEnergy": 197.6146629331376,
+      "positiveControlWork": 0,
+      "negativeControlWork": 0,
+      "dissipatedEnergy": 2.385016065030452,
+      "couplingIntegral": 1.2337005501361666,
+      "slewIntegral": 0,
+      "maxCoupling": 0.7853981633974483,
+      "actionError": 2.986499936241671e-13,
+      "energyError": 5.974243322270922e-11,
+      "efficiencies": [
+        {
+          "rho": 0,
+          "efficiency": 0.9880733146656879,
+          "input": 200
+        },
+        {
+          "rho": 1,
+          "efficiency": 0.9820157478240236,
+          "input": 201.23370055013618
+        },
+        {
+          "rho": 5,
+          "efficiency": 0.9585104431403502,
+          "input": 206.16850275068083
+        },
+        {
+          "rho": 20,
+          "efficiency": 0.8795617350274761,
+          "input": 224.67401100272332
+        }
+      ]
+    }
+  },
+  "winners": [
+    {
+      "rho": 0,
+      "byFamily": {
+        "original": {
+          "p": {
+            "low": 0,
+            "cd": 0,
+            "shape": "linear",
+            "strength": 1
+          },
+          "T": 20,
+          "steps": 500,
+          "transfer": 0.7964436849680562,
+          "final": [
+            0.0007891137632480648,
+            0.004771589377454375,
+            0,
+            0.7964436849680562
+          ],
+          "actionLoss": [
+            0.03898118101977402,
+            0.09322250813730353,
+            0,
+            0.06579192304690572
+          ],
+          "peakIntermediate": 0.014060631918834396,
+          "peakHigh": 0.014060631918834396,
+          "initialEnergy": 200,
+          "finalBareEnergy": 160.4008776217517,
+          "targetEnergy": 159.28873699361122,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 39.599122440796705,
+          "couplingIntegral": 19.99999999999975,
+          "slewIntegral": 0.12337005501361642,
+          "maxCoupling": 1,
+          "actionError": 3.127418324311293e-10,
+          "energyError": 6.254839490793529e-8,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.7964436849680561,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.7239991136934673,
+              "input": 220.0123370055011
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.5308533043097782,
+              "input": 300.0616850275056
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.2653720984214165,
+              "input": 600.2467401100222
+            }
+          ]
+        },
+        "parallel": {
+          "p": {
+            "low": 0.5,
+            "cd": 0,
+            "shape": "cosine",
+            "strength": 1
+          },
+          "T": 16,
+          "steps": 400,
+          "transfer": 0.8645553139723675,
+          "final": [
+            0.001221863184418033,
+            0.001932387599607142,
+            0.0023315326254060667,
+            0.8645553139723675
+          ],
+          "actionLoss": [
+            0.03112494898005996,
+            0.023174688388237545,
+            0.019749423958555008,
+            0.05590984134162747
+          ],
+          "peakIntermediate": 0.03035931831822786,
+          "peakHigh": 0.005729167376681534,
+          "initialEnergy": 200,
+          "finalBareEnergy": 174.00821947635976,
+          "targetEnergy": 172.9110627944735,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 25.991780533696005,
+          "couplingIntegral": 15.999999999999835,
+          "slewIntegral": 0.19025213092578586,
+          "maxCoupling": 1.0000000000000002,
+          "actionError": 5.0281334651458565e-11,
+          "energyError": 1.0056282917503268e-8,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.8645553139723675,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.8004436767729372,
+              "input": 216.01902521309242
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.6173297808618841,
+              "input": 280.0951260654621
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.3322781337470457,
+              "input": 520.3805042618483
+            }
+          ]
+        },
+        "lowLoss": {
+          "p": {
+            "low": 1,
+            "cd": 0,
+            "shape": "linear",
+            "strength": 1
+          },
+          "T": 6,
+          "steps": 150,
+          "transfer": 0.9264649560087445,
+          "final": [
+            0.0003800091174590791,
+            0,
+            0.00046180066910184587,
+            0.9264649560087445
+          ],
+          "actionLoss": [
+            0.011027731001570333,
+            0,
+            0.04148416680277798,
+            0.02018133672721705
+          ],
+          "peakIntermediate": 0.22371212348790911,
+          "peakHigh": 0,
+          "initialEnergy": 200,
+          "finalBareEnergy": 185.46135315906108,
+          "targetEnergy": 185.2929912017489,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 14.538646906313067,
+          "couplingIntegral": 6.000000000000004,
+          "slewIntegral": 0.41123351671205566,
+          "maxCoupling": 1,
+          "actionError": 3.2687075268711396e-10,
+          "energyError": 6.537413810292492e-8,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.9264649560087445,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.8993010142227317,
+              "input": 206.04112335167122
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.804902129717576,
+              "input": 230.20561675835606
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.5775561571953267,
+              "input": 320.82246703342423
+            }
+          ]
+        },
+        "shortcut": {
+          "p": {
+            "low": 0,
+            "cd": 1,
+            "shape": "linear",
+            "strength": 0.5
+          },
+          "T": 2,
+          "steps": 50,
+          "transfer": 0.9880732888455873,
+          "final": [
+            0.0000014559049820518731,
+            9.371251666377331e-8,
+            0,
+            0.9880732888455873
+          ],
+          "actionLoss": [
+            0.003992168075019083,
+            2.994481581921132e-8,
+            0,
+            0.007932963095234887
+          ],
+          "peakIntermediate": 9.371251666377331e-8,
+          "peakHigh": 9.371251666377331e-8,
+          "initialEnergy": 200,
+          "finalBareEnergy": 197.6149676926172,
+          "targetEnergy": 197.61465776911746,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 2.3850322230139573,
+          "couplingIntegral": 1.4252754126021265,
+          "slewIntegral": 0.11817300660825636,
+          "maxCoupling": 0.8441787170386752,
+          "actionError": 4.218441151948582e-10,
+          "energyError": 8.436884968432423e-8,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.9880732888455873,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.9810241753757508,
+              "input": 201.43709271326296
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.9538056114919765,
+              "input": 207.18546356631475
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.8639199782823954,
+              "input": 228.74185426525906
+            }
+          ]
+        },
+        "directOnly": {
+          "p": {
+            "low": 0,
+            "cd": 1,
+            "shape": "linear",
+            "strength": 0
+          },
+          "T": 2,
+          "steps": 50,
+          "transfer": 0.9880733144859644,
+          "final": [
+            0.000001605041450530444,
+            0,
+            0,
+            0.9880733144859644
+          ],
+          "actionLoss": [
+            0.003992219791370692,
+            0,
+            0,
+            0.007932860259334628
+          ],
+          "peakIntermediate": 0,
+          "peakHigh": 0,
+          "initialEnergy": 200,
+          "finalBareEnergy": 197.614983905483,
+          "targetEnergy": 197.6146628971929,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 2.3850160101410642,
+          "couplingIntegral": 1.23370055013617,
+          "slewIntegral": 0,
+          "maxCoupling": 0.7853981633974483,
+          "actionError": 4.2187975335394867e-10,
+          "energyError": 8.43759266899724e-8,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.9880733144859645,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.9820157476454018,
+              "input": 201.23370055013618
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.9585104429660039,
+              "input": 206.16850275068086
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.8795617348674898,
+              "input": 224.6740110027234
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rho": 1,
+      "byFamily": {
+        "original": {
+          "p": {
+            "low": 0,
+            "cd": 0,
+            "shape": "linear",
+            "strength": 1
+          },
+          "T": 16,
+          "steps": 400,
+          "transfer": 0.7909692708047427,
+          "final": [
+            0.0012669009108532568,
+            0.008399490527529953,
+            0,
+            0.7909692708047427
+          ],
+          "actionLoss": [
+            0.031304221461849524,
+            0.11633766802103318,
+            0,
+            0.05172244876372459
+          ],
+          "peakIntermediate": 0.021788575012889007,
+          "peakHigh": 0.021788575012889007,
+          "initialEnergy": 200,
+          "finalBareEnergy": 160.1271324486252,
+          "targetEnergy": 158.19385416094855,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 39.87286764932147,
+          "couplingIntegral": 15.999999999999835,
+          "slewIntegral": 0.1542125687670206,
+          "maxCoupling": 1,
+          "actionError": 4.897331429276619e-10,
+          "energyError": 9.794666766538285e-8,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.7909692708047428,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.7323266702002308,
+              "input": 216.01542125687652
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.5648225099852424,
+              "input": 280.0771062843827
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.3040386173242032,
+              "input": 520.3084251375308
+            }
+          ]
+        },
+        "parallel": {
+          "p": {
+            "low": 0.5,
+            "cd": 0,
+            "shape": "linear",
+            "strength": 1
+          },
+          "T": 12,
+          "steps": 300,
+          "transfer": 0.8615267149822026,
+          "final": [
+            0.0004842958129232282,
+            0.000005478143507930172,
+            0.01907551785094159,
+            0.8615267149822026
+          ],
+          "actionLoss": [
+            0.02300148296329399,
+            0.03352126109716196,
+            0.02053829473084926,
+            0.041846955166279606
+          ],
+          "peakIntermediate": 0.05322120061432442,
+          "peakHigh": 0.015267568312902935,
+          "initialEnergy": 200,
+          "finalBareEnergy": 176.21840135791507,
+          "targetEnergy": 172.30534299644052,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 23.78159879151697,
+          "couplingIntegral": 11.99999999999992,
+          "slewIntegral": 0.2056167583560289,
+          "maxCoupling": 1.0000000000000002,
+          "actionError": 7.471601115582871e-10,
+          "energyError": 1.494320258643711e-7,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.8615267149822026,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.8126822306031017,
+              "input": 212.02056167583552
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.6624509134297927,
+              "input": 260.1028083791776
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.3912373933347973,
+              "input": 440.41123351671047
+            }
+          ]
+        },
+        "lowLoss": {
+          "p": {
+            "low": 1,
+            "cd": 0,
+            "shape": "linear",
+            "strength": 1
+          },
+          "T": 6,
+          "steps": 150,
+          "transfer": 0.9264649560087445,
+          "final": [
+            0.0003800091174590791,
+            0,
+            0.00046180066910184587,
+            0.9264649560087445
+          ],
+          "actionLoss": [
+            0.011027731001570333,
+            0,
+            0.04148416680277798,
+            0.02018133672721705
+          ],
+          "peakIntermediate": 0.22371212348790911,
+          "peakHigh": 0,
+          "initialEnergy": 200,
+          "finalBareEnergy": 185.46135315906108,
+          "targetEnergy": 185.2929912017489,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 14.538646906313067,
+          "couplingIntegral": 6.000000000000004,
+          "slewIntegral": 0.41123351671205566,
+          "maxCoupling": 1,
+          "actionError": 3.2687075268711396e-10,
+          "energyError": 6.537413810292492e-8,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.9264649560087445,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.8993010142227317,
+              "input": 206.04112335167122
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.804902129717576,
+              "input": 230.20561675835606
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.5775561571953267,
+              "input": 320.82246703342423
+            }
+          ]
+        },
+        "shortcut": {
+          "p": {
+            "low": 0,
+            "cd": 1,
+            "shape": "linear",
+            "strength": 0.5
+          },
+          "T": 2,
+          "steps": 50,
+          "transfer": 0.9880732888455873,
+          "final": [
+            0.0000014559049820518731,
+            9.371251666377331e-8,
+            0,
+            0.9880732888455873
+          ],
+          "actionLoss": [
+            0.003992168075019083,
+            2.994481581921132e-8,
+            0,
+            0.007932963095234887
+          ],
+          "peakIntermediate": 9.371251666377331e-8,
+          "peakHigh": 9.371251666377331e-8,
+          "initialEnergy": 200,
+          "finalBareEnergy": 197.6149676926172,
+          "targetEnergy": 197.61465776911746,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 2.3850322230139573,
+          "couplingIntegral": 1.4252754126021265,
+          "slewIntegral": 0.11817300660825636,
+          "maxCoupling": 0.8441787170386752,
+          "actionError": 4.218441151948582e-10,
+          "energyError": 8.436884968432423e-8,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.9880732888455873,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.9810241753757508,
+              "input": 201.43709271326296
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.9538056114919765,
+              "input": 207.18546356631475
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.8639199782823954,
+              "input": 228.74185426525906
+            }
+          ]
+        },
+        "directOnly": {
+          "p": {
+            "low": 0,
+            "cd": 1,
+            "shape": "linear",
+            "strength": 0
+          },
+          "T": 2,
+          "steps": 50,
+          "transfer": 0.9880733144859644,
+          "final": [
+            0.000001605041450530444,
+            0,
+            0,
+            0.9880733144859644
+          ],
+          "actionLoss": [
+            0.003992219791370692,
+            0,
+            0,
+            0.007932860259334628
+          ],
+          "peakIntermediate": 0,
+          "peakHigh": 0,
+          "initialEnergy": 200,
+          "finalBareEnergy": 197.614983905483,
+          "targetEnergy": 197.6146628971929,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 2.3850160101410642,
+          "couplingIntegral": 1.23370055013617,
+          "slewIntegral": 0,
+          "maxCoupling": 0.7853981633974483,
+          "actionError": 4.2187975335394867e-10,
+          "energyError": 8.43759266899724e-8,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.9880733144859645,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.9820157476454018,
+              "input": 201.23370055013618
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.9585104429660039,
+              "input": 206.16850275068086
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.8795617348674898,
+              "input": 224.6740110027234
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rho": 5,
+      "byFamily": {
+        "original": {
+          "p": {
+            "low": 0,
+            "cd": 0,
+            "shape": "linear",
+            "strength": 1
+          },
+          "T": 12,
+          "steps": 300,
+          "transfer": 0.7703514314779318,
+          "final": [
+            0.0011337427041941163,
+            0.011609022985852471,
+            0,
+            0.7703514314779318
+          ],
+          "actionLoss": [
+            0.023540451047726185,
+            0.15622785513731677,
+            0,
+            0.037137497516297004
+          ],
+          "peakIntermediate": 0.03806650450258469,
+          "peakHigh": 0.03806650450258469,
+          "initialEnergy": 200,
+          "finalBareEnergy": 156.61883943359567,
+          "targetEnergy": 154.07028629558636,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 43.38116074026796,
+          "couplingIntegral": 11.99999999999992,
+          "slewIntegral": 0.20561675835602888,
+          "maxCoupling": 1,
+          "actionError": 8.693183950470029e-10,
+          "energyError": 1.738636115078407e-7,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.7703514314779318,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.7266761538494033,
+              "input": 212.02056167583552
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.5923438014978403,
+              "input": 260.1028083791776
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.3498327802979178,
+              "input": 440.41123351671047
+            }
+          ]
+        },
+        "parallel": {
+          "p": {
+            "low": 0.5,
+            "cd": 0,
+            "shape": "linear",
+            "strength": 1
+          },
+          "T": 6,
+          "steps": 150,
+          "transfer": 0.8097323547157291,
+          "final": [
+            0.0012175311149744878,
+            0.0012817685464294076,
+            0.02970397796229426,
+            0.8097323547157291
+          ],
+          "actionLoss": [
+            0.011453410305355877,
+            0.09710087889329817,
+            0.03236617631015407,
+            0.017143904536521808
+          ],
+          "peakIntermediate": 0.19038848939903122,
+          "peakHigh": 0.055577733310840836,
+          "initialEnergy": 200,
+          "finalBareEnergy": 168.38712646788545,
+          "targetEnergy": 161.9464709431458,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 31.612874009065994,
+          "couplingIntegral": 6.000000000000004,
+          "slewIntegral": 0.41123351671205577,
+          "maxCoupling": 1.0000000000000002,
+          "actionError": 2.384757280537997e-9,
+          "energyError": 4.769514418967447e-7,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.809732354715729,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.7859910114484059,
+              "input": 206.04112335167122
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.7034861843233781,
+              "input": 230.20561675835606
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.5047853176887196,
+              "input": 320.82246703342423
+            }
+          ]
+        },
+        "lowLoss": {
+          "p": {
+            "low": 1,
+            "cd": 0,
+            "shape": "linear",
+            "strength": 0.75
+          },
+          "T": 8,
+          "steps": 200,
+          "transfer": 0.9034994634365461,
+          "final": [
+            0.00035974235435717964,
+            0,
+            0.0007695067076175366,
+            0.9034994634365461
+          ],
+          "actionLoss": [
+            0.01472103644341478,
+            0,
+            0.05435652435405207,
+            0.026293726927713295
+          ],
+          "peakIntermediate": 0.2185854509864615,
+          "peakHigh": 0,
+          "initialEnergy": 200,
+          "finalBareEnergy": 180.92574249970417,
+          "targetEnergy": 180.69989268730922,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 19.07425754503604,
+          "couplingIntegral": 4.499999999999995,
+          "slewIntegral": 0.17348913986289835,
+          "maxCoupling": 0.7500000000000001,
+          "actionError": 2.2370105767777204e-10,
+          "energyError": 4.474020443012705e-8,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.9034994634365461,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.8835431010955752,
+              "input": 204.5173489139863
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.8118178512222125,
+              "input": 222.58674456993143
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.6223584407798436,
+              "input": 290.3469782797257
+            }
+          ]
+        },
+        "shortcut": {
+          "p": {
+            "low": 0,
+            "cd": 1,
+            "shape": "linear",
+            "strength": 0.5
+          },
+          "T": 2,
+          "steps": 50,
+          "transfer": 0.9880732888455873,
+          "final": [
+            0.0000014559049820518731,
+            9.371251666377331e-8,
+            0,
+            0.9880732888455873
+          ],
+          "actionLoss": [
+            0.003992168075019083,
+            2.994481581921132e-8,
+            0,
+            0.007932963095234887
+          ],
+          "peakIntermediate": 9.371251666377331e-8,
+          "peakHigh": 9.371251666377331e-8,
+          "initialEnergy": 200,
+          "finalBareEnergy": 197.6149676926172,
+          "targetEnergy": 197.61465776911746,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 2.3850322230139573,
+          "couplingIntegral": 1.4252754126021265,
+          "slewIntegral": 0.11817300660825636,
+          "maxCoupling": 0.8441787170386752,
+          "actionError": 4.218441151948582e-10,
+          "energyError": 8.436884968432423e-8,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.9880732888455873,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.9810241753757508,
+              "input": 201.43709271326296
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.9538056114919765,
+              "input": 207.18546356631475
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.8639199782823954,
+              "input": 228.74185426525906
+            }
+          ]
+        },
+        "directOnly": {
+          "p": {
+            "low": 0,
+            "cd": 1,
+            "shape": "linear",
+            "strength": 0
+          },
+          "T": 3,
+          "steps": 75,
+          "transfer": 0.9821646149125457,
+          "final": [
+            0.000003593271963160196,
+            0,
+            0,
+            0.9821646149125457
+          ],
+          "actionLoss": [
+            0.005982504117956427,
+            0,
+            0,
+            0.011849287682024041
+          ],
+          "peakIntermediate": 0,
+          "peakHigh": 0,
+          "initialEnergy": 200,
+          "finalBareEnergy": 196.43364163690177,
+          "targetEnergy": 196.43292298250913,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 3.5663583599960935,
+          "couplingIntegral": 0.8224670334241145,
+          "slewIntegral": 0,
+          "maxCoupling": 0.5235987755982988,
+          "actionError": 1.7008838781862323e-11,
+          "energyError": 3.4017659800156252e-9,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.9821646149125456,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.9781421664828746,
+              "input": 200.82246703342412
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.9623765404559025,
+              "input": 204.11233516712056
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.9075237761216808,
+              "input": 216.44934066848228
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rho": 20,
+      "byFamily": {
+        "original": {
+          "p": {
+            "low": 0,
+            "cd": 0,
+            "shape": "linear",
+            "strength": 1
+          },
+          "T": 6,
+          "steps": 150,
+          "transfer": 0.6554858712996589,
+          "final": [
+            0.0009932935797000505,
+            0.018111711512040465,
+            0,
+            0.6554858712996589
+          ],
+          "actionLoss": [
+            0.012061461051474704,
+            0.2996039075184633,
+            0,
+            0.013743758320016349
+          ],
+          "peakIntermediate": 0.13578131611240207,
+          "peakHigh": 0.13578131611240207,
+          "initialEnergy": 200,
+          "finalBareEnergy": 134.91817527827988,
+          "targetEnergy": 131.09717425993176,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 65.08182537799085,
+          "couplingIntegral": 6.000000000000004,
+          "slewIntegral": 0.41123351671205566,
+          "maxCoupling": 1,
+          "actionError": 3.281353633255435e-9,
+          "energyError": 6.562707426382985e-7,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.6554858712996589,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.6362670331406365,
+              "input": 206.04112335167122
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.5694786083240654,
+              "input": 230.20561675835606
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.4086284089520254,
+              "input": 320.82246703342423
+            }
+          ]
+        },
+        "parallel": {
+          "p": {
+            "low": 0.5,
+            "cd": 0,
+            "shape": "linear",
+            "strength": 0.5
+          },
+          "T": 12,
+          "steps": 300,
+          "transfer": 0.7014806019161199,
+          "final": [
+            0.0027118628836408846,
+            0.0010325315522866953,
+            0.0551189573791976,
+            0.7014806019161199
+          ],
+          "actionLoss": [
+            0.02350438910413525,
+            0.108850810904411,
+            0.07818128861818295,
+            0.02911955784777119
+          ],
+          "peakIntermediate": 0.177504821361693,
+          "peakHigh": 0.031157999963410454,
+          "initialEnergy": 200,
+          "finalBareEnergy": 152.06879074624902,
+          "targetEnergy": 140.29612038322398,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 47.93120929490007,
+          "couplingIntegral": 2.99999999999998,
+          "slewIntegral": 0.05140418958900723,
+          "maxCoupling": 0.5000000000000001,
+          "actionError": 2.0574542070050938e-10,
+          "energyError": 4.1149093021886074e-8,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.7014806019161199,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.6910963933902512,
+              "input": 203.00514041895886
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.6524620964677713,
+              "input": 215.02570209479438
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.5393871802364412,
+              "input": 260.1028083791776
+            }
+          ]
+        },
+        "lowLoss": {
+          "p": {
+            "low": 1,
+            "cd": 0,
+            "shape": "linear",
+            "strength": 0.5
+          },
+          "T": 12,
+          "steps": 300,
+          "transfer": 0.8595327946111659,
+          "final": [
+            0.00031139590784885166,
+            0,
+            0.0015490036369957241,
+            0.8595327946111659
+          ],
+          "actionLoss": [
+            0.0221325032249912,
+            0,
+            0.07880151082750814,
+            0.0376727918709248
+          ],
+          "peakIntermediate": 0.20877840297504202,
+          "peakHigh": 0,
+          "initialEnergy": 200,
+          "finalBareEnergy": 172.2786388312021,
+          "targetEnergy": 171.9065589222332,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 27.721361184684845,
+          "couplingIntegral": 2.99999999999998,
+          "slewIntegral": 0.05140418958900722,
+          "maxCoupling": 0.5,
+          "actionError": 7.943468105509055e-11,
+          "energyError": 1.588693976373179e-8,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.8595327946111659,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.8468088964025989,
+              "input": 203.00514041895886
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.7994698180148154,
+              "input": 215.02570209479438
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.6609177347736592,
+              "input": 260.1028083791776
+            }
+          ]
+        },
+        "shortcut": {
+          "p": {
+            "low": 0,
+            "cd": 1,
+            "shape": "linear",
+            "strength": 0.5
+          },
+          "T": 2,
+          "steps": 50,
+          "transfer": 0.9880732888455873,
+          "final": [
+            0.0000014559049820518731,
+            9.371251666377331e-8,
+            0,
+            0.9880732888455873
+          ],
+          "actionLoss": [
+            0.003992168075019083,
+            2.994481581921132e-8,
+            0,
+            0.007932963095234887
+          ],
+          "peakIntermediate": 9.371251666377331e-8,
+          "peakHigh": 9.371251666377331e-8,
+          "initialEnergy": 200,
+          "finalBareEnergy": 197.6149676926172,
+          "targetEnergy": 197.61465776911746,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 2.3850322230139573,
+          "couplingIntegral": 1.4252754126021265,
+          "slewIntegral": 0.11817300660825636,
+          "maxCoupling": 0.8441787170386752,
+          "actionError": 4.218441151948582e-10,
+          "energyError": 8.436884968432423e-8,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.9880732888455873,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.9810241753757508,
+              "input": 201.43709271326296
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.9538056114919765,
+              "input": 207.18546356631475
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.8639199782823954,
+              "input": 228.74185426525906
+            }
+          ]
+        },
+        "directOnly": {
+          "p": {
+            "low": 0,
+            "cd": 1,
+            "shape": "linear",
+            "strength": 0
+          },
+          "T": 6,
+          "steps": 150,
+          "transfer": 0.964654367920019,
+          "final": [
+            0.000014159123637870898,
+            0,
+            0,
+            0.964654367920019
+          ],
+          "actionLoss": [
+            0.011930130224016573,
+            0,
+            0,
+            0.023401342738554085
+          ],
+          "peakIntermediate": 0,
+          "peakHigh": 0,
+          "initialEnergy": 200,
+          "finalBareEnergy": 192.93370540873136,
+          "targetEnergy": 192.9308735840038,
+          "positiveControlWork": 0,
+          "negativeControlWork": 0,
+          "dissipatedEnergy": 7.066294592514137,
+          "couplingIntegral": 0.4112335167120558,
+          "slewIntegral": 0,
+          "maxCoupling": 0.2617993877991494,
+          "actionError": 6.227462989727428e-12,
+          "energyError": 1.2454961506591644e-9,
+          "efficiencies": [
+            {
+              "rho": 0,
+              "efficiency": 0.9646543679200189,
+              "input": 200
+            },
+            {
+              "rho": 1,
+              "efficiency": 0.9626749469006961,
+              "input": 200.41123351671206
+            },
+            {
+              "rho": 5,
+              "efficiency": 0.9548378349016111,
+              "input": 202.05616758356027
+            },
+            {
+              "rho": 20,
+              "efficiency": 0.9265514661366119,
+              "input": 208.22467033424113
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "sensitivity": [
+    {
+      "det": -0.1,
+      "mismatch": -0.05,
+      "directError": -0.1,
+      "values": {
+        "original": 0.7775361067276545,
+        "parallel": 0.8576450585677753,
+        "lowLoss": 0.9095687236862305,
+        "shortcut": 0.9605595683417393,
+        "directOnly": 0.960156027645184
+      }
+    },
+    {
+      "det": -0.1,
+      "mismatch": -0.05,
+      "directError": 0,
+      "values": {
+        "original": 0.7775361067276545,
+        "parallel": 0.8576450585677753,
+        "lowLoss": 0.9095687236862305,
+        "shortcut": 0.9838236406438069,
+        "directOnly": 0.9840750222529401
+      }
+    },
+    {
+      "det": -0.1,
+      "mismatch": -0.05,
+      "directError": 0.1,
+      "values": {
+        "original": 0.7775361067276545,
+        "parallel": 0.8576450585677753,
+        "lowLoss": 0.9095687236862305,
+        "shortcut": 0.9601905571198329,
+        "directOnly": 0.9597881027913373
+      }
+    },
+    {
+      "det": -0.1,
+      "mismatch": 0,
+      "directError": -0.1,
+      "values": {
+        "original": 0.7785562908820776,
+        "parallel": 0.8581126280235039,
+        "lowLoss": 0.9175333201224974,
+        "shortcut": 0.960863741678655,
+        "directOnly": 0.960156027645184
+      }
+    },
+    {
+      "det": -0.1,
+      "mismatch": 0,
+      "directError": 0,
+      "values": {
+        "original": 0.7785562908820776,
+        "parallel": 0.8581126280235039,
+        "lowLoss": 0.9175333201224974,
+        "shortcut": 0.9841389619651147,
+        "directOnly": 0.9840750222529401
+      }
+    },
+    {
+      "det": -0.1,
+      "mismatch": 0,
+      "directError": 0.1,
+      "values": {
+        "original": 0.7785562908820776,
+        "parallel": 0.8581126280235039,
+        "lowLoss": 0.9175333201224974,
+        "shortcut": 0.9605062331630376,
+        "directOnly": 0.9597881027913373
+      }
+    },
+    {
+      "det": -0.1,
+      "mismatch": 0.05,
+      "directError": -0.1,
+      "values": {
+        "original": 0.7758834817237537,
+        "parallel": 0.8555094583553462,
+        "lowLoss": 0.9087850805377296,
+        "shortcut": 0.9605679982341601,
+        "directOnly": 0.960156027645184
+      }
+    },
+    {
+      "det": -0.1,
+      "mismatch": 0.05,
+      "directError": 0,
+      "values": {
+        "original": 0.7758834817237537,
+        "parallel": 0.8555094583553462,
+        "lowLoss": 0.9087850805377296,
+        "shortcut": 0.983832996330476,
+        "directOnly": 0.9840750222529401
+      }
+    },
+    {
+      "det": -0.1,
+      "mismatch": 0.05,
+      "directError": 0.1,
+      "values": {
+        "original": 0.7758834817237537,
+        "parallel": 0.8555094583553462,
+        "lowLoss": 0.9087850805377296,
+        "shortcut": 0.9602005600405408,
+        "directOnly": 0.9597881027913373
+      }
+    },
+    {
+      "det": 0,
+      "mismatch": -0.05,
+      "directError": -0.1,
+      "values": {
+        "original": 0.7962796431941391,
+        "parallel": 0.8615396544587145,
+        "lowLoss": 0.9175522862101454,
+        "shortcut": 0.9642503825892884,
+        "directOnly": 0.9638933718249166
+      }
+    },
+    {
+      "det": 0,
+      "mismatch": -0.05,
+      "directError": 0,
+      "values": {
+        "original": 0.7962796431941391,
+        "parallel": 0.8615396544587145,
+        "lowLoss": 0.9175522862101454,
+        "shortcut": 0.9877678475336926,
+        "directOnly": 0.9880733144859644
+      }
+    },
+    {
+      "det": 0,
+      "mismatch": -0.05,
+      "directError": 0.1,
+      "values": {
+        "original": 0.7962796431941391,
+        "parallel": 0.8615396544587145,
+        "lowLoss": 0.9175522862101454,
+        "shortcut": 0.9642404725162523,
+        "directOnly": 0.9638935276165681
+      }
+    },
+    {
+      "det": 0,
+      "mismatch": 0,
+      "directError": -0.1,
+      "values": {
+        "original": 0.7964063150796168,
+        "parallel": 0.8618104018067239,
+        "lowLoss": 0.9256515222311378,
+        "shortcut": 0.9645455589509984,
+        "directOnly": 0.9638933718249166
+      }
+    },
+    {
+      "det": 0,
+      "mismatch": 0,
+      "directError": 0,
+      "values": {
+        "original": 0.7964063150796168,
+        "parallel": 0.8618104018067239,
+        "lowLoss": 0.9256515222311378,
+        "shortcut": 0.9880732888500813,
+        "directOnly": 0.9880733144859644
+      }
+    },
+    {
+      "det": 0,
+      "mismatch": 0,
+      "directError": 0.1,
+      "values": {
+        "original": 0.7964063150796168,
+        "parallel": 0.8618104018067239,
+        "lowLoss": 0.9256515222311378,
+        "shortcut": 0.9645457111253799,
+        "directOnly": 0.9638935276165681
+      }
+    },
+    {
+      "det": 0,
+      "mismatch": 0.05,
+      "directError": -0.1,
+      "values": {
+        "original": 0.7930284556061888,
+        "parallel": 0.8594139354619987,
+        "lowLoss": 0.9167649408096871,
+        "shortcut": 0.9642382732360653,
+        "directOnly": 0.9638933718249166
+      }
+    },
+    {
+      "det": 0,
+      "mismatch": 0.05,
+      "directError": 0,
+      "values": {
+        "original": 0.7930284556061888,
+        "parallel": 0.8594139354619987,
+        "lowLoss": 0.9167649408096871,
+        "shortcut": 0.9877547013898652,
+        "directOnly": 0.9880733144859644
+      }
+    },
+    {
+      "det": 0,
+      "mismatch": 0.05,
+      "directError": 0.1,
+      "values": {
+        "original": 0.7930284556061888,
+        "parallel": 0.8594139354619987,
+        "lowLoss": 0.9167649408096871,
+        "shortcut": 0.9642267339908077,
+        "directOnly": 0.9638935276165681
+      }
+    },
+    {
+      "det": 0.1,
+      "mismatch": -0.05,
+      "directError": -0.1,
+      "values": {
+        "original": 0.7783456030996778,
+        "parallel": 0.851308434383809,
+        "lowLoss": 0.9052144912477821,
+        "shortcut": 0.9605700734560185,
+        "directOnly": 0.960156027645184
+      }
+    },
+    {
+      "det": 0.1,
+      "mismatch": -0.05,
+      "directError": 0,
+      "values": {
+        "original": 0.7783456030996778,
+        "parallel": 0.851308434383809,
+        "lowLoss": 0.9052144912477821,
+        "shortcut": 0.9838343710579419,
+        "directOnly": 0.9840750222529401
+      }
+    },
+    {
+      "det": 0.1,
+      "mismatch": -0.05,
+      "directError": 0.1,
+      "values": {
+        "original": 0.7783456030996778,
+        "parallel": 0.851308434383809,
+        "lowLoss": 0.9052144912477821,
+        "shortcut": 0.9602026008388748,
+        "directOnly": 0.9597881027913373
+      }
+    },
+    {
+      "det": 0.1,
+      "mismatch": 0,
+      "directError": -0.1,
+      "values": {
+        "original": 0.77859410468362,
+        "parallel": 0.8529875048219926,
+        "lowLoss": 0.914319934334445,
+        "shortcut": 0.9608644341716382,
+        "directOnly": 0.960156027645184
+      }
+    },
+    {
+      "det": 0.1,
+      "mismatch": 0,
+      "directError": 0,
+      "values": {
+        "original": 0.77859410468362,
+        "parallel": 0.8529875048219926,
+        "lowLoss": 0.914319934334445,
+        "shortcut": 0.9841389341365255,
+        "directOnly": 0.9840750222529401
+      }
+    },
+    {
+      "det": 0.1,
+      "mismatch": 0,
+      "directError": 0.1,
+      "values": {
+        "original": 0.77859410468362,
+        "parallel": 0.8529875048219926,
+        "lowLoss": 0.914319934334445,
+        "shortcut": 0.9605069207804551,
+        "directOnly": 0.9597881027913373
+      }
+    },
+    {
+      "det": 0.1,
+      "mismatch": 0.05,
+      "directError": -0.1,
+      "values": {
+        "original": 0.7751757517723085,
+        "parallel": 0.8515564387882186,
+        "lowLoss": 0.9068163689824692,
+        "shortcut": 0.9605579648969002,
+        "directOnly": 0.960156027645184
+      }
+    },
+    {
+      "det": 0.1,
+      "mismatch": 0.05,
+      "directError": 0,
+      "values": {
+        "original": 0.7751757517723085,
+        "parallel": 0.8515564387882186,
+        "lowLoss": 0.9068163689824692,
+        "shortcut": 0.9838212248807587,
+        "directOnly": 0.9840750222529401
+      }
+    },
+    {
+      "det": 0.1,
+      "mismatch": 0.05,
+      "directError": 0.1,
+      "values": {
+        "original": 0.7751757517723085,
+        "parallel": 0.8515564387882186,
+        "lowLoss": 0.9068163689824692,
+        "shortcut": 0.9601888610909638,
+        "directOnly": 0.9597881027913373
+      }
+    }
+  ],
+  "stressSummary": {
+    "original": {
+      "min": 0.7751757517723085,
+      "max": 0.7964063150796168
+    },
+    "parallel": {
+      "min": 0.851308434383809,
+      "max": 0.8618104018067239
+    },
+    "lowLoss": {
+      "min": 0.9052144912477821,
+      "max": 0.9256515222311378
+    },
+    "shortcut": {
+      "min": 0.9601888610909638,
+      "max": 0.9880732888500813
+    },
+    "directOnly": {
+      "min": 0.9597881027913373,
+      "max": 0.9880733144859644
+    }
+  },
+  "physicalSuccess": false
+}

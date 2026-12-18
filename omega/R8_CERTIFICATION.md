@@ -1,0 +1,19 @@
+# OMEGA R8 — joint uncertain variational screening, neighborhood certificates and scalar fields
+
+R7 exact-head CI passed (76dc43165e09d7088087b1b52c1b7507c3b47fc0, run 50042440866). All prior engines preserved. No measured anomalous force or antigravity evidence.
+
+## Uncertain conjugate forces
+
+Both radial and activation force intervals constrain a common Laurent-polynomial potential. Fixed Newtonian reference -1/r, coefficient box, exact rational polytope vertex enumeration. Up to four supplied terms from R7 library, at most three coefficients and eight total observations. Null included. Training region fixed before holdout. Compatibility means joint feasibility; robust means all training-feasible coefficients predict both held-out components within their intervals. Zero coefficients allowed, supports can overlap; no unique model claim from support count alone. Declared disjoint labs and conditions not authenticated. Default three terms produce eight supports including null. Exact synthetic R7 control recovers coefficients (1,-4,3) from three training conditions, one unseen condition; inconsistent holdout rejects all. Uncertain single activation coefficient example gives held-out interval [1,3] versus observed 2: compatible, not robust. No measurement calibration, correlated error likelihood, general solver or independent polytope replay. R7 exact search and R5 interval search remain available.
+
+## Finite neighborhood certificate
+
+Exact rational natural interval evaluation of each Hessian component on a rectangular positive-distance/nonnegative-activation domain. Sylvester sufficient condition: positive diagonal lower bounds and lower bound Hrr*Hss-max(abs(Hrs))^2 > 0. For the R7 synthetic potential, r in [0.999,1.001], s in [0.499,0.501], determinant lower bound approximately 1.8321669366624733 (normalized). Entire box uniformly positive definite, not merely center-point check. Larger box [0.5,2] x [0,1] not certified; failure of this sufficient bound does not imply actual instability. No trajectory confinement, actuator feasibility, uncertain coefficient stability or 3D flight guarantee.
+
+## Restricted scalar field discovery
+
+Canonical two real scalar fields in normalized flat Minkowski spacetime, metric convention (+---), Lagrangian density 1/2 partial_phi squared + 1/2 partial_chi squared - V. Library phi^2, chi^2, phi^4, phi^2 chi^2, chi^4. All supports of one to three terms (25); positive rational coefficients only, fixed identity kinetic matrix. Potential nonnegative by construction, principal characteristic speed 1 by canonical wave operator assumption (not an empirical causality test). Equations box(phi)=-dV/dphi and box(chi)=-dV/dchi. Fit both source terms via exact elimination, independent symbolic substitution on held-out field values. Synthetic four training conditions recover V=phi^2+2 phi^2 chi^2, one held-out condition passes, contradictory holdout rejected. Coefficients and field values normalized; no SI calibration, spacetime evolution solver, curved metric dynamics, general tensor fields, stress-energy coupling to gravity, null field candidate or new physical law. This is a textbook-compatible scalar action family, not a discovery of unknown interactions.
+
+## Verification and limitations
+
+Eight new local tests passed; reran all eight R7 tests alongside R8: 16/16 in 0.974 s. R7 action dependency hash b634977affcbb7b4f86fba58609ab57b7c15eac3. Exact published source/test blobs checked prior to updating branch. Unified runner now contains 74 OMEGA cases; R8 exact-head CI separate. Remaining implementation priorities: scalable certified optimization, full uncertainty-aware stability, general typed action grammar and dynamical PDE integration, covariant and tensor field dynamics, experimental observations, versioned external live integrations, complete system feasibility. No scientific blocker closed, no claim of superiority or actual antigravity, no stage merge.

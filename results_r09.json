@@ -1,0 +1,63 @@
+{
+  "ZnO_example": {
+    "D": 8.505576923076924e-06,
+    "voltage": 100.0,
+    "strain": [
+      5.865384615384616e-07
+    ],
+    "field": [
+      100000.0
+    ],
+    "elongation": 5.865384615384616e-10,
+    "energy_per_area": 0.00042527884615384617,
+    "work_identity_residual": 0.0
+  },
+  "opposite_polarity_pair": {
+    "D": 4.252788461538462e-06,
+    "voltage": 100.0,
+    "strain": [
+      2.932692307692308e-07,
+      -2.932692307692308e-07
+    ],
+    "field": [
+      50000.0,
+      50000.0
+    ],
+    "elongation": 1.6642574612443728e-26,
+    "energy_per_area": 0.00021263942307692309,
+    "work_identity_residual": 0.0
+  },
+  "planar_shift_density": "-Derivative(b(y), y)**2/(32*pi)",
+  "planar_shift_T_orthonormal": "Matrix([[-Derivative(b(y), y)**2/(32*pi), Derivative(b(y), (y, 2))/(16*pi), 0, 0], [Derivative(b(y), (y, 2))/(16*pi), -3*Derivative(b(y), y)**2/(32*pi), 0, 0], [0, 0, Derivative(b(y), y)**2/(32*pi), 0], [0, 0, 0, -Derivative(b(y), y)**2/(32*pi)]])",
+  "bianchi_divergence": "Matrix([[0], [0], [0], [0]])",
+  "planar_shift_sample_source_screen": {
+    "status": "excluded",
+    "scale": 0.029841551829730376,
+    "failures": [
+      "trace",
+      "Rainich_square",
+      "causal_energy_flux"
+    ],
+    "trace": -0.6666666666666666,
+    "square_error": 0.6666666666666666,
+    "flux_margin": -0.33333333333333337
+  },
+  "magnetic_field_screen": {
+    "status": "not_excluded",
+    "scale": 397887.3577822725,
+    "failures": [],
+    "trace": 0.0,
+    "square_error": 0.0,
+    "flux_margin": 1.0
+  },
+  "positive_isotropic_radiation_source_screen": {
+    "status": "excluded",
+    "scale": 3.0,
+    "failures": [
+      "Rainich_square"
+    ],
+    "trace": -1.1102230246251565e-16,
+    "square_error": 0.6666666666666666,
+    "flux_margin": 1.0
+  }
+}

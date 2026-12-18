@@ -1,0 +1,52 @@
+{
+  "source": "https://doi.org/10.1073/pnas.2316438121",
+  "published": "2024-06-25",
+  "source_location": "Results, Fig. 2 and caption",
+  "sample_verwey_transition_K": 117,
+  "reported_initial_temperature_K": 80,
+  "probe_surface_sensitivity_approx_nm": 5,
+  "records": [
+    {
+      "wavelength_nm": 800,
+      "incident_fluence_mJ_cm2": 2.9,
+      "incident_fluence_J_m2": 29,
+      "maximum_reported_longitudinal_strain": -0.0006,
+      "formation_time_approx_ps": 50,
+      "recovery_not_complete_at_ps": 1300,
+      "fit_time_constants_ps": [
+        [
+          16.0,
+          5.0
+        ],
+        [
+          10.7,
+          1.5
+        ],
+        [
+          20.1,
+          4.2
+        ]
+      ]
+    },
+    {
+      "wavelength_nm": 400,
+      "incident_fluence_mJ_cm2": 1.2,
+      "incident_fluence_J_m2": 12,
+      "reported_longitudinal_strain": 0.004,
+      "formation_time_approx_ps": 50,
+      "no_recovery_observed_through_ps": 300,
+      "fit_time_constants_ps": [
+        [
+          13.3,
+          2.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "Strain values approximate, not scalar-field amplitudes. Time constant pairs are reported fit value and uncertainty.",
+    "The discussion separately uses a 90 K reference monoclinic angle; do not infer identical conditions from that comparison.",
+    "Incident fluence is not absorbed energy, switching work, or an activation energy per unit volume. Surface sensitivity is not optical penetration depth.",
+    "No mapping to q0, g, K, D, lambda, beta or canonical scale. No gravity observable measured."
+  ]
+}

@@ -1,0 +1,27 @@
+test_center_integral (r32_predictions.Tests.test_center_integral) ... ok
+test_classes (r32_predictions.Tests.test_classes) ... ok
+test_field_redefinition (r32_predictions.Tests.test_field_redefinition) ... ok
+test_gradient_bound (r32_predictions.Tests.test_gradient_bound) ... ok
+test_invalid_model (r32_predictions.Tests.test_invalid_model) ... ok
+test_invalid_shape (r32_predictions.Tests.test_invalid_shape) ... ok
+test_invalid_source (r32_predictions.Tests.test_invalid_source) ... ok
+test_invariant_sign (r32_predictions.Tests.test_invariant_sign) ... ok
+test_large_x (r32_predictions.Tests.test_large_x) ... ok
+test_linear_classes (r32_predictions.Tests.test_linear_classes) ... ok
+test_mass_range (r32_predictions.Tests.test_mass_range) ... ok
+test_massless_limit (r32_predictions.Tests.test_massless_limit) ... ok
+test_massless_range (r32_predictions.Tests.test_massless_range) ... ok
+test_massless_shape (r32_predictions.Tests.test_massless_shape) ... ok
+test_no_claim (r32_predictions.Tests.test_no_claim) ... ok
+test_quartic_linear_degeneracy (r32_predictions.Tests.test_quartic_linear_degeneracy) ... ok
+test_shortlist (r32_predictions.Tests.test_shortlist) ... ok
+test_si_bound (r32_predictions.Tests.test_si_bound) ... ok
+test_surface_integral (r32_predictions.Tests.test_surface_integral) ... ok
+test_symbolic (r32_predictions.Tests.test_symbolic) ... ok
+test_yukawa_bound (r32_predictions.Tests.test_yukawa_bound) ... ok
+test_zero_source (r32_predictions.Tests.test_zero_source) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 2.286s
+
+OK

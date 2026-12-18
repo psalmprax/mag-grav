@@ -1,0 +1,124 @@
+{
+  "scope": "prescribed stationary flat-background stress-energy, linearized GR; local metric scalar-tensor screening only",
+  "ledger": {
+    "volume_m3": 1.0053096491487337,
+    "dust_energy_J": 9.035272534065176e+18,
+    "support_energy_J": 9035272.534065176,
+    "total_mass_equivalent_kg": 100.5309649149739,
+    "dust_proper_rest_mass_kg": 100.5309649148231,
+    "angular_momentum_kg_m2_s": 30540.2707446342,
+    "total_linear_momentum": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "integrated_spatial_stress": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "weak_potential_bound": 2.7622685126306448e-24
+  },
+  "axis": [
+    {
+      "z": 0.0,
+      "precession_rad_s": 4.4434367716075977e-23,
+      "acceleration_m_s2": -0.0,
+      "independent_precession": 4.443436771607597e-23,
+      "independent_acceleration": 2.8416846577493033e-27
+    },
+    {
+      "z": 0.5,
+      "precession_rad_s": 3.195732821209609e-23,
+      "acceleration_m_s2": -2.3610518404013114e-09,
+      "independent_precession": 3.195732821209609e-23,
+      "independent_acceleration": -2.361051840401311e-09
+    },
+    {
+      "z": 1.0,
+      "precession_rad_s": 1.5880204464639037e-23,
+      "acceleration_m_s2": -2.3489910919980588e-09,
+      "independent_precession": 1.5880204464639037e-23,
+      "independent_acceleration": -2.348991091998059e-09
+    },
+    {
+      "z": 2.0,
+      "precession_rad_s": 4.040796331863375e-24,
+      "acceleration_m_s2": -1.1954392398513247e-09,
+      "independent_precession": 4.040796331863376e-24,
+      "independent_acceleration": -1.1954392398513247e-09
+    },
+    {
+      "z": 10.0,
+      "precession_rad_s": 4.467889179651618e-26,
+      "acceleration_m_s2": -6.609024606821158e-11,
+      "independent_precession": 4.4678891796516195e-26,
+      "independent_acceleration": -6.609024606821159e-11
+    }
+  ],
+  "coupling": [
+    {
+      "gradient": 0.01,
+      "matter_norm2": 2.4996250562415636e-05,
+      "cross": -4.999250112483127e-05,
+      "em_norm2": 1.0000999850022496,
+      "matter_bound": 0.16666666666666666
+    },
+    {
+      "gradient": 0.1,
+      "matter_norm2": 0.002463054187192119,
+      "cross": -0.004926108374384238,
+      "em_norm2": 1.0098522167487685,
+      "matter_bound": 0.16666666666666666
+    },
+    {
+      "gradient": 1.0,
+      "matter_norm2": 0.1,
+      "cross": -0.2,
+      "em_norm2": 1.4,
+      "matter_bound": 0.16666666666666666
+    },
+    {
+      "gradient": 10.0,
+      "matter_norm2": 0.16556291390728478,
+      "cross": -0.33112582781456956,
+      "em_norm2": 1.6622516556291391,
+      "matter_bound": 0.16666666666666666
+    },
+    {
+      "gradient": 100.0,
+      "matter_norm2": 0.16665555629624693,
+      "cross": -0.33331111259249385,
+      "em_norm2": 1.6666222251849878,
+      "matter_bound": 0.16666666666666666
+    },
+    {
+      "gradient": 1000.0,
+      "matter_norm2": 0.16666655555562962,
+      "cross": -0.33333311111125924,
+      "em_norm2": 1.6666662222225184,
+      "matter_bound": 0.16666666666666666
+    }
+  ],
+  "symbolic": {
+    "current_divergence": "0",
+    "stress_divergence_x": "0",
+    "stress_divergence_y": "0",
+    "stress_divergence_z": "0",
+    "dust_radial_force_x": "0",
+    "dust_radial_force_y": "0",
+    "matter_bound_gap_identity": "0"
+  }
+}

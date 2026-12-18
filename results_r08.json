@@ -1,0 +1,957 @@
+{
+  "materials": {
+    "magnetite": {
+      "formula": "Fe3O4",
+      "properties": [
+        "ferrimagnetic",
+        "magnetostrictive",
+        "charge_order"
+      ],
+      "role": "active",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/38900799/"
+    },
+    "bismuth": {
+      "formula": "Bi",
+      "properties": [
+        "diamagnetic",
+        "spin_orbit",
+        "semimetal"
+      ],
+      "role": "active",
+      "source": "https://doi.org/10.1103/hptx-pw9s"
+    },
+    "bismuth_ferrite": {
+      "formula": "BiFeO3",
+      "properties": [
+        "ferroelectric",
+        "magnetic_order",
+        "magnetoelectric"
+      ],
+      "role": "active",
+      "source": "https://doi.org/10.1038/s41467-024-47232-5"
+    },
+    "zinc": {
+      "formula": "Zn",
+      "properties": [
+        "diamagnetic",
+        "conductive"
+      ],
+      "role": "control",
+      "source": ""
+    },
+    "zinc_oxide": {
+      "formula": "ZnO",
+      "properties": [
+        "piezoelectric",
+        "semiconductor"
+      ],
+      "role": "active",
+      "source": "https://doi.org/10.3390/app13148378"
+    },
+    "aluminium": {
+      "formula": "Al",
+      "properties": [
+        "conductive",
+        "paramagnetic",
+        "cryogenic_superconductor"
+      ],
+      "role": "structure",
+      "source": ""
+    },
+    "diamond_nv": {
+      "formula": "C:NV",
+      "properties": [
+        "spin_sensor",
+        "optical_spin_control"
+      ],
+      "role": "sensor",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13644766/"
+    },
+    "graphene": {
+      "formula": "C",
+      "properties": [
+        "conductive",
+        "quantum_transport"
+      ],
+      "role": "interface",
+      "source": ""
+    },
+    "graphite": {
+      "formula": "C",
+      "properties": [
+        "diamagnetic",
+        "anisotropic"
+      ],
+      "role": "control",
+      "source": ""
+    },
+    "ybco": {
+      "formula": "YBa2Cu3O7-x",
+      "properties": [
+        "superconductor",
+        "flux_pinning"
+      ],
+      "role": "active",
+      "source": ""
+    },
+    "bismuth_telluride": {
+      "formula": "Bi2Te3",
+      "properties": [
+        "topological",
+        "spin_orbit"
+      ],
+      "role": "active",
+      "source": ""
+    },
+    "antimony": {
+      "formula": "Sb",
+      "properties": [
+        "semimetal",
+        "spin_orbit"
+      ],
+      "role": "interface",
+      "source": ""
+    },
+    "gallium": {
+      "formula": "Ga",
+      "properties": [
+        "conductive",
+        "low_melting"
+      ],
+      "role": "control",
+      "source": ""
+    },
+    "copper": {
+      "formula": "Cu",
+      "properties": [
+        "conductive",
+        "diamagnetic"
+      ],
+      "role": "control",
+      "source": ""
+    }
+  },
+  "pairs": [
+    {
+      "materials": [
+        "aluminium",
+        "antimony"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "aluminium",
+        "bismuth"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "aluminium",
+        "bismuth_ferrite"
+      ],
+      "tags": [
+        "intrinsic_ME_candidate"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "aluminium",
+        "bismuth_telluride"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "aluminium",
+        "copper"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "aluminium",
+        "diamond_nv"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "aluminium",
+        "gallium"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "aluminium",
+        "graphene"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "aluminium",
+        "graphite"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "aluminium",
+        "magnetite"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "aluminium",
+        "ybco"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "aluminium",
+        "zinc"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "aluminium",
+        "zinc_oxide"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "antimony",
+        "bismuth"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "antimony",
+        "bismuth_ferrite"
+      ],
+      "tags": [
+        "intrinsic_ME_candidate"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "antimony",
+        "bismuth_telluride"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "antimony",
+        "copper"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "antimony",
+        "diamond_nv"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "antimony",
+        "gallium"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "antimony",
+        "graphene"
+      ],
+      "tags": [
+        "interface_transport"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "antimony",
+        "graphite"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "antimony",
+        "magnetite"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "antimony",
+        "ybco"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "antimony",
+        "zinc"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "antimony",
+        "zinc_oxide"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth",
+        "bismuth_ferrite"
+      ],
+      "tags": [
+        "intrinsic_ME_candidate"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth",
+        "bismuth_telluride"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth",
+        "copper"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth",
+        "diamond_nv"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth",
+        "gallium"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth",
+        "graphene"
+      ],
+      "tags": [
+        "interface_transport"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth",
+        "graphite"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth",
+        "magnetite"
+      ],
+      "tags": [
+        "contrasting_magnetic_response"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth",
+        "ybco"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth",
+        "zinc"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth",
+        "zinc_oxide"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_ferrite",
+        "bismuth_telluride"
+      ],
+      "tags": [
+        "intrinsic_ME_candidate"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_ferrite",
+        "copper"
+      ],
+      "tags": [
+        "intrinsic_ME_candidate"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_ferrite",
+        "diamond_nv"
+      ],
+      "tags": [
+        "spin_metrology",
+        "intrinsic_ME_candidate"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_ferrite",
+        "gallium"
+      ],
+      "tags": [
+        "intrinsic_ME_candidate"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_ferrite",
+        "graphene"
+      ],
+      "tags": [
+        "intrinsic_ME_candidate"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_ferrite",
+        "graphite"
+      ],
+      "tags": [
+        "intrinsic_ME_candidate"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_ferrite",
+        "magnetite"
+      ],
+      "tags": [
+        "intrinsic_ME_candidate"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_ferrite",
+        "ybco"
+      ],
+      "tags": [
+        "intrinsic_ME_candidate"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_ferrite",
+        "zinc"
+      ],
+      "tags": [
+        "intrinsic_ME_candidate"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_ferrite",
+        "zinc_oxide"
+      ],
+      "tags": [
+        "intrinsic_ME_candidate"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_telluride",
+        "copper"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_telluride",
+        "diamond_nv"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_telluride",
+        "gallium"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_telluride",
+        "graphene"
+      ],
+      "tags": [
+        "interface_transport"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_telluride",
+        "graphite"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_telluride",
+        "magnetite"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_telluride",
+        "ybco"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_telluride",
+        "zinc"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "bismuth_telluride",
+        "zinc_oxide"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "copper",
+        "diamond_nv"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "copper",
+        "gallium"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "copper",
+        "graphene"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "copper",
+        "graphite"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "copper",
+        "magnetite"
+      ],
+      "tags": [
+        "contrasting_magnetic_response"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "copper",
+        "ybco"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "copper",
+        "zinc"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "copper",
+        "zinc_oxide"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "diamond_nv",
+        "gallium"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "diamond_nv",
+        "graphene"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "diamond_nv",
+        "graphite"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "diamond_nv",
+        "magnetite"
+      ],
+      "tags": [
+        "spin_metrology"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "diamond_nv",
+        "ybco"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "diamond_nv",
+        "zinc"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "diamond_nv",
+        "zinc_oxide"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "gallium",
+        "graphene"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "gallium",
+        "graphite"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "gallium",
+        "magnetite"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "gallium",
+        "ybco"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "gallium",
+        "zinc"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "gallium",
+        "zinc_oxide"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "graphene",
+        "graphite"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "graphene",
+        "magnetite"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "graphene",
+        "ybco"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "graphene",
+        "zinc"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "graphene",
+        "zinc_oxide"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "graphite",
+        "magnetite"
+      ],
+      "tags": [
+        "contrasting_magnetic_response"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "graphite",
+        "ybco"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "graphite",
+        "zinc"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "graphite",
+        "zinc_oxide"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "magnetite",
+        "ybco"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "magnetite",
+        "zinc"
+      ],
+      "tags": [
+        "contrasting_magnetic_response"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "magnetite",
+        "zinc_oxide"
+      ],
+      "tags": [
+        "strain_mediated_ME"
+      ],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "ybco",
+        "zinc"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "ybco",
+        "zinc_oxide"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    },
+    {
+      "materials": [
+        "zinc",
+        "zinc_oxide"
+      ],
+      "tags": [],
+      "gravity_evidence": false
+    }
+  ],
+  "laminate": {
+    "units": "dimensionless illustrative coefficients, not calibrated materials",
+    "response": {
+      "strain": 0.3173526165602061,
+      "energy": -0.16247994999194768,
+      "polarization": 0.15867630828010304,
+      "magnetic_response": 0.3173526165602061,
+      "cross_response": 0.14479293862282233,
+      "force_residual": 0.0
+    }
+  },
+  "warp": {
+    "R_m": 2,
+    "wall_m": 0.5,
+    "v_m_s": 100,
+    "quintic_negative_energy_magnitude_J": 1.6249446725894172e+31,
+    "lower_bound_J": 1.1221591012500907e+31,
+    "profiles": [
+      {
+        "edge_fraction": 0.5,
+        "negative_energy_magnitude_J": 1.6764377592652505e+31,
+        "reduction_vs_quintic_pct": -3.168913227905601
+      },
+      {
+        "edge_fraction": 0.1,
+        "negative_energy_magnitude_J": 1.2132833939051927e+31,
+        "reduction_vs_quintic_pct": 25.333864323406473
+      },
+      {
+        "edge_fraction": 0.05,
+        "negative_energy_magnitude_J": 1.1662710230094476e+31,
+        "reduction_vs_quintic_pct": 28.227031807123247
+      },
+      {
+        "edge_fraction": 0.01,
+        "negative_energy_magnitude_J": 1.1307581257336764e+31,
+        "reduction_vs_quintic_pct": 30.41251528079624
+      },
+      {
+        "edge_fraction": 0.001,
+        "negative_energy_magnitude_J": 1.1230140888111073e+31,
+        "reduction_vs_quintic_pct": 30.889087625270495
+      }
+    ],
+    "quintic_midwall_equator_density_J_m3": -1.8836420051901508e+30,
+    "source_screen": "incompatible_with_classical_vacuum_EM"
+  },
+  "physical_mechanisms_validated": 0
+}

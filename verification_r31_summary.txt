@@ -1,0 +1,5 @@
+Inherited Python files unchanged: 80
+CORE baseline: 613 passed in 72.162s; exit 0.
+EXPLORER: 28 passed in 0.152s; separate run.
+641 passing cases across separate runs; no combined R3.1 run performed.
+No empirical validation or new physical law.

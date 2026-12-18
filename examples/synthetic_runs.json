@@ -1,0 +1,796 @@
+{
+  "A": {
+    "calibration_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "control": {
+      "independent_artifact_bound_uN": "1/4",
+      "readings": [
+        {
+          "slot": 0,
+          "t": "0",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "-107",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 1,
+          "t": "1",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "97",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 2,
+          "t": "2",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "-75",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 3,
+          "t": "3",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "133",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 4,
+          "t": "4",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "-57",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 5,
+          "t": "5",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "155",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 6,
+          "t": "6",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "147",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 7,
+          "t": "7",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "185",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 8,
+          "t": "8",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "-19",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 9,
+          "t": "9",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "23",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 10,
+          "t": "10",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "23",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 11,
+          "t": "11",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "247",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 12,
+          "t": "12",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "73",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 13,
+          "t": "13",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "301",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 14,
+          "t": "14",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "353",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 15,
+          "t": "15",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "363",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 16,
+          "t": "16",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "219",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 17,
+          "t": "17",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "233",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 18,
+          "t": "18",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "293",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 19,
+          "t": "19",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "533",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 20,
+          "t": "20",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "375",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 21,
+          "t": "21",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "619",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 22,
+          "t": "22",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "443",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 23,
+          "t": "231/10",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "69591/100",
+          "error_bound_uN": "1/4"
+        }
+      ]
+    },
+    "specimen": {
+      "independent_artifact_bound_uN": "1/4",
+      "readings": [
+        {
+          "slot": 0,
+          "t": "0",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "-107",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 1,
+          "t": "1",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "97",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 2,
+          "t": "2",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "-75",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 3,
+          "t": "3",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "133",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 4,
+          "t": "4",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "-57",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 5,
+          "t": "5",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "155",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 6,
+          "t": "6",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "147",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 7,
+          "t": "7",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "185",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 8,
+          "t": "8",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "-19",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 9,
+          "t": "9",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "23",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 10,
+          "t": "10",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "23",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 11,
+          "t": "11",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "247",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 12,
+          "t": "12",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "73",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 13,
+          "t": "13",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "301",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 14,
+          "t": "14",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "353",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 15,
+          "t": "15",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "363",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 16,
+          "t": "16",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "219",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 17,
+          "t": "17",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "233",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 18,
+          "t": "18",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "293",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 19,
+          "t": "19",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "533",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 20,
+          "t": "20",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "375",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 21,
+          "t": "21",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "619",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 22,
+          "t": "22",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "443",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 23,
+          "t": "116/5",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "17521/25",
+          "error_bound_uN": "1/4"
+        }
+      ]
+    }
+  },
+  "B": {
+    "calibration_digest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "control": {
+      "independent_artifact_bound_uN": "1/4",
+      "readings": [
+        {
+          "slot": 0,
+          "t": "0",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "-107",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 1,
+          "t": "1",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "97",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 2,
+          "t": "2",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "-75",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 3,
+          "t": "3",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "133",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 4,
+          "t": "4",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "-57",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 5,
+          "t": "5",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "155",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 6,
+          "t": "6",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "147",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 7,
+          "t": "7",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "185",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 8,
+          "t": "8",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "-19",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 9,
+          "t": "9",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "23",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 10,
+          "t": "10",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "23",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 11,
+          "t": "11",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "247",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 12,
+          "t": "12",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "73",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 13,
+          "t": "13",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "301",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 14,
+          "t": "14",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "353",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 15,
+          "t": "15",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "363",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 16,
+          "t": "16",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "219",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 17,
+          "t": "17",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "233",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 18,
+          "t": "18",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "293",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 19,
+          "t": "19",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "533",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 20,
+          "t": "20",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "375",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 21,
+          "t": "21",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "619",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 22,
+          "t": "22",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "443",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 23,
+          "t": "233/10",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "70579/100",
+          "error_bound_uN": "1/4"
+        }
+      ]
+    },
+    "specimen": {
+      "independent_artifact_bound_uN": "1/4",
+      "readings": [
+        {
+          "slot": 0,
+          "t": "0",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "-107",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 1,
+          "t": "1",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "97",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 2,
+          "t": "2",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "-75",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 3,
+          "t": "3",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "133",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 4,
+          "t": "4",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "-57",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 5,
+          "t": "5",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "155",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 6,
+          "t": "6",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "147",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 7,
+          "t": "7",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "185",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 8,
+          "t": "8",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "-19",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 9,
+          "t": "9",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "23",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 10,
+          "t": "10",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "23",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 11,
+          "t": "11",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "247",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 12,
+          "t": "12",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "73",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 13,
+          "t": "13",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "301",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 14,
+          "t": "14",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "353",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 15,
+          "t": "15",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "363",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 16,
+          "t": "16",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "219",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 17,
+          "t": "17",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "233",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 18,
+          "t": "18",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "293",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 19,
+          "t": "19",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "533",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 20,
+          "t": "20",
+          "sample": 1,
+          "phase": -1,
+          "force_uN": "375",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 21,
+          "t": "21",
+          "sample": 1,
+          "phase": 1,
+          "force_uN": "619",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 22,
+          "t": "22",
+          "sample": -1,
+          "phase": -1,
+          "force_uN": "443",
+          "error_bound_uN": "1/4"
+        },
+        {
+          "slot": 23,
+          "t": "117/5",
+          "sample": -1,
+          "phase": 1,
+          "force_uN": "17769/25",
+          "error_bound_uN": "1/4"
+        }
+      ]
+    }
+  }
+}

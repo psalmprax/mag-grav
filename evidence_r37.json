@@ -1,0 +1,9 @@
+[
+  {"id":"SPIN-2018-NV","url":"https://www.nature.com/articles/s41467-018-03152-9","operator":"electron_nucleon_scalar_pseudoscalar","range_m":0.00002,"historical_upper_limit":6.24e-15,"scope":"2018 constraint, not latest or global; exact range and operator only"},
+  {"id":"SPIN-2023-NV-ENSEMBLE","url":"https://academic.oup.com/nsr/article/10/7/nwac262/6832283","scope":"Improved scalar-pseudoscalar constraints in 6–45 micrometer range; quantitative curve not digitized or integrated"},
+  {"id":"SPIN-2025-VELOCITY","url":"https://pubmed.ncbi.nlm.nih.gov/40743006/","operator":"spin_velocity_f_perp","range_m":0.0000021,"upper_limit":2.2e-9,"scope":"different operator; must not constrain scalar-pseudoscalar benchmark"},
+  {"id":"MAGNETITE-2026","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC13217559/","material":"stoichiometric bulk magnetite","temperature_C":20,"saturation_magnetization_A_m":480000,"scope":"literature reference for net magnetization, not calibrated spin-density measurement"},
+  {"id":"CASIMIR-2007","url":"https://journals.aps.org/prd/abstract/10.1103/PhysRevD.76.025004","scope":"theoretical analysis of ideal Casimir energy contribution to inertial/gravitational mass"},
+  {"id":"CASIMIR-2008","url":"https://iopscience.iop.org/article/10.1088/1751-8113/41/16/164052","scope":"material plate energies and interaction energy in total gravitating mass"},
+  {"id":"BAND-CURVATURE","url":"https://mochizuki-tus.github.io/QM_Textbook_EN/ch41_band_1d_chain.html","scope":"pedagogical reference for effective band mass, not magnetite-specific SSH parameters"}
+]

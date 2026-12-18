@@ -1,0 +1,22 @@
+test_basis (r40_covariant.TestCovariant.test_basis) ... ok
+test_bound (r40_covariant.TestCovariant.test_bound) ... ok
+test_cauchy (r40_covariant.TestCovariant.test_cauchy) ... ok
+test_dec (r40_covariant.TestCovariant.test_dec) ... ok
+test_direct (r40_covariant.TestCovariant.test_direct) ... ok
+test_far_field (r40_covariant.TestCovariant.test_far_field) ... ok
+test_independent (r40_covariant.TestCovariant.test_independent) ... ok
+test_invalid_kinetic (r40_covariant.TestCovariant.test_invalid_kinetic) ... ok
+test_invalid_source (r40_covariant.TestCovariant.test_invalid_source) ... ok
+test_ledger (r40_covariant.TestCovariant.test_ledger) ... ok
+test_nonrotating (r40_covariant.TestCovariant.test_nonrotating) ... ok
+test_orthogonality (r40_covariant.TestCovariant.test_orthogonality) ... ok
+test_parallel (r40_covariant.TestCovariant.test_parallel) ... ok
+test_parity (r40_covariant.TestCovariant.test_parity) ... ok
+test_stress (r40_covariant.TestCovariant.test_stress) ... ok
+test_symbolic (r40_covariant.TestCovariant.test_symbolic) ... ok
+test_zero_gradient (r40_covariant.TestCovariant.test_zero_gradient) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.132s
+
+OK

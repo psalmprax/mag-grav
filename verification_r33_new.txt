@@ -1,0 +1,31 @@
+test_branch_energy_identity (r33_threshold.IndependentTests.test_branch_energy_identity) ... ok
+test_collocation (r33_threshold.IndependentTests.test_collocation) ... ok
+test_discrete_threshold (r33_threshold.ThresholdTests.test_discrete_threshold) ... ok
+test_exterior (r33_threshold.ThresholdTests.test_exterior) ... ok
+test_grid_convergence (r33_threshold.ThresholdTests.test_grid_convergence) ... ok
+test_inputs (r33_threshold.ThresholdTests.test_inputs) ... ok
+test_invalid (r33_threshold.ThresholdTests.test_invalid) ... ok
+test_marginal (r33_threshold.ThresholdTests.test_marginal) ... ok
+test_massless (r33_threshold.ThresholdTests.test_massless) ... ok
+test_match (r33_threshold.ThresholdTests.test_match) ... ok
+test_maximum (r33_threshold.ThresholdTests.test_maximum) ... ok
+test_monotonic (r33_threshold.ThresholdTests.test_monotonic) ... ok
+test_nonzero (r33_threshold.ThresholdTests.test_nonzero) ... ok
+test_phase (r33_threshold.ThresholdTests.test_phase) ... ok
+test_residual (r33_threshold.ThresholdTests.test_residual) ... ok
+test_zero (r33_threshold.ThresholdTests.test_zero) ... ok
+test_SB (r33_spin.SpinTests.test_SB) ... ok
+test_SE (r33_spin.SpinTests.test_SE) ... ok
+test_SG (r33_spin.SpinTests.test_SG) ... ok
+test_even (r33_spin.SpinTests.test_even) ... ok
+test_even_background (r33_spin.SpinTests.test_even_background) ... ok
+test_invalid (r33_spin.SpinTests.test_invalid) ... ok
+test_locked (r33_spin.SpinTests.test_locked) ... ok
+test_orthogonality (r33_spin.SpinTests.test_orthogonality) ... ok
+test_rank (r33_spin.SpinTests.test_rank) ... ok
+test_triple (r33_spin.SpinTests.test_triple) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.136s
+
+OK
