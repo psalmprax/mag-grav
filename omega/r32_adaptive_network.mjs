@@ -13,6 +13,7 @@ function experiment(old){
  }
  // Fixed finite library and frequency split grammar; select per node via
  // Lagrangian score target-lambda*seed. No claim of constrained global optimum.
+ const refinedKernels = new Map();
  const banks={};for(const m of [1,.25,.05,2,4]){
   const bank=[];for(const seed of [.001,.005,.01,.025,.05,.1,.25,1,4])for(const g of [.2,.4])for(const T of [4,6,8,12,16,24,32])bank.push({...stage(seed,g,T,[.004,.008,.02].map(x=>m*x)),m});
   // Dominance in target and seed score is not generally safe when child
@@ -48,15 +49,47 @@ function experiment(old){
   const r=fractional[N],input=R+r.seeds,error=Math.abs(input-r.target-r.heat-r.residual-r.remainder)/input;
   if(error>2e-6)throw Error("adaptive ledger "+error);
   const policy={};function walk(x){if(!x.k)return;const key=[x.k.m,x.k.seed,x.k.g,x.k.T].join("/");policy[key]=(policy[key]||0)+1;walk(x.a);walk(x.b)}walk(r);
-  return {lambda,target:r.target,seeds:r.seeds,seedRatio:r.seeds/R,input,efficiency:r.target/input,sourceOnlyLower:Math.max(0,r.target-r.seeds)/R,heat:r.heat,residual:r.residual,remainder:r.remainder,depth:r.depth,nodes:r.nodes,error,evaluated,policy,rootSplit:[r.a.f,r.b.f]};
+  return {tree:r,lambda,target:r.target,seeds:r.seeds,seedRatio:r.seeds/R,input,efficiency:r.target/input,sourceOnlyLower:Math.max(0,r.target-r.seeds)/R,heat:r.heat,residual:r.residual,remainder:r.remainder,depth:r.depth,nodes:r.nodes,error,evaluated,policy,rootSplit:[r.a.f,r.b.f]};
+ }
+ // Freeze the selected topology and replay at finer timesteps, without
+ // using the search score or re-optimizing on the validation result.
+ function replay(tree,hmax){
+  if(!tree.k)return {target:tree.target,seeds:0,heat:0,residual:0,remainder:tree.remainder};
+  const key=[tree.k.m,tree.k.seed,tree.k.g,tree.k.T,hmax].join("/");
+  if(!refinedKernels.has(key))refinedKernels.set(key,stage(tree.k.seed,tree.k.g,tree.k.T,tree.k.loss,hmax));
+  const k=refinedKernels.get(key),a=replay(tree.a,hmax),b=replay(tree.b,hmax),n=k.n;
+  return {
+   target:n[1]*a.target+n[2]*b.target,
+   seeds:k.seed*tree.b.f+n[1]*a.seeds+n[2]*b.seeds,
+   heat:tree.f*k.lossAction[0]+tree.a.f*k.lossAction[1]+tree.b.f*k.lossAction[2]+n[1]*a.heat+n[2]*b.heat,
+   residual:tree.f*n[0]+n[1]*a.residual+n[2]*b.residual,
+   remainder:n[1]*a.remainder+n[2]*b.remainder
+  };
+ }
+ function auditFrozen(tree,production,R){
+  const limit=2e-6;
+  return [.02,.01].map(step=>{
+   const r=replay(tree,step),input=R+r.seeds;
+   const seedRatio=r.seeds/R,efficiency=r.target/input;
+   const error=Math.abs(input-r.target-r.heat-r.residual-r.remainder)/input;
+   if(![seedRatio,efficiency,error].every(Number.isFinite)||seedRatio>.1||error>limit
+      ||Math.abs(seedRatio-production.seedRatio)>limit||Math.abs(efficiency-production.efficiency)>limit)throw Error("frozen cascade refinement");
+   return {step,efficiency,seedRatio,error};
+  });
  }
  const adaptive=[];for(const r of old.results){
   const R=28e6/r.targetHz;
   for(const scenario of [1,.25,.05,"frequencyLoss"]){
    const candidates=[0,.5,1,1.1,1.25,1.5,2,3,5,10,20,50,100].map(l=>solve(R,scenario,l));
-   const feasible=candidates.filter(x=>x.seedRatio<=.1),best=feasible.reduce((a,b)=>!a||b.efficiency>a.efficiency?b:a,null);
+   const feasible=candidates.filter(x=>x.seedRatio<=.1),winner=feasible.reduce((a,b)=>!a||b.efficiency>a.efficiency?b:a,null);
+   let best=null,refinement=null;
+   if(winner){
+    const {tree,...production}=winner;
+    best=production;
+    refinement=auditFrozen(tree,production,R);
+   }
    const incumbent=r.groups.find(x=>x.m===scenario&&x.cap===.1&&x.kind==="balanced")?.best;
-   adaptive.push({targetHz:r.targetHz,scenario,candidates:candidates.length,feasible:feasible.length,best,incumbent:incumbent?{efficiency:incumbent.efficiency,seedRatio:incumbent.seedRatio}:null,searchEvaluations:sum(candidates.map(x=>x.evaluated))});
+   adaptive.push({targetHz:r.targetHz,scenario,candidates:candidates.length,feasible:feasible.length,best,refinement,incumbent:incumbent?{efficiency:incumbent.efficiency,seedRatio:incumbent.seedRatio}:null,searchEvaluations:sum(candidates.map(x=>x.evaluated))});
   }
  }
  // Coherent five-mode diamond: 4 -> 2+2; each intermediate -> shared 1+1.
@@ -87,6 +120,9 @@ function experiment(old){
  const grid=[];for(const T of [8,12,16,20,24])for(const overlap of [0,.25,.5,.75]){for(let p=0;p<8;p++)grid.push(coherent(T,overlap,p*Math.PI/4,"dual"));grid.push(coherent(T,overlap,0,"single"))}
  const bestDual=grid.filter(x=>x.branch==="dual").reduce((a,b)=>a.efficiency>b.efficiency?a:b),bestSingle=grid.filter(x=>x.branch==="single").reduce((a,b)=>a.efficiency>b.efficiency?a:b);
  const fine=coherent(bestDual.T,bestDual.overlap,bestDual.phase,"dual",.01);
+ // Pair timing, seeds, damping and instantaneous second-stage norm. This
+ // comparison changes network topology, not merely the relative phase.
+ const matchedSingle=coherent(bestDual.T,bestDual.overlap,0,"single",.01);
  if(Math.abs(fine.efficiency-bestDual.efficiency)>2e-6)throw Error("coherent refinement");
  const phaseScan=grid.filter(x=>x.branch==="dual"&&x.T===bestDual.T&&x.overlap===bestDual.overlap).map(x=>({phase:x.phase,efficiency:x.efficiency}));
  // Reuse residual bare energy and negative control work via declared common
@@ -94,7 +130,7 @@ function experiment(old){
  const recycle=[];for(const eta of [0,.9,.99]){let store=1,out=0,loss=0;const input=bestDual.initialEnergy+bestDual.positiveWork,p=bestDual.target/input,r=(bestDual.residual+bestDual.negativeWork)/input;
   if(p+r>1+1e-8)throw Error("recovery ratio");for(let i=0;i<20;i++){const available=.98*store;out+=available*p;loss+=store-available+available*(1-p-eta*r);store=available*eta*r}if(Math.abs(1-store-out-loss)>1e-10)throw Error("reservoir");recycle.push({eta,charge:.98,cycles:20,output:out,remaining:store,loss});
  }
- return {kernels:sum(Object.values(banks).map(b=>b.length)),adaptive,coherent:{evaluated:grid.length,bestDual,bestSingle,fine,phaseScan,recycle},physicalSuccess:false};
+ return {kernels:sum(Object.values(banks).map(b=>b.length)),adaptive,coherent:{evaluated:grid.length,bestDual,bestSingle,fine,matchedSingle,phaseScan,recycle},physicalSuccess:false};
 }
 if(process.argv.length!==3)throw Error('Usage: node omega/r32_adaptive_network.mjs omega/r31_seed_budget_results.json');
 console.log(JSON.stringify(experiment(JSON.parse(readFileSync(process.argv[2],'utf8'))),null,2));

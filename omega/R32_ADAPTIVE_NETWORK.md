@@ -7,3 +7,23 @@ Packet stage library: seeds [.001,.005,.01,.025,.05,.1,.25,1,4], couplings [.2,.
 Coherent small network: frequencies [4,2,2,1,1] in normalized units. Hamiltonian interaction sum 2 Re(c a_i* a_j a_k), edges (0,1,2), (1,3,4), (2,3,4). The last two edges share both targets, enabling interference. Initial actions [1,0,.025,0,.025], all seeds from start, seed cost 1.875% of source. Damping [.004,.012,.02,.008,.008] independently assumed. Pulses sin² with duration T, second stage starts T(1-overlap), peak coupling vector norm <=.4. Compare two shared paths with relative phase vs one path at equal second-stage squared norm. Sweep T [8,12,16,20,24], overlap [0,.25,.5,.75], 8 phases. No physical actuator or frequency-scale identification; small network does not validate large cascade. Canonical complex Hamilton dynamics with linear damping; track frequency-weighted action plus losses (resonant invariant), bare+interaction energy, signed modulation work, dissipation (sampled nonnegative), no negative-work credit in gross efficiency. Refine winning dual case .01 vs .04. Repeated recovery: 20 independent identical normalized packets, charge .98, recovery [0,.9,.99] of residual bare and negative work, no actual phase-preserving seed recycling or recovery electronics. No target reuse, energy ledger. Model assumes ideal preparation per packet; not physical pump costs. No lift, no measured force.
 
 Benchmark executed in JS runtime before publishing, added to spectral CI. Stage unchanged.
+
+## Frozen-policy replay and matched control
+
+Each winning adaptive packet policy is selected once at step 0.04, then its
+unchanged topology and kernels are replayed at 0.02 and 0.01. The gate requires
+finite metrics, seed fraction at most 10%, normalized energy closure and
+gross-efficiency and seed-fraction changes at most 0.000002. Across eight
+winning policies the largest gross-efficiency change was 3.69e-9; the largest
+seed-fraction change was 2.21e-10. This verifies time-discretization stability
+on the selected finite policies, not search optimality or model validity.
+
+At the dual-path winner's timing, the refined single-path comparison is
+26.14% vs 77.41%, with the same initial conditions, damping and instantaneous
+second-stage norm. The original independently optimized single path remains
+36.09%; the matched comparison changes network topology, not phase alone.
+All percentages are normalized modeled transfer. No measured force, physical
+preparation costs, calibrated coupling or lift were shown.
+
+The spectral CI compares the actual R32 CLI output to its committed receipt
+with explicit floating-point tolerances and exact categorical decisions.
