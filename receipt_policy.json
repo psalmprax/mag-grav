@@ -1,9 +1,11 @@
 {
   "_comment": [
     "Declared concessions for verify_receipts.py. Every entry widens or skips a",
-    "comparison, so each carries its reason and the default stays the strict rule",
-    "used by omega/r32_verify_receipt.mjs. Keep this file short: a growing list is",
-    "a sign that receipts are recording environment state instead of results."
+    "comparison, so each carries its reason. The default is relative-only,",
+    "1e-9 of the expected value with no absolute floor, which is stricter than",
+    "omega/r32_verify_receipt.mjs: that rule's flat 1e-10 floor leaves every",
+    "smaller value unchecked. Keep this file short: a growing list is a sign",
+    "that receipts are recording environment state or roundoff, not results."
   ],
   "provenance_paths": {
     "results_r27.json.environment": "Records the interpreter and library versions the run used. Provenance, not a computed result: the values differ on every machine with different pins, so the key set is checked and the values are not."
@@ -12,6 +14,24 @@
     "results_r36.json.convergence_ratio": {
       "tolerance": 1e-6,
       "reason": "Ratio of successive residuals that are themselves of order 1e-10 to 1e-12. Dividing two near-zero quantities amplifies roundoff, so this field is reproducible to about 8 significant figures, not the 1e-9 the default rule asks for. Observed spread across NumPy 2.3.5 and 2.5.3 is 3.1e-8 relative."
+    }
+  },
+  "structural_zeros": {
+    "results.json.*.chi_squared": {
+      "floor": 1e-20,
+      "reason": "Chi-squared of a noise-free synthetic linear fit: exactly zero in exact arithmetic. The printed value is roundoff of order 1e-29 and differs between library versions (4.4e-29 against 5.3e-29)."
+    },
+    "results_r05.json.*.chi_squared": {
+      "floor": 1e-20,
+      "reason": "Same construction as the R0.4 fit: exact synthetic data, so the statistic is zero up to roundoff (3.1e-29 against 2.3e-29)."
+    },
+    "results_r06.json.nv_after_pump_dark_populations": {
+      "floor": 1e-30,
+      "reason": "Seven-state NV kinetics after the dark interval. Two excited-state populations have decayed below the integrator's noise floor and print as 5e-38 or 9e-318 depending on the library; the populated states are of order 0.1 and the 5.2e-19 metastable population stays under the strict rule."
+    },
+    "results_r09.json.opposite_polarity_pair.elongation": {
+      "floor": 1e-20,
+      "reason": "Two ZnO layers of opposite polarity cancel exactly by symmetry. The single-layer elongation is 5.9e-10 m; the pair prints as 0.0 or 1.7e-26 m depending on summation order."
     }
   }
 }

@@ -3,25 +3,41 @@
 The Node spectral chain already has this gate (omega/replay.mjs plus
 omega/r32_verify_receipt.mjs): it regenerates every receipt in a temporary
 directory and refuses to accept one whose counts or decisions moved. The
-Python receipts had no equivalent, so results_r*.json could drift from the
-code that produced them without any check noticing.
+Python receipts had no equivalent, so a tracked result could drift from the
+code that produced it without any check noticing.
 
-Each run_rNN.py is executed inside a throwaway copy of the repository, never
-over the tracked files, and whatever artifacts it writes there are compared
-with the committed originals.
+Three kinds of generator are replayed, always inside a throwaway copy of the
+repository and never over the tracked files:
 
-Floating point gets the same tolerance rule the Node verifier uses,
-tol = 1e-10 + 1e-9*|expected|, which absorbs libm and library differences
-while the absolute floor covers roundoff-level residual diagnostics that
-carry a large relative spread at a negligible magnitude (1.3e-14 against
-3.6e-14 is agreement, not drift). Integers, booleans, strings, null and the
-key sets are compared exactly: a changed count, verdict or structure is a
-failure, which is the property worth protecting.
+  * run_rNN.py scripts that write their artifacts to disk;
+  * run_rNN.py scripts that print one JSON document, whose tracked receipt was
+    made by redirecting that output (STDOUT_RECEIPTS);
+  * modules run with ``python -m`` that print one JSON document
+    (MODULE_RECEIPTS).
+
+Comparison rule. Integers, booleans, strings, null and key sets are compared
+exactly: a changed count, verdict or structure is a failure. Floating point is
+compared RELATIVELY, tol = 1e-9 * |expected|, with no blanket absolute floor.
+
+That last point is deliberate and differs from the Node verifier, which uses
+tol = 1e-10 + 1e-9*|expected|. A flat floor leaves every value smaller than
+the floor unchecked, and this repository reports results far below 1e-10: the
+R32 acceleration bound is 8.25e-21, so that rule admits any change at all to
+the headline figure. A tampered bound passed an early draft of this gate.
+
+An absolute floor is correct only where a quantity is meant to be zero, so it
+is granted in two narrow ways and never to a result:
+
+  * by field name, to residual-style diagnostics (NEAR_ZERO_FIELD);
+  * by declaration in receipt_policy.json, to a named value that is zero in
+    exact arithmetic and prints as roundoff noise (structural_zeros).
 
 Usage:
-    python verify_receipts.py            # every run_r*.py
-    python verify_receipts.py 32 37      # only those rounds
+    python verify_receipts.py                 # everything
+    python verify_receipts.py 32 37           # only run_r32.py and run_r37.py
+    python verify_receipts.py omega.r34       # only that module receipt
 """
+from fnmatch import fnmatchcase
 import json
 import os
 import re
@@ -33,8 +49,25 @@ import tempfile
 import time
 
 ROOT = Path(__file__).resolve().parent
-ARTIFACT_SUFFIXES = (".json", ".txt")
-EMPTY_POLICY = {"provenance_paths": {}, "relative_tolerances": {}}
+ARTIFACT_SUFFIXES = (".json", ".txt", ".csv")
+
+# Scripts that print their receipt instead of writing it. The tracked file was
+# produced by redirecting stdout, so the replay has to compare stdout with it.
+STDOUT_RECEIPTS = {
+    "run_r04.py": "results.json",
+    "run_r05.py": "results_r05.json",
+    "run_r06.py": "results_r06.json",
+    "run_r08.py": "results_r08.json",
+    "run_r09.py": "results_r09.json",
+    "run_r10.py": "results_r10.json",
+}
+# Modules whose ``python -m`` output is tracked as a receipt.
+MODULE_RECEIPTS = {
+    "omega.r34": "omega/r34_results.json",
+}
+
+EMPTY_POLICY = {"provenance_paths": {}, "relative_tolerances": {},
+                "structural_zeros": {}}
 RELATIVE_TOLERANCE = 1e-9
 # Fields a run asserts are zero: conservation residuals, ledger errors, drift.
 # These carry a huge relative spread at a negligible magnitude, so they get an
@@ -44,25 +77,42 @@ NEAR_ZERO_FIELD = re.compile(
     r"|difference|constraint|violation",
     re.IGNORECASE)
 NEAR_ZERO_FLOOR = 1e-9
+LIST_INDEX = re.compile(r"\[\d+\]")
 
 
-def load_policy():
+def load_policy(announce=True):
     """Declared concessions; absent file means the strict default everywhere."""
     path = ROOT / "receipt_policy.json"
     if not path.exists():
         return EMPTY_POLICY
     raw = json.loads(path.read_text())
-    policy = {"provenance_paths": raw.get("provenance_paths", {}),
-              "relative_tolerances": raw.get("relative_tolerances", {})}
-    for name, entries in (("provenance", policy["provenance_paths"]),
-                          ("tolerance", policy["relative_tolerances"])):
-        for target in entries:
-            print(f"policy: {name} concession declared for {target}")
+    policy = {key: raw.get(key, {}) for key in EMPTY_POLICY}
+    for target, entry in policy["structural_zeros"].items():
+        floor = entry.get("floor")
+        if isinstance(floor, bool) or not isinstance(floor, (int, float)) \
+                or not 0 < floor <= NEAR_ZERO_FLOOR:
+            raise SystemExit(f"policy: structural zero {target} needs a floor "
+                             f"in (0, {NEAR_ZERO_FLOOR:g}]")
+    if announce:
+        for name, key in (("provenance", "provenance_paths"),
+                          ("tolerance", "relative_tolerances"),
+                          ("structural zero", "structural_zeros")):
+            for target in policy[key]:
+                print(f"policy: {name} concession declared for {target}")
     return policy
 
 
 class Mismatch(Exception):
     pass
+
+
+def structural_floor(label, policy):
+    """Declared floor for a value that is zero in exact arithmetic, else 0."""
+    plain = LIST_INDEX.sub("", label)
+    for pattern, entry in policy["structural_zeros"].items():
+        if fnmatchcase(plain, pattern):
+            return entry["floor"]
+    return 0.0
 
 
 def compare(expected, actual, label="receipt", policy=None):
@@ -71,14 +121,6 @@ def compare(expected, actual, label="receipt", policy=None):
     if label in policy["provenance_paths"]:
         if set(actual or {}) != set(expected or {}):
             raise Mismatch(f"{label}: provenance key set differs")
-        return
-    override = policy["relative_tolerances"].get(label)
-    if override is not None and isinstance(expected, (int, float)) \
-            and not isinstance(expected, bool):
-        tol = override["tolerance"] * max(abs(expected), 1.0)
-        if not abs(actual - expected) <= tol:
-            raise Mismatch(f"{label}: {actual!r} differs from {expected!r} by "
-                           f"more than the declared {override['tolerance']:g}")
         return
     if isinstance(expected, bool) or expected is None:
         if actual is not expected:
@@ -89,16 +131,12 @@ def compare(expected, actual, label="receipt", policy=None):
     elif isinstance(expected, float):
         if isinstance(actual, bool) or not isinstance(actual, (int, float)):
             raise Mismatch(f"{label}: expected a number, got {actual!r}")
-        # Relative only, with NO blanket absolute floor. A fixed floor of the
-        # kind the Node verifier uses (1e-10 + 1e-9*|expected|) leaves every
-        # value smaller than the floor unchecked, and this repository is full
-        # of them: the R32 acceleration bound is 8.25e-21, so a floor of 1e-10
-        # admits any change at all to the headline result. An absolute floor is
-        # correct only where the quantity is meant to be zero, so it is applied
-        # to residual-style fields alone, by name, and never to a result.
-        tol = RELATIVE_TOLERANCE * abs(expected)
+        override = policy["relative_tolerances"].get(label)
+        relative = override["tolerance"] if override else RELATIVE_TOLERANCE
+        tol = relative * abs(expected)
         if NEAR_ZERO_FIELD.search(label.rsplit(".", 1)[-1]):
             tol = max(tol, NEAR_ZERO_FLOOR)
+        tol = max(tol, structural_floor(label, policy))
         if not abs(actual - expected) <= tol:
             raise Mismatch(f"{label}: {actual!r} differs from {expected!r} "
                            f"by more than {tol:g}")
@@ -125,6 +163,14 @@ def compare(expected, actual, label="receipt", policy=None):
         raise Mismatch(f"{label}: unsupported type {type(expected).__name__}")
 
 
+def rejects(expected, actual, label="receipt", policy=None):
+    try:
+        compare(expected, actual, label, policy)
+    except Mismatch:
+        return True
+    return False
+
+
 def controls():
     """The verifier must reject near-misses, not merely accept matches."""
     base = {"values": [0.254, 1], "count": 12, "physicalSuccess": False,
@@ -136,40 +182,43 @@ def controls():
     # A result of the same magnitude does NOT: this is the regression that let
     # a tampered R32 acceleration bound through an absolute-floor rule.
     for label in ("run.bound_m_s2", "run.scalar_acceleration_outward_m_s2"):
-        try:
-            compare(8.251289188999069e-21, 8.252114317888958e-21, label)
-        except Mismatch:
-            continue
-        raise SystemExit(f"control failed: verifier accepted a 1e-4 relative "
-                         f"change to {label}, a result below any absolute floor")
-    rejected = [
-        {"values": [0.25, 1], "count": 12, "physicalSuccess": False,
-         "note": "conditional"},                                    # value moved
-        {"values": [0.254, 1], "count": 13, "physicalSuccess": False,
-         "note": "conditional"},                                    # count moved
-        {"values": [0.254, 1], "count": 12, "physicalSuccess": True,
-         "note": "conditional"},                                    # verdict flipped
-        {"values": [0.254, 1], "count": 12, "physicalSuccess": False,
-         "note": "established"},                                    # wording changed
-        {"values": [0.254, 1], "count": 12, "physicalSuccess": False},  # key dropped
-        {"values": [0.254], "count": 12, "physicalSuccess": False,
-         "note": "conditional"},                                    # length changed
-    ]
-    for candidate in rejected:
-        try:
-            compare(base, candidate)
-        except Mismatch:
-            continue
-        raise SystemExit(f"control failed: verifier accepted {candidate!r}")
+        if not rejects(8.251289188999069e-21, 8.252114317888958e-21, label):
+            raise SystemExit(f"control failed: verifier accepted a 1e-4 relative "
+                             f"change to {label}, a result below any absolute floor")
+    for candidate in (
+            {"values": [0.25, 1], "count": 12, "physicalSuccess": False,
+             "note": "conditional"},                                # value moved
+            {"values": [0.254, 1], "count": 13, "physicalSuccess": False,
+             "note": "conditional"},                                # count moved
+            {"values": [0.254, 1], "count": 12, "physicalSuccess": True,
+             "note": "conditional"},                                # verdict flipped
+            {"values": [0.254, 1], "count": 12, "physicalSuccess": False,
+             "note": "established"},                                # wording changed
+            {"values": [0.254, 1], "count": 12, "physicalSuccess": False},  # key dropped
+            {"values": [0.254], "count": 12, "physicalSuccess": False,
+             "note": "conditional"}):                               # length changed
+        if not rejects(base, candidate):
+            raise SystemExit(f"control failed: verifier accepted {candidate!r}")
     for expected, actual in ((1.0, 1.1), (5, 5.0), (0.0, 1e-9), (False, 0)):
-        try:
-            compare(expected, actual)
-        except Mismatch:
-            continue
-        raise SystemExit(f"control failed: verifier accepted {actual!r} "
-                         f"for {expected!r}")
+        if not rejects(expected, actual):
+            raise SystemExit(f"control failed: verifier accepted {actual!r} "
+                             f"for {expected!r}")
+    # A declared structural zero tolerates roundoff, on list elements too, but
+    # only on the declared path and only below its declared floor.
+    declared = {**EMPTY_POLICY, "structural_zeros": {
+        "run.*.chi_squared": {"floor": 1e-20},
+        "run.populations": {"floor": 1e-30}}}
+    compare(4.36e-29, 5.31e-29, "run.fit.chi_squared", declared)
+    compare([0.5, 5.4e-38], [0.5, 9.2e-318], "run.populations", declared)
+    for expected, actual, label in (
+            (4.36e-29, 5.31e-29, "run.fit.other"),           # undeclared path
+            (4.36e-29, 5.31e-19, "run.fit.chi_squared"),     # above the floor
+            ([0.5, 5.2e-19], [0.5, 5.3e-19], "run.populations")):  # real value
+        if not rejects(expected, actual, label, declared):
+            raise SystemExit(f"control failed: structural-zero policy accepted "
+                             f"{actual!r} for {expected!r} at {label}")
     print("controls: verifier rejects value, count, verdict, wording, key, "
-          "length and type changes")
+          "length and type changes, and confines every absolute floor")
 
 
 def snapshot(directory):
@@ -178,68 +227,87 @@ def snapshot(directory):
             if p.is_file() and p.suffix in ARTIFACT_SUFFIXES}
 
 
+def check_json(tracked, fresh_text, name, policy, failures):
+    """Compare one regenerated JSON document; return True when it matches."""
+    if not tracked.exists():
+        failures.append(f"{name}: regenerated but not tracked in the repository")
+        return False
+    try:
+        compare(json.loads(tracked.read_text()), json.loads(fresh_text),
+                name, policy)
+    except Mismatch as exc:
+        failures.append(str(exc))
+        return False
+    except json.JSONDecodeError as exc:
+        failures.append(f"{name}: invalid JSON ({exc})")
+        return False
+    return True
+
+
 def main(argv):
     controls()
     policy = load_policy()
     scripts = sorted(ROOT.glob("run_r[0-9][0-9].py"))
+    modules = sorted(MODULE_RECEIPTS)
     if argv:
-        wanted = {a.zfill(2) for a in argv}
-        scripts = [s for s in scripts if s.stem[-2:] in wanted]
-        if not scripts:
-            raise SystemExit(f"no run_r*.py matches {sorted(wanted)}")
+        rounds = {a.zfill(2) for a in argv if a.isdigit()}
+        named = {a for a in argv if not a.isdigit()}
+        unknown = named - set(MODULE_RECEIPTS)
+        scripts = [s for s in scripts if s.stem[-2:] in rounds]
+        modules = [m for m in modules if m in named]
+        if unknown or len(scripts) != len(rounds):
+            raise SystemExit(f"no generator matches some of {sorted(argv)}")
     env = dict(os.environ, OPENBLAS_NUM_THREADS="1", PYTHONDONTWRITEBYTECODE="1")
-    failures, checked, skipped = [], 0, []
+    failures, checked, silent = [], 0, []
     with tempfile.TemporaryDirectory(prefix="magrav-receipts-") as tmp:
         work = Path(tmp) / "repo"
         shutil.copytree(ROOT, work,
                         ignore=shutil.ignore_patterns(".git", "__pycache__",
                                                       ".pytest_cache"))
-        for script in scripts:
+        jobs = [(s.name, [sys.executable, s.name], STDOUT_RECEIPTS.get(s.name))
+                for s in scripts]
+        jobs += [(m, [sys.executable, "-m", m], MODULE_RECEIPTS[m]) for m in modules]
+        for name, command, stdout_receipt in jobs:
             before = snapshot(work)
             start = time.monotonic()
-            run = subprocess.run([sys.executable, script.name], cwd=work,
-                                 env=env, capture_output=True, text=True)
+            run = subprocess.run(command, cwd=work, env=env,
+                                 capture_output=True, text=True)
             elapsed = time.monotonic() - start
             if run.returncode != 0:
                 tail = (run.stderr or run.stdout).strip().splitlines()
-                failures.append(f"{script.name}: exited {run.returncode}: "
+                failures.append(f"{name}: exited {run.returncode}: "
                                 f"{tail[-1] if tail else 'no output'}")
                 continue
             after = snapshot(work)
             written = sorted(n for n, m in after.items() if before.get(n) != m)
+            for artifact in written:
+                tracked = ROOT / artifact
+                if artifact.endswith(".json"):
+                    ok = check_json(tracked, (work / artifact).read_text(),
+                                    artifact, policy, failures)
+                elif not tracked.exists():
+                    failures.append(f"{artifact}: written by {name} but not "
+                                    f"tracked in the repository")
+                    ok = False
+                else:
+                    ok = (work / artifact).read_text() == tracked.read_text()
+                    if not ok:
+                        failures.append(f"{artifact}: text artifact differs "
+                                        f"from the tracked file")
+                checked += ok
+            if stdout_receipt:
+                checked += check_json(ROOT / stdout_receipt, run.stdout,
+                                      stdout_receipt, policy, failures)
+                written.append(f"{stdout_receipt} (stdout)")
             if not written:
-                skipped.append(script.name)
-                print(f"{script.name}: wrote no artifact ({elapsed:.1f}s)")
-                continue
-            for name in written:
-                tracked = ROOT / name
-                if not tracked.exists():
-                    failures.append(f"{name}: written by {script.name} "
-                                    f"but not tracked in the repository")
-                    continue
-                if name.endswith(".json"):
-                    try:
-                        compare(json.loads(tracked.read_text()),
-                                json.loads((work / name).read_text()),
-                                name, policy)
-                    except Mismatch as exc:
-                        failures.append(str(exc))
-                        continue
-                    except json.JSONDecodeError as exc:
-                        failures.append(f"{name}: invalid JSON ({exc})")
-                        continue
-                elif (work / name).read_text() != tracked.read_text():
-                    failures.append(f"{name}: text artifact differs from the "
-                                    f"tracked file")
-                    continue
-                checked += 1
-            print(f"{script.name}: {', '.join(written)} ({elapsed:.1f}s)")
+                silent.append(name)
+            print(f"{name}: {', '.join(written) or 'no artifact'} ({elapsed:.1f}s)")
     print()
-    if skipped:
-        print(f"{len(skipped)} script(s) wrote no artifact: "
-              f"{', '.join(skipped)}")
+    if silent:
+        failures.append(f"{len(silent)} generator(s) produced nothing to "
+                        f"check: {', '.join(silent)}")
     if failures:
-        print(f"{len(failures)} receipt mismatch(es):")
+        print(f"{checked} receipts match; {len(failures)} finding(s):")
         for f in failures:
             print(f"  {f}")
         return 1
