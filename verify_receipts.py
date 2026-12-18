@@ -72,10 +72,14 @@ EMPTY_POLICY = {"provenance_paths": {}, "relative_tolerances": {},
 RELATIVE_TOLERANCE = 1e-9
 # Fields a run asserts are zero: conservation residuals, ledger errors, drift.
 # These carry a huge relative spread at a negligible magnitude, so they get an
-# absolute floor. Nothing that reports a result may match this pattern.
+# absolute floor. Nothing that reports a result may match this pattern, and a
+# name is weak evidence: "standard_error" is a statistic and "difference" is
+# as often a physical result as a convergence check, so the first is excluded
+# and the second is not matched at all. A difference that really is a
+# diagnostic is declared by path in receipt_policy.json instead.
 NEAR_ZERO_FIELD = re.compile(
-    r"residual|error|drift|discrepancy|mismatch|imbalance|deviation"
-    r"|difference|constraint|violation",
+    r"residual|(?<!standard_)(?<!standard)error|drift|discrepancy|mismatch"
+    r"|imbalance|deviation|constraint|violation",
     re.IGNORECASE)
 NEAR_ZERO_FLOOR = 1e-9
 LIST_INDEX = re.compile(r"\[\d+\]")
@@ -204,6 +208,12 @@ def controls():
         if not rejects(expected, actual):
             raise SystemExit(f"control failed: verifier accepted {actual!r} "
                              f"for {expected!r}")
+    # A name is not enough to earn the floor: a standard error and a physical
+    # difference are results, however small.
+    for label in ("run.fit.standard_error", "run.fit.standardError",
+                  "run.difference_N", "run.axisToEquatorialAccelerationDifference"):
+        if not rejects(5.7735e-10, 5.9e-10, label):
+            raise SystemExit(f"control failed: {label} was floored as a residual")
     # A declared structural zero tolerates roundoff, on list elements too, but
     # only on the declared path and only below its declared floor.
     declared = {**EMPTY_POLICY, "structural_zeros": {

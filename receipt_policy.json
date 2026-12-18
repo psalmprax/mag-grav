@@ -1,11 +1,13 @@
 {
   "_comment": [
-    "Declared concessions for verify_receipts.py. Every entry widens or skips a",
-    "comparison, so each carries its reason. The default is relative-only,",
-    "1e-9 of the expected value with no absolute floor, which is stricter than",
-    "omega/r32_verify_receipt.mjs: that rule's flat 1e-10 floor leaves every",
-    "smaller value unchecked. Keep this file short: a growing list is a sign",
-    "that receipts are recording environment state or roundoff, not results."
+    "Declared concessions for verify_receipts.py and omega/r32_verify_receipt.mjs.",
+    "Every entry widens or skips a comparison, so each carries its reason. The",
+    "default in both verifiers is relative-only, 1e-9 of the expected value with",
+    "no absolute floor: a flat floor leaves every smaller value unchecked.",
+    "structural_zeros is shared by both verifiers; the Node one caps each floor",
+    "at 1e-10, the tolerance it used before, so nothing there became looser.",
+    "Keep this file short: a growing list is a sign that receipts are recording",
+    "environment state or roundoff, not results."
   ],
   "provenance_paths": {
     "results_r27.json.environment": "Records the interpreter and library versions the run used. Provenance, not a computed result: the values differ on every machine with different pins, so the key set is checked and the values are not."
@@ -36,6 +38,54 @@
     "results_r09.json.opposite_polarity_pair.elongation": {
       "floor": 1e-20,
       "reason": "Two ZnO layers of opposite polarity cancel exactly by symmetry. The single-layer elongation is 5.9e-10 m; the pair prints as 0.0 or 1.7e-26 m depending on summation order."
+    },
+    "omega/r2?_*_results.json.*.maxLedger": {
+      "floor": 1e-10,
+      "reason": "Largest energy-ledger residual over a run, a quantity meant to be zero whose name does not say so. Observed spread between JavaScript engines is 3e-12."
+    },
+    "omega/r2?_*_results.json.*.maxNorm": {
+      "floor": 1e-10,
+      "reason": "Largest departure of the unit spin vector from unit length. A residual. Observed spread 2e-14."
+    },
+    "omega/r3?_*_results.json.*.maxMR": {
+      "floor": 1e-10,
+      "reason": "Largest violation of the Manley-Rowe invariants. A residual. Observed spread 4e-15."
+    },
+    "omega/r30_finite_pump_results.json.*.maxEnergy": {
+      "floor": 1e-10,
+      "reason": "Largest relative energy-ledger error, despite the name. A residual. Observed spread 4e-16."
+    },
+    "omega/r27_low_loss_results.json.*.storageRate": {
+      "floor": 1e-12,
+      "reason": "Steady-state storage rate: the difference of two energies of order one divided by elapsed time. Values run from 2e-10 to 1e-7 and stay checked to between 1e-5 and half a percent. Observed spread 5e-15."
+    },
+    "omega/r24_spectral_results.json.mixing.*.mean": {
+      "floor": 1e-16,
+      "reason": "Mean of a driven coordinate that averages to zero; the tracked 6e-14 is summation noise. Observed spread 2e-18."
+    },
+    "omega/r24_spectral_results.json.mixing.*.spectrum.amplitude": {
+      "floor": 1e-16,
+      "reason": "Fourier sums of the driven coordinate. The two mixing products are above 1e-4 and stay under the strict rule; the other harmonics sit at the leakage level near 1e-12. Observed spread 4e-18."
+    },
+    "omega/r26_spin_beat_results.json.single.spinPopulationAmplitude": {
+      "floor": 1e-16,
+      "reason": "Fourier amplitude of a spin population at the leakage level, 3e-13. Observed spread 8e-20."
+    },
+    "omega/r26_spin_beat_results.json.refinementRelativeAmplitude": {
+      "floor": 1e-13,
+      "reason": "Relative change of an amplitude under time-step refinement: a difference of two nearly equal numbers. The tracked 8.3e-8 stays checked to about 1e-6. Observed spread 1e-16."
+    },
+    "omega/r29_accelerated_results.json.oracle.final": {
+      "floor": 1e-25,
+      "reason": "Final populations of the lossless oracle. One mode is left empty by construction and prints as 2.3e-22; it stays checked to 4e-4 and the populated modes stay under the strict rule. Observed spread 6e-29."
+    },
+    "omega/r29_accelerated_results.json.oracle.peak*": {
+      "floor": 1e-25,
+      "reason": "Peak intermediate populations of the lossless oracle, empty by construction at 2.3e-22. Observed spread 6e-29."
+    },
+    "results_r13.json.evolution.max_difference_vs_tight": {
+      "floor": 1e-12,
+      "reason": "Largest difference between an integration and the same integration at a tighter tolerance: a convergence diagnostic, which the name rule no longer matches because 'difference' is as often a physical result. Values of 2e-7 and 4e-10 stay checked to 5e-6 and 0.3 percent. Observed spread between library versions is 8.5e-14."
     }
   }
 }

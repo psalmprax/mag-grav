@@ -166,10 +166,10 @@ A value cited in square brackets as `receipt:` followed by a file, a key and the
 ## COR · P0
 
 - **Claim under test.** None. This row is infrastructure: every cited source and every tracked result is traceable and reproducible.
-- **Baseline.** `omega/replay.mjs` regenerates 17 Node receipts and `verify_receipts.py` replays the Python ones. Its first full run found three receipts that do not reproduce from their generators: `results_r05.json`, `results_r12.json` and `omega/r34_results.json`. Sources are cited inline in prose, with no registry.
-- **Task.** (1) Resolve the three receipt findings. (2) Build a source registry with one record per cited DOI, patent or URL: title, authors, date retrieved, and a content hash or the reason none is stored. (3) Add a check that every link in `omega/*.md` appears in the registry. (4) Resolve each name in the Literature scope against one authority identifier, or mark it unresolved.
+- **Baseline.** `omega/replay.mjs` regenerates 17 Node receipts and `verify_receipts.py` replays 37 Python ones; all reproduce, after three stale receipts were regenerated. Both verifiers compare relatively, with absolute floors confined to residuals and to the paths declared in `receipt_policy.json`. Sources are cited inline in prose, with no registry.
+- **Task.** (1) Build a source registry with one record per cited DOI, patent or URL: title, authors, date retrieved, and a content hash or the reason none is stored. (2) Add a check that every link in `omega/*.md` appears in the registry. (3) Resolve each name in the Literature scope against one authority identifier, or mark it unresolved.
 - **Blocking input.** in-repo
-- **Acceptance.** `verify_receipts.py` exits zero in CI; the link check passes; every name in the Literature scope carries an identifier or an explicit "unresolved"; the Node verifier's flat absolute floor is replaced, so that values below 1e-10 are compared.
+- **Acceptance.** `verify_receipts.py` and `omega/replay.mjs` exit zero in CI; the link check passes; every name in the Literature scope carries an identifier or an explicit "unresolved".
 - **Falsification.** Not applicable to infrastructure. The failure condition is a cited source or tracked value that cannot be reproduced, and such an item is removed from evidence use until it can be.
 - **Stop rule.** Do not add a person, a document or a receipt to the corpus while an existing one fails its check. Coverage of what is already cited comes before breadth.
 - **First bound.** None. Nothing physical is claimed.
@@ -272,7 +272,7 @@ A value cited in square brackets as `receipt:` followed by a file, a key and the
 
 The table ranks twelve rows equally at P0. This order is a suggestion for working through them, cheapest decisive step first.
 
-1. COR, because three receipts already fail to reproduce and every other row cites receipts.
+1. COR. Its receipt work is done: every tracked receipt now reproduces under both verifiers. The source registry remains.
 2. MAX, because its result decides whether PAIS and MHO keep a physical premise.
 3. The remaining in-repo rows: SPACETIME, BEC, VTX, RAD, MHO. The reference solve SO needs is already in `priority_bounds.py`.
 4. The public-record rows: PAIS, FD, SO, FUS, PCFD.

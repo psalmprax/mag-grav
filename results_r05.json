@@ -60,11 +60,12 @@
     "dimension": 30
   },
   "sparse_ground": {
-    "energy_J": -7.099422290140648e-23,
-    "gap_J": 2.4981835201931977e-24,
-    "relative_residual": 1.0800639308043282e-10,
+    "energy_J": -7.09942229014065e-23,
+    "gap_J": 2.498183520193249e-24,
+    "relative_residual": 1.0800593619563897e-10,
     "dimension": 4096,
-    "unique_resolved": true
+    "unique_resolved": false,
+    "ritz_gap_resolved": true
   },
   "synthetic_measurement": {
     "estimate": 4.9999999999999985e-09,

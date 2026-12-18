@@ -85,11 +85,5 @@
         ]
       ]
     }
-  },
-  "verification": {
-    "baseline_tests": 254,
-    "total_tests": 283,
-    "added_tests": 29,
-    "failures": 0
   }
 }

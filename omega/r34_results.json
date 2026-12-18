@@ -80,10 +80,16 @@
   "r32_phase_counterexample": {
     "first": {
       "phase": 1.5707963267948966,
+      "target": 3.154451101423165,
+      "positiveWork": 4.155303940108971e-21,
+      "negativeWork": 2.088512450015961e-19,
       "efficiency": 0.7740984297970956
     },
     "second": {
       "phase": 4.71238898038469,
+      "target": 0.019666008777174622,
+      "positiveWork": 5.763587543981752e-20,
+      "negativeWork": 1.2440932791733688e-20,
       "efficiency": 0.0048260144238465325
     },
     "squared_drive_order": 0.5
