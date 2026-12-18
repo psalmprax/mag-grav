@@ -1,24 +1,37 @@
-# OMEGA research priorities
+# OMEGA discovery and verification
 
-Focus on sustained vertical support of the entire vehicle. Rank work by whether it can rule out an apparent lift signal, quantify a physical interaction or expose a missing measurement. Internal transfer efficiency alone earns no lift credit.
+[Original 438 proposals](RESEARCH_ARCHIVE.md) · [R34 results and sources](R34.md) · [R33 control](R33_IMPULSE.md)
 
-## Active queue
+Keep distinct hypotheses active. Reuse shared tests and track evidence separately. The table assigns every archived ID by prefix. A priority is an order of investigation, never a confidence rating. A benchmark covers only its specified case. No entire group is closed.
 
-- [ ] **1. Separate vibration from force** (R33-07, R33-13, MHO-08, GO-18, VTX-33). [The first synthetic benchmark](R33_IMPULSE.md) now corrects vertical momentum changes. Next, run blinded holdouts with timing offsets and missing momentum channels. Require coverage of injected forces and rejection of incomplete records.
-- [ ] **2. Bound conventional forces** (GRB-16–18, PAIS-24–26, MAX-09, GO-11). Use matched blanks and orientation reversals. Bound magnetic, electrostatic, thermal, air, cable and radiation contributions independently. Report the residual interval and the largest uncertainty. An unbounded channel leaves attribution open.
-- [ ] **3. Close the energy budget** (R33-05–06, R33-14, RAD-13, RAD-21–22, BEC-14). Replay R32 with independently specified SI scales. Charge preparation, control and recovery losses once. Require gross inputs, stored-energy changes, exports and losses to balance under step refinement.
-- [ ] **4. Test one explicit field model** (MHO-01–07, MAX-14–17, PAIS-03, PAIS-21–23). Locate the original oscillator derivation and Navy observations. Compare a Maxwell–Lorentz baseline with a dimensionally consistent candidate on held-out data. Stop at underdetermined if no distinguishing prediction or measurement exists.
-- [ ] **5. Reproduce each result independently** (R33-10–11, COR-28–29, LIT-12). Store inputs, source locations, units, uncertainty and code revision. Require independent replay and negative controls before interpreting any residual. Apply this to every item above.
+| Priority | Archive | Current evidence or baseline | Next decision |
+| --- | --- | --- | --- |
+| P0 | PAIS | 2017 equations 2–3 inspected | Recover original parameter definitions and Navy records. Test flux scaling against actual measurements if present |
+| P0 | MHO | Negative damping compared with an exact solution | Derive the electromagnetic drive and back reaction before accepting a power claim |
+| P0 | MAX | Dimension filter and optical energy control | Reconstruct the Maxwell boundary problem and integrate the Poynting flux |
+| P0 | FD | Sources for material and rotation comparisons | Trace coefficient assumptions to primary sources and compare Superforce versions |
+| P0 | SPACETIME | R16 reciprocal forces and R23 scalar model | Test state-dependent coupling on separate geometries and enforce the weak-field limit |
+| P0 | VTX | Synthetic contour winding and ambiguity rejection | Test winding preservation on mesh refinement and resolve core crossings |
+| P0 | SO | Two-term amplitude law recovered | Predict onset from independent convection data at fixed boundaries |
+| P0 | BEC | Phase and winding controls | Distinguish imposed drive phases from condensate occupation with a many-body observable |
+| P0 | GRB | Reciprocal geometry scan and RU2061509C1 scope | Recover original cavity data and compare matched solid and hollow controls |
+| P0 | R33 | Absolute and modulated force bounds, R32 ledger | Measure preparation, actuator and clock uncertainties. Benchmark feedback on unseen detuning |
+| P0 | COR | Replay chain and source notes | Automate provenance checks and resolve author identities before expanding the corpus |
+| P0 | LIT | Primary and secondary leads separated | Acquire full texts, contradictory results and original examination records |
+| P1 | MAT | R25 inverse modulus and LK-99 comparison | Validate fitted modulus on a second specimen with losses measured |
+| P1 | GO | Clock sensitivity and photon momentum | Calibrate optical readout against independent displacement records |
+| P1 | RAD | External light control | Close the Tesla collector input, storage and output ledger |
+| P1 | MOR | Reported power and duration have distinct IDs | Authenticate logs and loads separately before combining claims |
+| P1 | FUS | Plasma stability evidence review pending | Compare published equilibrium assumptions, uncertainties and nulls |
+| P1 | PCFD | Patent claims remain unvalidated | Separate experimental reports on other devices from direct evidence for this concept |
+| P2 | RICH | Secondary provenance lead | Seek the original UCLA recording or technical document before assigning an equation |
 
-## Deferred work
+## Shared acceptance checks
 
-The [proposal archive](RESEARCH_ARCHIVE.md) preserves every ID and the literature roster. Use it for lookup, without counting duplicate checks as separate deliverables.
+- [ ] **Equation generation and missing terms**. Specify units, search bounds and forbidden leakage. Reproduce known laws and retain alternative fits.
+- [ ] **Interactions and geometry**. Test reciprocal forces and external momentum on unseen configurations.
+- [ ] **Collective states and materials**. Compare independent solvers and measurements with uncertainties. Keep fits separate from predictions.
+- [ ] **Domains and falsification**. Record failures, ambiguous samples, holdout errors and instrument bounds. Repeat under alternative assumptions.
+- [ ] **Mission feasibility**. Demonstrate absolute support against full weight over time, control authority, thermal limits, momentum exchange and an onboard energy budget.
 
-| Group | Reopen when |
-| --- | --- |
-| Coherent networks, quantum states, materials, vortices and self-organization | A candidate predicts a measurable external force or reduces a named uncertainty |
-| Spacetime, gravity and historical device claims | A primary source provides a quantitative prediction and a discriminating control |
-| Plasma, fusion and optics | Published evidence bears on the selected measurement or model |
-| Broad literature collection and cross-project automation | A specific calculation or replication needs it |
-
-A zero-excluding contrast calls for replication. Sustained lift additionally requires absolute force against full weight, stable duration, a momentum exchange mechanism and a closed energy budget.
+These checks apply to every priority. Cross-project execution with APEDP, SCIENTIA-X and AXIOM-GTC remains open.

@@ -60,3 +60,33 @@ class WindowImpulseTest(unittest.TestCase):
         data["endpoints"].pop()
         with self.assertRaises(ValueError):
             contrast(**data)
+
+
+class AbsoluteTest(unittest.TestCase):
+    def record(self):
+        data = synthetic()
+        for i, win in enumerate(data['windows']):
+            # Cancel the synthetic quadratic drift and inject a constant 1 uN.
+            win['support_N'] = str(Q(win['support_N'])-Q(i*i+3*i+1, 10**6))
+        return dict(**data, clock_error_s=0, momentum_rate_bound_N=1,
+                    channels=dict(air=0, cable=0, magnetic=0, electrostatic=0,
+                                  thermal=0, radiation=0, drift=0))
+
+    def test_constant_signal_and_distinct_artifact_budgets(self):
+        from metrology.window_impulse import absolute_force
+        data = self.record()
+        r = absolute_force(**data)
+        self.assertEqual(r['interaction']['interaction_uN'], '0')
+        self.assertEqual(r['mean_uN'], '1')
+        self.assertTrue(r['positive_under_bounds'])
+        data['channels']['drift'] = 1
+        self.assertFalse(absolute_force(**data)['positive_under_bounds'])
+        del data['channels']['drift']
+        with self.assertRaises(ValueError):
+            absolute_force(**data)
+
+    def test_clock_error_can_erase_sign(self):
+        from metrology.window_impulse import absolute_force
+        data = self.record()
+        data['clock_error_s'] = '0.000012'
+        self.assertFalse(absolute_force(**data)['positive_under_bounds'])

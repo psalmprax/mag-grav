@@ -72,3 +72,32 @@ def synthetic(signal_uN=0):
 if __name__ == "__main__":
     print(json.dumps({f"synthetic_{s}_uN": contrast(**synthetic(s))
                       for s in (0, 1)}, indent=2))
+
+
+def absolute_force(*, duration_s, endpoints, windows, independent_artifact_bound_uN,
+                   channels, clock_error_s, momentum_rate_bound_N):
+    """Mean vertical residual. Require separate, absolute bounds including drift.
+
+    Clock error applies to endpoint momentum sampling relative to exact support
+    windows. The rate bound must cover the whole timing uncertainty interval.
+    """
+    dt = exact(duration_s)
+    if dt <= 0 or len(endpoints) != 25 or len(windows) != 24:
+        raise ValueError("invalid record length or duration")
+    needed = {"air", "cable", "magnetic", "electrostatic", "thermal", "radiation", "drift"}
+    if set(channels) != needed:
+        raise ValueError("all seven absolute force error channels required")
+    timing = bound(clock_error_s)*bound(momentum_rate_bound_N)
+    augmented = [dict(p, error_Ns=str(bound(p["error_Ns"])+timing)) for p in endpoints]
+    interaction = contrast(duration_s=duration_s, endpoints=augmented, windows=windows,
+                           independent_artifact_bound_uN=independent_artifact_bound_uN)
+    impulse = exact(endpoints[-1]["momentum_Ns"])-exact(endpoints[0]["momentum_Ns"])
+    mean = (impulse/dt-sum(exact(w["support_N"])+exact(w["background_N"])
+                          for w in windows))*10**6/24
+    errors = {k: bound(v) for k, v in channels.items()}
+    errors["readout"] = sum(bound(w["force_error_N"]) for w in windows)*10**6/24
+    errors["momentum"] = (bound(augmented[0]["error_Ns"])+bound(augmented[-1]["error_Ns"]))*10**6/(24*dt)
+    half = sum(errors.values())
+    return dict(mean_uN=str(mean), interval_uN=[str(mean-half), str(mean+half)],
+                largest_error=max(errors, key=errors.get), interaction=interaction,
+                positive_under_bounds=mean > half)
