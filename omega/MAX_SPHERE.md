@@ -1,6 +1,6 @@
 # MAX: a charged sphere in prescribed rotation and vibration
 
-[Task specification](PRIORITY_SPECS.md) · [Code](max_sphere.py) · [Receipt](max_sphere_results.json) · [Tests](test_max_sphere.py) · [NumPy and SciPy cross-check](test_max_sphere_reference.py)
+[Task specification](PRIORITY_SPECS.md) · [Code](max_sphere.py) · [Receipt](max_sphere_results.json) · [Tests](test_max_sphere.py) · [NumPy and SciPy cross-check](test_max_sphere_reference.py) · [Cone and spheroid](MAX_CONE.md)
 
 Run `python -m omega.max_sphere` from the repository root for the receipt, and `python -m unittest omega.test_max_sphere omega.test_max_sphere_reference` for the checks. The module uses the standard library only.
 
@@ -20,12 +20,14 @@ With a surface field of 10¹¹ V/m and both speeds at 10⁴ m/s, each beyond any
 
 | Case | Largest flux, W/m² | Orders of magnitude below 10³³ |
 | --- | --- | --- |
-| A solid moving rigidly, either boundary condition | `[receipt: omega/max_sphere_results.json :: rigid.surface_peak_flux_W_m2 = 9.3331e14]` | `[receipt: omega/max_sphere_results.json :: rigid.orders_below_claim = 18.030]` |
+| A sphere moving rigidly, either boundary condition | `[receipt: omega/max_sphere_results.json :: rigid.surface_peak_flux_W_m2 = 9.3331e14]` | `[receipt: omega/max_sphere_results.json :: rigid.orders_below_claim = 18.030]` |
 | Bound charge, any frequency, at the surface | `[receipt: omega/max_sphere_results.json :: bound.surface_peak_flux_W_m2 = 1.1162e15]` | `[receipt: omega/max_sphere_results.json :: bound.orders_below_claim_at_surface = 17.952]` |
 | Conductor, any frequency, anywhere | `[receipt: omega/max_sphere_results.json :: conductor.surface_peak_flux_W_m2 = 1.3328e15]` | `[receipt: omega/max_sphere_results.json :: conductor.smallest_orders_below_claim = 17.875]` |
 | Inside a hollow bound-charge shell, 10 m radius at 10¹⁵ Hz | `[receipt: omega/max_sphere_results.json :: bound.focus.8.interior_flux_W_m2 = 1.0953e26]` | `[receipt: omega/max_sphere_results.json :: bound.smallest_orders_below_claim = 6.9604]` |
 
 The same gap without any ceiling on the field: to reach 10³³ W/m² at 10⁴ m/s, the conductor would need a surface field of `[receipt: omega/max_sphere_results.json :: conductor.field_needed_for_claim_V_m = 8.662e19]` V/m. That is `[receipt: omega/max_sphere_results.json :: conductor.field_needed_over_schwinger = 65.46]` times the Schwinger field, at which the vacuum itself breaks down into pairs.
+
+These are figures for a sphere, and shape changes the rigid one only a little. A cone lowers it by about half. A flattened spheroid raises it, by a factor of at most `[receipt: omega/max_cone_results.json :: closed_form.oblate_supremum_over_sphere = 1.3416]`, to `[receipt: omega/max_cone_results.json :: closed_form.oblate_supremum.flux_W_m2 = 1.2522e15]` W/m², which is `[receipt: omega/max_cone_results.json :: closed_form.oblate_supremum.orders_below_claim = 17.902]` orders below the claim. [MAX_CONE.md](MAX_CONE.md) has both.
 
 The last row of the table is the one case that comes closer, and it is discussed under [Inside a hollow shell](#inside-a-hollow-shell). It needs in-phase vibration at a frequency times radius `[receipt: omega/max_sphere_results.json :: rigid.ten_orders_threshold_over_rigid_limit = 5.2588e10]` times beyond what rigid motion of a solid allows. A conductor has no vibration field inside at all.
 
@@ -75,10 +77,12 @@ Each closed form is compared with something that does not share its derivation. 
 | Radiated power | Flux integrals through spheres of three radii, and the Larmor limit |
 | Self-force | The fields at the surface: the mean field on the charge when it is bound, the Maxwell stress on the conductor |
 | Energy | Mechanical power fed to the sphere against radiated power, and the Poynting theorem at every instant in source-free shells |
+| Energy with the sphere inside | The balance at every instant in a ball that contains the sphere, split as described under acceptance point 3 |
+| Slow motion at any amplitude | The exact retarded field of a shell moved by up to its own radius, summed element by element, for the magnetic field in mid-swing and the electric field at a turning point |
 
-`omega/test_max_sphere_reference.py` repeats the field, power and maximum checks with SciPy's Bessel functions, NumPy's quadrature rule and SciPy's root finder in place of the module's own. A further recomputation written without the module, with 40-digit arithmetic where differences are small, agreed with every figure cited in this document to eight digits or better. What remains is the difference between the 2018 and 2022 CODATA constants. That run is not tracked.
+`omega/test_max_sphere_reference.py` repeats the field, power and maximum checks with SciPy's Bessel functions, NumPy's quadrature rule and SciPy's root finder in place of the module's own. A further recomputation written without the module, with 40-digit arithmetic where differences are small, agreed with every figure cited in this document to eight digits or better. What remains is the difference between the 2018 and 2022 CODATA constants. The energy balance with the sphere inside the ball was recomputed the same way, in 30-digit arithmetic, and closes to the last digit, with all five of its terms of comparable size. Those runs are not tracked.
 
-The receipt is the same on Python 3.12 and 3.13. On 3.10 and 3.11 four values differ at the level of roundoff, because `sum` changed in 3.12. `verify_receipts.py omega.max_sphere` passes on all four.
+The receipt is the same on Python 3.12 and 3.13. On 3.10 and 3.11 five values differ at the level of roundoff, because `sum` changed in 3.12. `verify_receipts.py omega.max_sphere` passes on all four.
 
 ## Findings
 
@@ -96,7 +100,9 @@ The motion is prescribed as rigid at every frequency. A solid moves that way onl
 
 Within that limit the two boundary conditions agree. The gain differs from one by at most `[receipt: omega/max_sphere_results.json :: rigid.surface_gain_deviation = 1.45e-8]`, and out to three radii the magnetic field differs from v × E/c² by at most `[receipt: omega/max_sphere_results.json :: rigid.convected_field_deviation = 7.25e-8]`. That is the field of charge carried along with its static field, which is the Lorentz transformation of an electrostatic field and holds for a body of any shape. The flux for translation is then ε₀E²v times the sine of the angle between the field and the velocity. The coefficient with equal speeds is `[receipt: omega/max_sphere_results.json :: rigid.combined_surface_coefficient = 1.0541]`.
 
-At the speed ceiling the vibration amplitude at this limit is `[receipt: omega/max_sphere_results.json :: rigid.amplitude_over_radius = 0.27700]` of the radius, and larger at lower frequency. The first-order expansion is therefore not what supports the rigid figures. They rest on the statement above: slow motion carries the static field with it at any amplitude, with corrections of order (kR)² and (v/c)². The first-order formulas reduce to exactly that field in this limit, which is why the module can evaluate them there. `omega/test_max_sphere_reference.py` checks the statement without any expansion, for bound charge at amplitudes of 0.3 and 1 radius, by summing the retarded field of every surface element: the departure from v × E/c² falls a hundredfold for each tenfold drop in kR. The conductor is not checked that way. Its first-order solution differs from the bound-charge one only at order (kR)².
+At the speed ceiling the vibration amplitude at this limit is `[receipt: omega/max_sphere_results.json :: rigid.amplitude_over_radius = 0.27700]` of the radius, and larger at lower frequency. The first-order expansion is therefore not what supports the rigid figures. They rest on the statement above: slow motion carries the static field with it at any amplitude, with corrections of order (kR)² and (v/c)². The first-order formulas reduce to exactly that field in this limit, which is why the module can evaluate them there. `omega/test_max_sphere_reference.py` checks the statement without any expansion, for bound charge, by summing the retarded field of every surface element. In mid-swing, at amplitudes of 0.3 and 1 radius, the departure of the magnetic field from v × E/c² falls a hundredfold for each tenfold drop in kR. At a turning point, where the shell is at rest and its acceleration is largest, the electric field is the Coulomb field of the shell where it now is plus a field set by the acceleration alone. That added field is the same at amplitudes of 0.01, 0.3 and 1 radius, and what is left over again falls a hundredfold for each tenfold drop in kR. So neither field of slow motion depends on how far the shell has moved.
+
+The conductor cannot be summed that way, because its surface charge is part of the answer. Its case rests on an argument that is checked in two places. The field a conductor must cancel along its surface is that acceleration field. Cancelling it takes an induced charge of −2σ(aR/c²) cos θ, where a is the acceleration, and the full conductor solution carries exactly that charge at low frequency: the ratio of the two is `[receipt: omega/max_sphere_results.json :: conductor.induced_charge_over_slow_limit = 1.0012]` at kR = 0.05, the difference being of order (kR)². Since the acceleration field does not depend on the amplitude, neither does the charge that screens it. This is a derivation supported by those two checks. It is not a solution for a conductor moved through a large amplitude.
 
 The larger gains in the table above need kR near one, thousands of times beyond the rigid limit.
 
@@ -136,18 +142,18 @@ The specification is in [PRIORITY_SPECS.md](PRIORITY_SPECS.md). Its acceptance, 
 
 1. Static limit: met. Biot–Savart quadrature reproduces the rotating sphere's field, the uniform interior value included, to better than 1e-9.
 2. Radiative limits: met for the small sphere. At kR = 10⁻³ the radiated power is `[receipt: omega/max_sphere_results.json :: bound.larmor_limit_ratio = 0.99999967]` of the Larmor power for bound charge and `[receipt: omega/max_sphere_results.json :: conductor.larmor_limit_ratio = 1.0000010]` for the conductor, the differences being the expected corrections of order (kR)². The clause about a flat face approaching the sheet result was mis-specified. A sphere has no flat face, and the sheet value E = μ₀cK/2 belongs to a sheet that radiates to both sides. The section above gives what was computed instead.
-3. Poynting's theorem: met in the cycle average, where the mechanical power fed to the sphere equals the radiated power, and at every instant in source-free shells on either side of the surface. It is not evaluated at every instant across the charged surface, because that balance is of second order and needs second-order fields. The solution has no mesh or time step to halve. The tests refine the quadrature instead.
+3. Poynting's theorem: met. In the cycle average the mechanical power fed to the sphere equals the radiated power. At every instant the theorem holds in source-free shells on either side of the surface, and in a ball that contains the sphere. The last of these was open in the first version of this document, which said it needed second-order fields. It does not. Split the field into the Coulomb field of the charge where it now is and the rest. The Coulomb part changes its energy in the ball at a rate known in closed form, because the ball is no longer centred on the charge. Its cross term with the rest reduces to a surface integral of first-order fields. The rest is regular on the surface, so its energy and its flux can be integrated straight across. The second-order fields enter only through their flux through a sphere, and the enclosed charge fixes that. The five terms then sum to the power fed in, to roundoff, for both boundary conditions, for balls of two sizes and at every phase tested. The solution has no mesh or time step to halve. The tests refine the quadrature instead.
 4. Peak flux reported: the tables above.
 
 **Falsification.** The condition reads: the flux claim is retired under Maxwell–Lorentz electrodynamics if the solved peak flux, for every charge density and speed a solid can sustain, stays more than ten orders of magnitude below the claimed value.
 
 - For the body the task names, a conducting sphere, the condition is met at every frequency and radius: `[receipt: omega/max_sphere_results.json :: conductor.ten_orders_met_everywhere = true]`.
-- For a solid moving rigidly, with either boundary condition, it is met: `[receipt: omega/max_sphere_results.json :: rigid.ten_orders_met = true]`.
+- For a sphere moving rigidly, with either boundary condition, it is met: `[receipt: omega/max_sphere_results.json :: rigid.ten_orders_met = true]`. It is met as well for the cones and for spheroids of any flattening ([MAX_CONE.md](MAX_CONE.md)).
 - For a hollow bound-charge shell driven in phase at any frequency, it is not met everywhere: `[receipt: omega/max_sphere_results.json :: bound.ten_orders_met_everywhere = false]`. It is met at the surface, `[receipt: omega/max_sphere_results.json :: bound.ten_orders_met_at_surface = true]`, and fails inside the shell beyond the frequency times radius given above.
 
 The condition bounds charge density and speed. It was written before the interior field was known, it puts no limit on frequency times size, and it does not say whether the third case counts. The row has not been retired here. That decision is the maintainer's.
 
-**Stop rule.** The rule reads: stop after the sphere if (3) closes and the peak flux respects the ceiling. Point (3) closes as described. The ceiling it refers to was not a ceiling, as the next section explains: the exact maximum is 1.5053 times it. With the exact maximum in its place the rule is reached. For translation within the rigid limit the cone cannot change the result, because the field there is the static field carried along whatever the shape: the flux is at most ε₀E²v for the largest field anywhere on the surface. The cone's spin is not covered by that argument, and the cone has not been solved.
+**Stop rule.** The rule reads: stop after the sphere if (3) closes and the peak flux respects the ceiling. Point (3) closes as described. The ceiling it refers to was not a ceiling, as the next section explains: the exact maximum is 1.5053 times it. With the exact maximum in its place the rule is reached. The cone has since been solved ([MAX_CONE.md](MAX_CONE.md)). It lowers the flux: its coefficient is `[receipt: omega/max_cone_results.json :: fitted.cones.half_angle_30.combined.coefficient = 0.53322]` at a half-angle of 30° and `[receipt: omega/max_cone_results.json :: fitted.cones.half_angle_15.combined.coefficient = 0.62280]` at 15°, against 1.0541 for the sphere. For translation that had to be so, because within the rigid limit the field is the static field carried along whatever the shape, and the flux is at most ε₀E²v for the largest field on the surface. For spin it did not have to be so, and it is not true of every shape: a flattened spheroid exceeds the sphere.
 
 ## Corrections to the first bound
 
@@ -164,7 +170,8 @@ Three receipt keys in `omega/priority_bounds_results.json` were renamed so that 
 - First order in the vibration amplitude and in v/c.
 - The motion is prescribed. Nothing here says how it is driven or what it costs to drive.
 - A perfect conductor and an ideal thin insulating shell. No conductivity, permittivity or strength is modelled. A real metal stops screening above its plasma frequency.
-- Uniform charge on a sphere. No other shape is solved.
+- Uniform charge on a sphere. Cones and spheroids are in [MAX_CONE.md](MAX_CONE.md), as conductors only.
+- The rigid figure for the conductor at large amplitude rests on the argument given under the rigid limit, not on a solution at large amplitude.
 - Classical electrodynamics in vacuum. A claim that rests on physics beyond Maxwell and Lorentz is not tested here. The PAIS row gives the size of the leading vacuum correction at this field.
 - The claimed 10³³ W/m² is the value recorded in [R34.md](R34.md). Reading equations 2–3 of the source against their own definitions is the PAIS row's task and is not done here.
 - The bound on the speed of sound leaves out the pressure term and so holds at ordinary pressures.

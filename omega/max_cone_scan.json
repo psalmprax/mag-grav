@@ -1,0 +1,1789 @@
+{
+ "half_angle_30": {
+  "half_angle_degrees": 30.0,
+  "tip_radius": 0.05,
+  "edge_radius": 0.1,
+  "nodes": 800,
+  "rigid_limit_coefficient": 0.5331350382475001,
+  "rows": [
+   {
+    "wavenumber_times_base_radius": 0.25,
+    "flux_coefficient": 0.5353284955078847,
+    "gain_over_rigid_limit": 1.0041142620593742,
+    "radiated_over_larmor": 1.042870373287681
+   },
+   {
+    "wavenumber_times_base_radius": 0.5,
+    "flux_coefficient": 0.5419859726681878,
+    "gain_over_rigid_limit": 1.0166016745959563,
+    "radiated_over_larmor": 1.1685097716272332
+   },
+   {
+    "wavenumber_times_base_radius": 0.75,
+    "flux_coefficient": 0.5504964677285973,
+    "gain_over_rigid_limit": 1.0325647879722313,
+    "radiated_over_larmor": 1.3199198838532225
+   },
+   {
+    "wavenumber_times_base_radius": 1.0,
+    "flux_coefficient": 0.54806957217249,
+    "gain_over_rigid_limit": 1.0280126663107383,
+    "radiated_over_larmor": 1.2410385214968214
+   },
+   {
+    "wavenumber_times_base_radius": 1.25,
+    "flux_coefficient": 0.5233993546550436,
+    "gain_over_rigid_limit": 0.9817388036913515,
+    "radiated_over_larmor": 0.768876170940009
+   },
+   {
+    "wavenumber_times_base_radius": 1.5,
+    "flux_coefficient": 0.4975577301757376,
+    "gain_over_rigid_limit": 0.9332677360904458,
+    "radiated_over_larmor": 0.34604668104270986
+   },
+   {
+    "wavenumber_times_base_radius": 1.75,
+    "flux_coefficient": 0.48558024248925324,
+    "gain_over_rigid_limit": 0.9108015936927217,
+    "radiated_over_larmor": 0.15240064015994215
+   },
+   {
+    "wavenumber_times_base_radius": 2.0,
+    "flux_coefficient": 0.48755706123841874,
+    "gain_over_rigid_limit": 0.9145095074619304,
+    "radiated_over_larmor": 0.0812698795538221
+   },
+   {
+    "wavenumber_times_base_radius": 2.25,
+    "flux_coefficient": 0.5005396557562103,
+    "gain_over_rigid_limit": 0.938860926120264,
+    "radiated_over_larmor": 0.052144254562185945
+   },
+   {
+    "wavenumber_times_base_radius": 2.5,
+    "flux_coefficient": 0.519988560635031,
+    "gain_over_rigid_limit": 0.9753411862486403,
+    "radiated_over_larmor": 0.03503641925656892
+   },
+   {
+    "wavenumber_times_base_radius": 2.75,
+    "flux_coefficient": 0.5420606039694581,
+    "gain_over_rigid_limit": 1.016741660332995,
+    "radiated_over_larmor": 0.02363085710346863
+   },
+   {
+    "wavenumber_times_base_radius": 3.0,
+    "flux_coefficient": 0.5622239719042285,
+    "gain_over_rigid_limit": 1.0545620369509916,
+    "radiated_over_larmor": 0.017625619467303608
+   },
+   {
+    "wavenumber_times_base_radius": 3.25,
+    "flux_coefficient": 0.5765046349705518,
+    "gain_over_rigid_limit": 1.0813482393984355,
+    "radiated_over_larmor": 0.016663813363091886
+   },
+   {
+    "wavenumber_times_base_radius": 3.5,
+    "flux_coefficient": 0.5852950189003616,
+    "gain_over_rigid_limit": 1.0978363395966615,
+    "radiated_over_larmor": 0.019482749557364402
+   },
+   {
+    "wavenumber_times_base_radius": 3.75,
+    "flux_coefficient": 0.5857459518105839,
+    "gain_over_rigid_limit": 1.098682153279635,
+    "radiated_over_larmor": 0.024286757851053446
+   },
+   {
+    "wavenumber_times_base_radius": 4.0,
+    "flux_coefficient": 0.5685246083080105,
+    "gain_over_rigid_limit": 1.06638012421176,
+    "radiated_over_larmor": 0.027728184190208206
+   },
+   {
+    "wavenumber_times_base_radius": 4.25,
+    "flux_coefficient": 0.529969152634315,
+    "gain_over_rigid_limit": 0.9940617566168755,
+    "radiated_over_larmor": 0.026336440594991555
+   },
+   {
+    "wavenumber_times_base_radius": 4.5,
+    "flux_coefficient": 0.48400949431649026,
+    "gain_over_rigid_limit": 0.9078553454440111,
+    "radiated_over_larmor": 0.020944758670594046
+   },
+   {
+    "wavenumber_times_base_radius": 4.75,
+    "flux_coefficient": 0.45153345123613386,
+    "gain_over_rigid_limit": 0.8469401161859411,
+    "radiated_over_larmor": 0.015305758208775659
+   },
+   {
+    "wavenumber_times_base_radius": 5.0,
+    "flux_coefficient": 0.4446817762958214,
+    "gain_over_rigid_limit": 0.8340884473801634,
+    "radiated_over_larmor": 0.011395813360598236
+   },
+   {
+    "wavenumber_times_base_radius": 5.25,
+    "flux_coefficient": 0.462231259174433,
+    "gain_over_rigid_limit": 0.8670059666193782,
+    "radiated_over_larmor": 0.008958549816873319
+   },
+   {
+    "wavenumber_times_base_radius": 5.5,
+    "flux_coefficient": 0.494305062970701,
+    "gain_over_rigid_limit": 0.9271667167019458,
+    "radiated_over_larmor": 0.007226198898417432
+   },
+   {
+    "wavenumber_times_base_radius": 5.75,
+    "flux_coefficient": 0.5310906220857295,
+    "gain_over_rigid_limit": 0.9961652939403667,
+    "radiated_over_larmor": 0.005876148844915335
+   },
+   {
+    "wavenumber_times_base_radius": 6.0,
+    "flux_coefficient": 0.5651366996278255,
+    "gain_over_rigid_limit": 1.0600254327412433,
+    "radiated_over_larmor": 0.004968772346539199
+   },
+   {
+    "wavenumber_times_base_radius": 6.25,
+    "flux_coefficient": 0.5906905406953104,
+    "gain_over_rigid_limit": 1.10795670574758,
+    "radiated_over_larmor": 0.004636990807437115
+   },
+   {
+    "wavenumber_times_base_radius": 6.5,
+    "flux_coefficient": 0.6050473151496376,
+    "gain_over_rigid_limit": 1.134885670126887,
+    "radiated_over_larmor": 0.00489122934360124
+   },
+   {
+    "wavenumber_times_base_radius": 6.75,
+    "flux_coefficient": 0.6057970797200888,
+    "gain_over_rigid_limit": 1.1362920015751363,
+    "radiated_over_larmor": 0.005554200581737743
+   },
+   {
+    "wavenumber_times_base_radius": 7.0,
+    "flux_coefficient": 0.5874466072652854,
+    "gain_over_rigid_limit": 1.1018720682780785,
+    "radiated_over_larmor": 0.006210053786197682
+   },
+   {
+    "wavenumber_times_base_radius": 7.25,
+    "flux_coefficient": 0.5469655088425767,
+    "gain_over_rigid_limit": 1.0259417776039248,
+    "radiated_over_larmor": 0.006337534249056972
+   },
+   {
+    "wavenumber_times_base_radius": 7.5,
+    "flux_coefficient": 0.49269898818735686,
+    "gain_over_rigid_limit": 0.9241542064219546,
+    "radiated_over_larmor": 0.005776215114525728
+   },
+   {
+    "wavenumber_times_base_radius": 7.75,
+    "flux_coefficient": 0.44360228374076555,
+    "gain_over_rigid_limit": 0.8320636460116315,
+    "radiated_over_larmor": 0.004873103447890366
+   },
+   {
+    "wavenumber_times_base_radius": 8.0,
+    "flux_coefficient": 0.41936961070995193,
+    "gain_over_rigid_limit": 0.7866104844440289,
+    "radiated_over_larmor": 0.004036885548177398
+   },
+   {
+    "wavenumber_times_base_radius": 8.25,
+    "flux_coefficient": 0.4279326995626048,
+    "gain_over_rigid_limit": 0.8026722478591688,
+    "radiated_over_larmor": 0.0034052010299322646
+   },
+   {
+    "wavenumber_times_base_radius": 8.5,
+    "flux_coefficient": 0.4610020573690297,
+    "gain_over_rigid_limit": 0.864700356000643,
+    "radiated_over_larmor": 0.0029202912441552847
+   },
+   {
+    "wavenumber_times_base_radius": 8.75,
+    "flux_coefficient": 0.5046103994998078,
+    "gain_over_rigid_limit": 0.9464964095373335,
+    "radiated_over_larmor": 0.0025235426075295255
+   },
+   {
+    "wavenumber_times_base_radius": 9.0,
+    "flux_coefficient": 0.5479054660636776,
+    "gain_over_rigid_limit": 1.0277048529106816,
+    "radiated_over_larmor": 0.0022233600514059665
+   },
+   {
+    "wavenumber_times_base_radius": 9.25,
+    "flux_coefficient": 0.5833967619305345,
+    "gain_over_rigid_limit": 1.094275783951947,
+    "radiated_over_larmor": 0.0020606286790436036
+   },
+   {
+    "wavenumber_times_base_radius": 9.5,
+    "flux_coefficient": 0.6062375341199596,
+    "gain_over_rigid_limit": 1.1371181607435878,
+    "radiated_over_larmor": 0.0020595137709550817
+   },
+   {
+    "wavenumber_times_base_radius": 9.75,
+    "flux_coefficient": 0.6131515190744675,
+    "gain_over_rigid_limit": 1.1500867042803908,
+    "radiated_over_larmor": 0.002195030485930468
+   },
+   {
+    "wavenumber_times_base_radius": 10.0,
+    "flux_coefficient": 0.6003291166338777,
+    "gain_over_rigid_limit": 1.1260357574832358,
+    "radiated_over_larmor": 0.0023771428597013813
+   },
+   {
+    "wavenumber_times_base_radius": 10.25,
+    "flux_coefficient": 0.5652743367948446,
+    "gain_over_rigid_limit": 1.0602835984162502,
+    "radiated_over_larmor": 0.002472238205236525
+   },
+   {
+    "wavenumber_times_base_radius": 10.5,
+    "flux_coefficient": 0.5124220834741354,
+    "gain_over_rigid_limit": 0.9611487647830249,
+    "radiated_over_larmor": 0.002393618435553726
+   },
+   {
+    "wavenumber_times_base_radius": 10.75,
+    "flux_coefficient": 0.45556198993714153,
+    "gain_over_rigid_limit": 0.8544964357147609,
+    "radiated_over_larmor": 0.0021738348035055944
+   },
+   {
+    "wavenumber_times_base_radius": 11.0,
+    "flux_coefficient": 0.41455145285291384,
+    "gain_over_rigid_limit": 0.7775730783247911,
+    "radiated_over_larmor": 0.0019130926192888601
+   },
+   {
+    "wavenumber_times_base_radius": 11.25,
+    "flux_coefficient": 0.4055609321044011,
+    "gain_over_rigid_limit": 0.7607095820179903,
+    "radiated_over_larmor": 0.0016814158709333401
+   },
+   {
+    "wavenumber_times_base_radius": 11.5,
+    "flux_coefficient": 0.42860143457813543,
+    "gain_over_rigid_limit": 0.8039265923827043,
+    "radiated_over_larmor": 0.0014901510313840623
+   },
+   {
+    "wavenumber_times_base_radius": 11.75,
+    "flux_coefficient": 0.470360581707256,
+    "gain_over_rigid_limit": 0.8822541156803466,
+    "radiated_over_larmor": 0.0013286317151982514
+   },
+   {
+    "wavenumber_times_base_radius": 12.0,
+    "flux_coefficient": 0.5170880397900276,
+    "gain_over_rigid_limit": 0.9699006868687124,
+    "radiated_over_larmor": 0.0011971658927911902
+   },
+   {
+    "wavenumber_times_base_radius": 12.25,
+    "flux_coefficient": 0.5592866040418557,
+    "gain_over_rigid_limit": 1.0490524237167378,
+    "radiated_over_larmor": 0.0011086659454688933
+   },
+   {
+    "wavenumber_times_base_radius": 12.5,
+    "flux_coefficient": 0.5905997003740082,
+    "gain_over_rigid_limit": 1.1077863167939659,
+    "radiated_over_larmor": 0.0010757267891780744
+   },
+   {
+    "wavenumber_times_base_radius": 12.75,
+    "flux_coefficient": 0.6065069627892982,
+    "gain_over_rigid_limit": 1.1376235273955795,
+    "radiated_over_larmor": 0.0010975571330895022
+   },
+   {
+    "wavenumber_times_base_radius": 13.0,
+    "flux_coefficient": 0.6031872982726144,
+    "gain_over_rigid_limit": 1.1313968413244555,
+    "radiated_over_larmor": 0.0011514164547720182
+   },
+   {
+    "wavenumber_times_base_radius": 13.25,
+    "flux_coefficient": 0.5781574312078219,
+    "gain_over_rigid_limit": 1.084448384987634,
+    "radiated_over_larmor": 0.0011951093962623363
+   },
+   {
+    "wavenumber_times_base_radius": 13.5,
+    "flux_coefficient": 0.533473134121788,
+    "gain_over_rigid_limit": 1.0006341655491249,
+    "radiated_over_larmor": 0.0011897435000959068
+   },
+   {
+    "wavenumber_times_base_radius": 13.75,
+    "flux_coefficient": 0.47816339181885076,
+    "gain_over_rigid_limit": 0.8968898262448668,
+    "radiated_over_larmor": 0.0011278853998170249
+   },
+   {
+    "wavenumber_times_base_radius": 14.0,
+    "flux_coefficient": 0.4278468463707956,
+    "gain_over_rigid_limit": 0.8025112132513302,
+    "radiated_over_larmor": 0.0010334799953199353
+   },
+   {
+    "wavenumber_times_base_radius": 14.25,
+    "flux_coefficient": 0.40061957297370154,
+    "gain_over_rigid_limit": 0.7514410875912452,
+    "radiated_over_larmor": 0.0009354202993102024
+   },
+   {
+    "wavenumber_times_base_radius": 14.5,
+    "flux_coefficient": 0.4058518898463393,
+    "gain_over_rigid_limit": 0.761255330695276,
+    "radiated_over_larmor": 0.0008475752921761646
+   },
+   {
+    "wavenumber_times_base_radius": 14.75,
+    "flux_coefficient": 0.4369896885957275,
+    "gain_over_rigid_limit": 0.8196604185539602,
+    "radiated_over_larmor": 0.0007710168559240928
+   },
+   {
+    "wavenumber_times_base_radius": 15.0,
+    "flux_coefficient": 0.48030930900125096,
+    "gain_over_rigid_limit": 0.9009149175040235,
+    "radiated_over_larmor": 0.0007057283220459049
+   },
+   {
+    "wavenumber_times_base_radius": 15.25,
+    "flux_coefficient": 0.5244088191425997,
+    "gain_over_rigid_limit": 0.9836322535964156,
+    "radiated_over_larmor": 0.000655739183832937
+   },
+   {
+    "wavenumber_times_base_radius": 15.5,
+    "flux_coefficient": 0.5615733316320285,
+    "gain_over_rigid_limit": 1.0533416326903022,
+    "radiated_over_larmor": 0.0006267127924510991
+   },
+   {
+    "wavenumber_times_base_radius": 15.75,
+    "flux_coefficient": 0.5862541526925166,
+    "gain_over_rigid_limit": 1.099635384347702,
+    "radiated_over_larmor": 0.0006211058368112785
+   },
+   {
+    "wavenumber_times_base_radius": 16.0,
+    "flux_coefficient": 0.5939300200763122,
+    "gain_over_rigid_limit": 1.1140329887689524,
+    "radiated_over_larmor": 0.0006337424270109139
+   },
+   {
+    "wavenumber_times_base_radius": 16.25,
+    "flux_coefficient": 0.5814049208307696,
+    "gain_over_rigid_limit": 1.0905396927989206,
+    "radiated_over_larmor": 0.0006505402211186931
+   },
+   {
+    "wavenumber_times_base_radius": 16.5,
+    "flux_coefficient": 0.5488837194291032,
+    "gain_over_rigid_limit": 1.0295397601954124,
+    "radiated_over_larmor": 0.0006543813512493915
+   },
+   {
+    "wavenumber_times_base_radius": 16.75,
+    "flux_coefficient": 0.5018878073493676,
+    "gain_over_rigid_limit": 0.9413896505454844,
+    "radiated_over_larmor": 0.0006360785797563226
+   },
+   {
+    "wavenumber_times_base_radius": 17.0,
+    "flux_coefficient": 0.45137702636745697,
+    "gain_over_rigid_limit": 0.8466467104679618,
+    "radiated_over_larmor": 0.0005993719557332615
+   },
+   {
+    "wavenumber_times_base_radius": 17.25,
+    "flux_coefficient": 0.4124103716817652,
+    "gain_over_rigid_limit": 0.7735570579593191,
+    "radiated_over_larmor": 0.0005549290160257075
+   },
+   {
+    "wavenumber_times_base_radius": 17.5,
+    "flux_coefficient": 0.39862157175993024,
+    "gain_over_rigid_limit": 0.747693441928452,
+    "radiated_over_larmor": 0.0005113556909796369
+   },
+   {
+    "wavenumber_times_base_radius": 17.75,
+    "flux_coefficient": 0.41265281905178886,
+    "gain_over_rigid_limit": 0.7740118158585947,
+    "radiated_over_larmor": 0.00047192953950275844
+   },
+   {
+    "wavenumber_times_base_radius": 18.0,
+    "flux_coefficient": 0.4455661436820871,
+    "gain_over_rigid_limit": 0.8357472529787839,
+    "radiated_over_larmor": 0.0004373023331698027
+   },
+   {
+    "wavenumber_times_base_radius": 18.25,
+    "flux_coefficient": 0.48580172307328157,
+    "gain_over_rigid_limit": 0.9112170242462198,
+    "radiated_over_larmor": 0.0004086810880707466
+   },
+   {
+    "wavenumber_times_base_radius": 18.5,
+    "flux_coefficient": 0.5244593926814966,
+    "gain_over_rigid_limit": 0.9837271142513504,
+    "radiated_over_larmor": 0.000388313285292714
+   },
+   {
+    "wavenumber_times_base_radius": 18.75,
+    "flux_coefficient": 0.5551642871591307,
+    "gain_over_rigid_limit": 1.0413202046971894,
+    "radiated_over_larmor": 0.00037805733069124067
+   },
+   {
+    "wavenumber_times_base_radius": 19.0,
+    "flux_coefficient": 0.5727461882828923,
+    "gain_over_rigid_limit": 1.074298530754235,
+    "radiated_over_larmor": 0.00037736766277432265
+   },
+   {
+    "wavenumber_times_base_radius": 19.25,
+    "flux_coefficient": 0.5730599655900396,
+    "gain_over_rigid_limit": 1.0748870820304348,
+    "radiated_over_larmor": 0.00038185983504508925
+   },
+   {
+    "wavenumber_times_base_radius": 19.5,
+    "flux_coefficient": 0.5544937770861067,
+    "gain_over_rigid_limit": 1.0400625307029456,
+    "radiated_over_larmor": 0.0003843172754173988
+   },
+   {
+    "wavenumber_times_base_radius": 19.75,
+    "flux_coefficient": 0.5197339032285744,
+    "gain_over_rigid_limit": 0.9748635260158901,
+    "radiated_over_larmor": 0.0003787169825710586
+   },
+   {
+    "wavenumber_times_base_radius": 20.0,
+    "flux_coefficient": 0.47601477739353054,
+    "gain_over_rigid_limit": 0.8928596757742036,
+    "radiated_over_larmor": 0.00036386326744539794
+   },
+   {
+    "wavenumber_times_base_radius": 20.25,
+    "flux_coefficient": 0.4342579956909648,
+    "gain_over_rigid_limit": 0.8145365893009773,
+    "radiated_over_larmor": 0.00034298240935719346
+   },
+   {
+    "wavenumber_times_base_radius": 20.5,
+    "flux_coefficient": 0.4070126444448951,
+    "gain_over_rigid_limit": 0.7634325550667437,
+    "radiated_over_larmor": 0.00032041110841549944
+   },
+   {
+    "wavenumber_times_base_radius": 20.75,
+    "flux_coefficient": 0.40269235677614706,
+    "gain_over_rigid_limit": 0.7553290027604659,
+    "radiated_over_larmor": 0.00029895823116968327
+   },
+   {
+    "wavenumber_times_base_radius": 21.0,
+    "flux_coefficient": 0.41997817446142016,
+    "gain_over_rigid_limit": 0.7877519658845823,
+    "radiated_over_larmor": 0.0002796835946959121
+   },
+   {
+    "wavenumber_times_base_radius": 21.25,
+    "flux_coefficient": 0.45055114190997353,
+    "gain_over_rigid_limit": 0.8450976011462443,
+    "radiated_over_larmor": 0.0002630844138152345
+   },
+   {
+    "wavenumber_times_base_radius": 21.5,
+    "flux_coefficient": 0.48550270289288416,
+    "gain_over_rigid_limit": 0.9106561528741555,
+    "radiated_over_larmor": 0.00024991997062810695
+   },
+   {
+    "wavenumber_times_base_radius": 21.75,
+    "flux_coefficient": 0.5178849672193938,
+    "gain_over_rigid_limit": 0.9713954815683552,
+    "radiated_over_larmor": 0.00024110571349644766
+   },
+   {
+    "wavenumber_times_base_radius": 22.0,
+    "flux_coefficient": 0.5421278357349854,
+    "gain_over_rigid_limit": 1.0168677667801502,
+    "radiated_over_larmor": 0.00023699115706655175
+   },
+   {
+    "wavenumber_times_base_radius": 22.25,
+    "flux_coefficient": 0.5534107450279474,
+    "gain_over_rigid_limit": 1.0380310902976793,
+    "radiated_over_larmor": 0.00023648816805112933
+   },
+   {
+    "wavenumber_times_base_radius": 22.5,
+    "flux_coefficient": 0.5485377039759385,
+    "gain_over_rigid_limit": 1.0288907399128548,
+    "radiated_over_larmor": 0.0002368442723169298
+   },
+   {
+    "wavenumber_times_base_radius": 22.75,
+    "flux_coefficient": 0.5276422851793612,
+    "gain_over_rigid_limit": 0.9896972574036881,
+    "radiated_over_larmor": 0.00023482631618265205
+   },
+   {
+    "wavenumber_times_base_radius": 23.0,
+    "flux_coefficient": 0.4948582651624645,
+    "gain_over_rigid_limit": 0.9282043566094297,
+    "radiated_over_larmor": 0.00022862658543369968
+   },
+   {
+    "wavenumber_times_base_radius": 23.25,
+    "flux_coefficient": 0.4575885576596147,
+    "gain_over_rigid_limit": 0.8582976635033804,
+    "radiated_over_larmor": 0.00021866350115728209
+   },
+   {
+    "wavenumber_times_base_radius": 23.5,
+    "flux_coefficient": 0.42533796054043127,
+    "gain_over_rigid_limit": 0.7978053026463708,
+    "radiated_over_larmor": 0.0002067284526265509
+   },
+   {
+    "wavenumber_times_base_radius": 23.75,
+    "flux_coefficient": 0.40731208535989694,
+    "gain_over_rigid_limit": 0.7639942156096076,
+    "radiated_over_larmor": 0.00019461422570119248
+   },
+   {
+    "wavenumber_times_base_radius": 24.0,
+    "flux_coefficient": 0.40794710383891875,
+    "gain_over_rigid_limit": 0.7651853181135982,
+    "radiated_over_larmor": 0.00018338073985195387
+   },
+   {
+    "wavenumber_times_base_radius": 24.25,
+    "flux_coefficient": 0.4246445369858192,
+    "gain_over_rigid_limit": 0.7965046498945062,
+    "radiated_over_larmor": 0.00017347514021069687
+   },
+   {
+    "wavenumber_times_base_radius": 24.5,
+    "flux_coefficient": 0.4508548737435013,
+    "gain_over_rigid_limit": 0.8456673101537899,
+    "radiated_over_larmor": 0.00016517341471214457
+   },
+   {
+    "wavenumber_times_base_radius": 24.75,
+    "flux_coefficient": 0.4799516557018409,
+    "gain_over_rigid_limit": 0.9002440681436331,
+    "radiated_over_larmor": 0.0001588132373254756
+   },
+   {
+    "wavenumber_times_base_radius": 25.0,
+    "flux_coefficient": 0.5063120878922116,
+    "gain_over_rigid_limit": 0.9496882620143298,
+    "radiated_over_larmor": 0.0001546778948952781
+   },
+   {
+    "wavenumber_times_base_radius": 25.25,
+    "flux_coefficient": 0.5248875371417143,
+    "gain_over_rigid_limit": 0.9845301836981178,
+    "radiated_over_larmor": 0.00015262890149823726
+   },
+   {
+    "wavenumber_times_base_radius": 25.5,
+    "flux_coefficient": 0.5314637605476642,
+    "gain_over_rigid_limit": 0.9968651887796952,
+    "radiated_over_larmor": 0.00015177590643949593
+   },
+   {
+    "wavenumber_times_base_radius": 25.75,
+    "flux_coefficient": 0.5240468577762704,
+    "gain_over_rigid_limit": 0.9829533236061467,
+    "radiated_over_larmor": 0.0001506402114384757
+   },
+   {
+    "wavenumber_times_base_radius": 26.0,
+    "flux_coefficient": 0.5039771365596106,
+    "gain_over_rigid_limit": 0.9453085998929349,
+    "radiated_over_larmor": 0.00014791064858898464
+   },
+   {
+    "wavenumber_times_base_radius": 26.25,
+    "flux_coefficient": 0.47568292546146124,
+    "gain_over_rigid_limit": 0.8922372219712044,
+    "radiated_over_larmor": 0.0001431543479023264
+   },
+   {
+    "wavenumber_times_base_radius": 26.5,
+    "flux_coefficient": 0.4457011646171823,
+    "gain_over_rigid_limit": 0.8360005113943986,
+    "radiated_over_larmor": 0.00013685763849309392
+   },
+   {
+    "wavenumber_times_base_radius": 26.75,
+    "flux_coefficient": 0.4215123814317246,
+    "gain_over_rigid_limit": 0.7906296738951974,
+    "radiated_over_larmor": 0.00012992436211566705
+   },
+   {
+    "wavenumber_times_base_radius": 27.0,
+    "flux_coefficient": 0.40936598912696803,
+    "gain_over_rigid_limit": 0.7678467175457447,
+    "radiated_over_larmor": 0.00012314777479071812
+   },
+   {
+    "wavenumber_times_base_radius": 27.25,
+    "flux_coefficient": 0.41148026159944795,
+    "gain_over_rigid_limit": 0.7718124529050824,
+    "radiated_over_larmor": 0.0001169904303546166
+   },
+   {
+    "wavenumber_times_base_radius": 27.5,
+    "flux_coefficient": 0.42549983402285396,
+    "gain_over_rigid_limit": 0.7981089283149346,
+    "radiated_over_larmor": 0.00011166416793570893
+   },
+   {
+    "wavenumber_times_base_radius": 27.75,
+    "flux_coefficient": 0.4467646079376754,
+    "gain_over_rigid_limit": 0.8379952092555424,
+    "radiated_over_larmor": 0.0001072989547867617
+   },
+   {
+    "wavenumber_times_base_radius": 28.0,
+    "flux_coefficient": 0.4703594359045676,
+    "gain_over_rigid_limit": 0.882251966501234,
+    "radiated_over_larmor": 0.00010401846507637363
+   },
+   {
+    "wavenumber_times_base_radius": 28.25,
+    "flux_coefficient": 0.4915243837248667,
+    "gain_over_rigid_limit": 0.9219510038968471,
+    "radiated_over_larmor": 0.0001018597906509558
+   },
+   {
+    "wavenumber_times_base_radius": 28.5,
+    "flux_coefficient": 0.505719663697756,
+    "gain_over_rigid_limit": 0.9485770534987481,
+    "radiated_over_larmor": 0.00010059587853223675
+   },
+   {
+    "wavenumber_times_base_radius": 28.75,
+    "flux_coefficient": 0.5095365727443403,
+    "gain_over_rigid_limit": 0.9557364198370234,
+    "radiated_over_larmor": 9.965259166281241e-05
+   },
+   {
+    "wavenumber_times_base_radius": 29.0,
+    "flux_coefficient": 0.5019480573908022,
+    "gain_over_rigid_limit": 0.941502661390978,
+    "radiated_over_larmor": 9.830297739906543e-05
+   },
+   {
+    "wavenumber_times_base_radius": 29.25,
+    "flux_coefficient": 0.4846891770443136,
+    "gain_over_rigid_limit": 0.9091302245629255,
+    "radiated_over_larmor": 9.603824214426427e-05
+   },
+   {
+    "wavenumber_times_base_radius": 29.5,
+    "flux_coefficient": 0.4616647345634794,
+    "gain_over_rigid_limit": 0.865943337884985,
+    "radiated_over_larmor": 9.27946055685959e-05
+   },
+   {
+    "wavenumber_times_base_radius": 29.75,
+    "flux_coefficient": 0.4381335080532035,
+    "gain_over_rigid_limit": 0.8218058777254975,
+    "radiated_over_larmor": 8.888638314274804e-05
+   },
+   {
+    "wavenumber_times_base_radius": 30.0,
+    "flux_coefficient": 0.4196767597518681,
+    "gain_over_rigid_limit": 0.7871866031004312,
+    "radiated_over_larmor": 8.476929241452562e-05
+   },
+   {
+    "wavenumber_times_base_radius": 30.25,
+    "flux_coefficient": 0.4105161406272863,
+    "gain_over_rigid_limit": 0.7700040537135175,
+    "radiated_over_larmor": 8.08262618472141e-05
+   },
+   {
+    "wavenumber_times_base_radius": 30.5,
+    "flux_coefficient": 0.41197497294401214,
+    "gain_over_rigid_limit": 0.772740381683109,
+    "radiated_over_larmor": 7.728550102380479e-05
+   },
+   {
+    "wavenumber_times_base_radius": 30.75,
+    "flux_coefficient": 0.4225422207500149,
+    "gain_over_rigid_limit": 0.7925613408171006,
+    "radiated_over_larmor": 7.425799792031078e-05
+   },
+   {
+    "wavenumber_times_base_radius": 31.0,
+    "flux_coefficient": 0.4391576342235956,
+    "gain_over_rigid_limit": 0.8237268285107968,
+    "radiated_over_larmor": 7.18077271552107e-05
+   },
+   {
+    "wavenumber_times_base_radius": 31.25,
+    "flux_coefficient": 0.45809300343640297,
+    "gain_over_rigid_limit": 0.8592438511305274,
+    "radiated_over_larmor": 6.997421373435886e-05
+   },
+   {
+    "wavenumber_times_base_radius": 31.5,
+    "flux_coefficient": 0.4752104536867671,
+    "gain_over_rigid_limit": 0.8913510078963478,
+    "radiated_over_larmor": 6.872105393502514e-05
+   },
+   {
+    "wavenumber_times_base_radius": 31.75,
+    "flux_coefficient": 0.4865430618746554,
+    "gain_over_rigid_limit": 0.9126075515013984,
+    "radiated_over_larmor": 6.786087079752966e-05
+   },
+   {
+    "wavenumber_times_base_radius": 32.0,
+    "flux_coefficient": 0.48940550370129093,
+    "gain_over_rigid_limit": 0.9179766261659427,
+    "radiated_over_larmor": 6.705924716960161e-05
+   },
+   {
+    "wavenumber_times_base_radius": 32.25,
+    "flux_coefficient": 0.48320848962837026,
+    "gain_over_rigid_limit": 0.9063529030407637,
+    "radiated_over_larmor": 6.596182728801366e-05
+   },
+   {
+    "wavenumber_times_base_radius": 32.5,
+    "flux_coefficient": 0.46943528395355155,
+    "gain_over_rigid_limit": 0.8805185370983311,
+    "radiated_over_larmor": 6.435628496003412e-05
+   },
+   {
+    "wavenumber_times_base_radius": 32.75,
+    "flux_coefficient": 0.4511597348002838,
+    "gain_over_rigid_limit": 0.8462391372424477,
+    "radiated_over_larmor": 6.22472562115837e-05
+   },
+   {
+    "wavenumber_times_base_radius": 33.0,
+    "flux_coefficient": 0.43245935724545204,
+    "gain_over_rigid_limit": 0.8111628878623602,
+    "radiated_over_larmor": 5.981246385002427e-05
+   },
+   {
+    "wavenumber_times_base_radius": 33.25,
+    "flux_coefficient": 0.4175038222202143,
+    "gain_over_rigid_limit": 0.7831108298426904,
+    "radiated_over_larmor": 5.729233624092904e-05
+   },
+   {
+    "wavenumber_times_base_radius": 33.5,
+    "flux_coefficient": 0.4093480667787717,
+    "gain_over_rigid_limit": 0.7678131006440022,
+    "radiated_over_larmor": 5.48903539206944e-05
+   },
+   {
+    "wavenumber_times_base_radius": 33.75,
+    "flux_coefficient": 0.40916693892403744,
+    "gain_over_rigid_limit": 0.7674733595995387,
+    "radiated_over_larmor": 5.273485095899884e-05
+   },
+   {
+    "wavenumber_times_base_radius": 34.0,
+    "flux_coefficient": 0.4163850368133062,
+    "gain_over_rigid_limit": 0.7810123269744758,
+    "radiated_over_larmor": 5.0896226603079076e-05
+   },
+   {
+    "wavenumber_times_base_radius": 34.25,
+    "flux_coefficient": 0.4291331823132224,
+    "gain_over_rigid_limit": 0.8049239902217863,
+    "radiated_over_larmor": 4.941588604598531e-05
+   },
+   {
+    "wavenumber_times_base_radius": 34.5,
+    "flux_coefficient": 0.44448320340554864,
+    "gain_over_rigid_limit": 0.8337159847280641,
+    "radiated_over_larmor": 4.83076144071809e-05
+   },
+   {
+    "wavenumber_times_base_radius": 34.75,
+    "flux_coefficient": 0.45881219912436105,
+    "gain_over_rigid_limit": 0.8605928446056555,
+    "radiated_over_larmor": 4.7527134058610717e-05
+   },
+   {
+    "wavenumber_times_base_radius": 35.0,
+    "flux_coefficient": 0.4686793764473295,
+    "gain_over_rigid_limit": 0.8791006833614864,
+    "radiated_over_larmor": 4.694509973776604e-05
+   },
+   {
+    "wavenumber_times_base_radius": 35.25,
+    "flux_coefficient": 0.47180845808597477,
+    "gain_over_rigid_limit": 0.8849698936256083,
+    "radiated_over_larmor": 4.636700439166795e-05
+   },
+   {
+    "wavenumber_times_base_radius": 35.5,
+    "flux_coefficient": 0.4675656668578034,
+    "gain_over_rigid_limit": 0.8770117011906895,
+    "radiated_over_larmor": 4.5602318939264953e-05
+   },
+   {
+    "wavenumber_times_base_radius": 35.75,
+    "flux_coefficient": 0.45692923679785663,
+    "gain_over_rigid_limit": 0.8570609770835095,
+    "radiated_over_larmor": 4.4540159886139515e-05
+   },
+   {
+    "wavenumber_times_base_radius": 36.0,
+    "flux_coefficient": 0.44224453487815824,
+    "gain_over_rigid_limit": 0.8295169200131483,
+    "radiated_over_larmor": 4.3185049035625265e-05
+   },
+   {
+    "wavenumber_times_base_radius": 36.25,
+    "flux_coefficient": 0.42672824835909234,
+    "gain_over_rigid_limit": 0.8004130618798122,
+    "radiated_over_larmor": 4.163650907102137e-05
+   },
+   {
+    "wavenumber_times_base_radius": 36.5,
+    "flux_coefficient": 0.4136371306953962,
+    "gain_over_rigid_limit": 0.7758580866399016,
+    "radiated_over_larmor": 4.003108140150629e-05
+   },
+   {
+    "wavenumber_times_base_radius": 36.75,
+    "flux_coefficient": 0.4054195562541349,
+    "gain_over_rigid_limit": 0.760444403704573,
+    "radiated_over_larmor": 3.8489410987191406e-05
+   },
+   {
+    "wavenumber_times_base_radius": 37.0,
+    "flux_coefficient": 0.40345367492947753,
+    "gain_over_rigid_limit": 0.7567570052339725,
+    "radiated_over_larmor": 3.709499218792347e-05
+   },
+   {
+    "wavenumber_times_base_radius": 37.25,
+    "flux_coefficient": 0.4079361408717346,
+    "gain_over_rigid_limit": 0.7651647549046593,
+    "radiated_over_larmor": 3.590255019185468e-05
+   },
+   {
+    "wavenumber_times_base_radius": 37.5,
+    "flux_coefficient": 0.4177976881457355,
+    "gain_over_rigid_limit": 0.7836620333923336,
+    "radiated_over_larmor": 3.494679688116191e-05
+   },
+   {
+    "wavenumber_times_base_radius": 37.75,
+    "flux_coefficient": 0.4306540892789217,
+    "gain_over_rigid_limit": 0.8077767514484705,
+    "radiated_over_larmor": 3.4236474882012507e-05
+   },
+   {
+    "wavenumber_times_base_radius": 38.0,
+    "flux_coefficient": 0.44330207135377026,
+    "gain_over_rigid_limit": 0.8315005384207628,
+    "radiated_over_larmor": 3.373713304622371e-05
+   },
+   {
+    "wavenumber_times_base_radius": 38.25,
+    "flux_coefficient": 0.45264670753579117,
+    "gain_over_rigid_limit": 0.8490282481221139,
+    "radiated_over_larmor": 3.336196948567319e-05
+   },
+   {
+    "wavenumber_times_base_radius": 38.5,
+    "flux_coefficient": 0.4564955680948748,
+    "gain_over_rigid_limit": 0.8562475458290052,
+    "radiated_over_larmor": 3.298754816324219e-05
+   },
+   {
+    "wavenumber_times_base_radius": 38.75,
+    "flux_coefficient": 0.45396417268190964,
+    "gain_over_rigid_limit": 0.8514994140587013,
+    "radiated_over_larmor": 3.2493190889567806e-05
+   },
+   {
+    "wavenumber_times_base_radius": 39.0,
+    "flux_coefficient": 0.4456148727397632,
+    "gain_over_rigid_limit": 0.8358386539451063,
+    "radiated_over_larmor": 3.1805537874641634e-05
+   },
+   {
+    "wavenumber_times_base_radius": 39.25,
+    "flux_coefficient": 0.43332706309424884,
+    "gain_over_rigid_limit": 0.8127904414586293,
+    "radiated_over_larmor": 3.092325104301412e-05
+   },
+   {
+    "wavenumber_times_base_radius": 39.5,
+    "flux_coefficient": 0.4197474218263968,
+    "gain_over_rigid_limit": 0.7873191437692287,
+    "radiated_over_larmor": 2.990539714339369e-05
+   },
+   {
+    "wavenumber_times_base_radius": 39.75,
+    "flux_coefficient": 0.4075518286500179,
+    "gain_over_rigid_limit": 0.764443901473266,
+    "radiated_over_larmor": 2.8836582118296508e-05
+   },
+   {
+    "wavenumber_times_base_radius": 40.0,
+    "flux_coefficient": 0.3989611310311655,
+    "gain_over_rigid_limit": 0.7483303523674122,
+    "radiated_over_larmor": 2.7795652087201037e-05
+   }
+  ],
+  "largest_flux_coefficient": 0.6131515190744675,
+  "largest_gain": 1.1500867042803908,
+  "largest_at_wavenumber_times_base_radius": 9.75,
+  "tops": [
+   {
+    "around": 9.75,
+    "rows": [
+     {
+      "wavenumber_times_base_radius": 9.55,
+      "flux_coefficient": 0.6090017814084695,
+      "gain_over_rigid_limit": 1.142303052169213
+     },
+     {
+      "wavenumber_times_base_radius": 9.6,
+      "flux_coefficient": 0.6111061156735962,
+      "gain_over_rigid_limit": 1.1462501464589525
+     },
+     {
+      "wavenumber_times_base_radius": 9.65,
+      "flux_coefficient": 0.6125210158986739,
+      "gain_over_rigid_limit": 1.1489040711188825
+     },
+     {
+      "wavenumber_times_base_radius": 9.7,
+      "flux_coefficient": 0.613214263928467,
+      "gain_over_rigid_limit": 1.1502043946393021
+     },
+     {
+      "wavenumber_times_base_radius": 9.75,
+      "flux_coefficient": 0.6131515190744675,
+      "gain_over_rigid_limit": 1.1500867042803908
+     },
+     {
+      "wavenumber_times_base_radius": 9.8,
+      "flux_coefficient": 0.612297446405627,
+      "gain_over_rigid_limit": 1.1484847224041894
+     },
+     {
+      "wavenumber_times_base_radius": 9.85,
+      "flux_coefficient": 0.6106173570459191,
+      "gain_over_rigid_limit": 1.1453333831764572
+     },
+     {
+      "wavenumber_times_base_radius": 9.9,
+      "flux_coefficient": 0.6080792741093842,
+      "gain_over_rigid_limit": 1.140572707635645
+     },
+     {
+      "wavenumber_times_base_radius": 9.95,
+      "flux_coefficient": 0.6046562983395615,
+      "gain_over_rigid_limit": 1.1341522409166038
+     }
+    ],
+    "largest_flux_coefficient": 0.613214263928467,
+    "largest_gain": 1.1502043946393021,
+    "largest_at_wavenumber_times_base_radius": 9.7
+   }
+  ],
+  "finer_body": {
+   "nodes": 1200,
+   "rigid_limit_coefficient": 0.5331350516153058,
+   "rows": [
+    {
+     "nodes": 1200,
+     "wavenumber_times_base_radius": 0.02,
+     "flux_coefficient": 0.5331467081926927,
+     "at_rho": 0.036326705294739324,
+     "at_z": 1.69320224704366,
+     "gain_over_rigid_limit": 1.000021864211238,
+     "radiated_over_larmor": 1.000264994199276,
+     "surface_radiated_over_larmor": 1.0002557504792384,
+     "mechanical_over_larmor": 1.0002693171275956,
+     "power_balance_residual": 4.32178307208877e-06,
+     "boundary_residual": 0.0003218288178130671
+    },
+    {
+     "nodes": 1200,
+     "wavenumber_times_base_radius": 9.72,
+     "flux_coefficient": 0.6133370539483326,
+     "at_rho": 0.036834730158829064,
+     "at_z": 1.6926570067955435,
+     "gain_over_rigid_limit": 1.1504346827131864,
+     "radiated_over_larmor": 0.002173976210762585,
+     "surface_radiated_over_larmor": 0.0021739929147023547,
+     "mechanical_over_larmor": 0.0021739819466440936,
+     "power_balance_residual": 2.6384288292028113e-06,
+     "boundary_residual": 0.00032188270339814345
+    }
+   ]
+  }
+ },
+ "half_angle_15": {
+  "half_angle_degrees": 15.0,
+  "tip_radius": 0.05,
+  "edge_radius": 0.1,
+  "nodes": 800,
+  "rigid_limit_coefficient": 0.6227796318819658,
+  "rows": [
+   {
+    "wavenumber_times_base_radius": 0.25,
+    "flux_coefficient": 0.6276240848513218,
+    "gain_over_rigid_limit": 1.0077787594862675,
+    "radiated_over_larmor": 1.2286812460195649
+   },
+   {
+    "wavenumber_times_base_radius": 0.5,
+    "flux_coefficient": 0.6420490838071929,
+    "gain_over_rigid_limit": 1.0309410438921984,
+    "radiated_over_larmor": 2.2465557362635926
+   },
+   {
+    "wavenumber_times_base_radius": 0.75,
+    "flux_coefficient": 0.601474545641551,
+    "gain_over_rigid_limit": 0.9657903291152388,
+    "radiated_over_larmor": 1.2964400302149064
+   },
+   {
+    "wavenumber_times_base_radius": 1.0,
+    "flux_coefficient": 0.5888963120079644,
+    "gain_over_rigid_limit": 0.9455934039274695,
+    "radiated_over_larmor": 0.2113455790715572
+   },
+   {
+    "wavenumber_times_base_radius": 1.25,
+    "flux_coefficient": 0.6022937868528805,
+    "gain_over_rigid_limit": 0.9671057883393207,
+    "radiated_over_larmor": 0.07901107241186824
+   },
+   {
+    "wavenumber_times_base_radius": 1.5,
+    "flux_coefficient": 0.6356753825959489,
+    "gain_over_rigid_limit": 1.0207067637633134,
+    "radiated_over_larmor": 0.046737333202719625
+   },
+   {
+    "wavenumber_times_base_radius": 1.75,
+    "flux_coefficient": 0.6548208175055301,
+    "gain_over_rigid_limit": 1.051448672986847,
+    "radiated_over_larmor": 0.05016344718274076
+   },
+   {
+    "wavenumber_times_base_radius": 2.0,
+    "flux_coefficient": 0.6469152256374755,
+    "gain_over_rigid_limit": 1.0387546292780558,
+    "radiated_over_larmor": 0.06689101787502111
+   },
+   {
+    "wavenumber_times_base_radius": 2.25,
+    "flux_coefficient": 0.6146700889422934,
+    "gain_over_rigid_limit": 0.9869784711565367,
+    "radiated_over_larmor": 0.05548832558095302
+   },
+   {
+    "wavenumber_times_base_radius": 2.5,
+    "flux_coefficient": 0.5797425567354393,
+    "gain_over_rigid_limit": 0.930895178738467,
+    "radiated_over_larmor": 0.028591398941569677
+   },
+   {
+    "wavenumber_times_base_radius": 2.75,
+    "flux_coefficient": 0.5791348519592847,
+    "gain_over_rigid_limit": 0.9299193845007554,
+    "radiated_over_larmor": 0.012706339967060477
+   },
+   {
+    "wavenumber_times_base_radius": 3.0,
+    "flux_coefficient": 0.6074846879778097,
+    "gain_over_rigid_limit": 0.9754408411560658,
+    "radiated_over_larmor": 0.0074210482675819015
+   },
+   {
+    "wavenumber_times_base_radius": 3.25,
+    "flux_coefficient": 0.6421385240539567,
+    "gain_over_rigid_limit": 1.0310846584906617,
+    "radiated_over_larmor": 0.006509929260408841
+   },
+   {
+    "wavenumber_times_base_radius": 3.5,
+    "flux_coefficient": 0.6619228479057401,
+    "gain_over_rigid_limit": 1.0628524345047832,
+    "radiated_over_larmor": 0.009240788155064511
+   },
+   {
+    "wavenumber_times_base_radius": 3.75,
+    "flux_coefficient": 0.6516254969460962,
+    "gain_over_rigid_limit": 1.0463179326802348,
+    "radiated_over_larmor": 0.013694434631236041
+   },
+   {
+    "wavenumber_times_base_radius": 4.0,
+    "flux_coefficient": 0.5907653249888476,
+    "gain_over_rigid_limit": 0.9485944863091061,
+    "radiated_over_larmor": 0.01271680993057604
+   },
+   {
+    "wavenumber_times_base_radius": 4.25,
+    "flux_coefficient": 0.5502034717287133,
+    "gain_over_rigid_limit": 0.8834641397408325,
+    "radiated_over_larmor": 0.007591423648516203
+   },
+   {
+    "wavenumber_times_base_radius": 4.5,
+    "flux_coefficient": 0.5721563022954048,
+    "gain_over_rigid_limit": 0.9187138965454228,
+    "radiated_over_larmor": 0.004958052876447776
+   },
+   {
+    "wavenumber_times_base_radius": 4.75,
+    "flux_coefficient": 0.6279338425744829,
+    "gain_over_rigid_limit": 1.0082761388276968,
+    "radiated_over_larmor": 0.004167491173801979
+   },
+   {
+    "wavenumber_times_base_radius": 5.0,
+    "flux_coefficient": 0.6646935770865217,
+    "gain_over_rigid_limit": 1.06730140656318,
+    "radiated_over_larmor": 0.004607305477975356
+   },
+   {
+    "wavenumber_times_base_radius": 5.25,
+    "flux_coefficient": 0.6576077592282834,
+    "gain_over_rigid_limit": 1.0559236775953496,
+    "radiated_over_larmor": 0.005620597359878118
+   },
+   {
+    "wavenumber_times_base_radius": 5.5,
+    "flux_coefficient": 0.6164988926459612,
+    "gain_over_rigid_limit": 0.9899149893245145,
+    "radiated_over_larmor": 0.0054887816501954295
+   },
+   {
+    "wavenumber_times_base_radius": 5.75,
+    "flux_coefficient": 0.5647096174291657,
+    "gain_over_rigid_limit": 0.9067567218322162,
+    "radiated_over_larmor": 0.004006054562541323
+   },
+   {
+    "wavenumber_times_base_radius": 6.0,
+    "flux_coefficient": 0.549538118451348,
+    "gain_over_rigid_limit": 0.8823957790506239,
+    "radiated_over_larmor": 0.002519120172739228
+   },
+   {
+    "wavenumber_times_base_radius": 6.25,
+    "flux_coefficient": 0.5829402591994476,
+    "gain_over_rigid_limit": 0.9360297436797533,
+    "radiated_over_larmor": 0.001788120352476663
+   },
+   {
+    "wavenumber_times_base_radius": 6.5,
+    "flux_coefficient": 0.6336784987587468,
+    "gain_over_rigid_limit": 1.0175003585840563,
+    "radiated_over_larmor": 0.001658641083857114
+   },
+   {
+    "wavenumber_times_base_radius": 6.75,
+    "flux_coefficient": 0.6655427028846529,
+    "gain_over_rigid_limit": 1.0686648516000148,
+    "radiated_over_larmor": 0.002082121477053001
+   },
+   {
+    "wavenumber_times_base_radius": 7.0,
+    "flux_coefficient": 0.6548917501278888,
+    "gain_over_rigid_limit": 1.0515625698112252,
+    "radiated_over_larmor": 0.0027524229375492605
+   },
+   {
+    "wavenumber_times_base_radius": 7.25,
+    "flux_coefficient": 0.59307441761243,
+    "gain_over_rigid_limit": 0.9523022065128074,
+    "radiated_over_larmor": 0.0027717786198787468
+   },
+   {
+    "wavenumber_times_base_radius": 7.5,
+    "flux_coefficient": 0.5358202770958853,
+    "gain_over_rigid_limit": 0.8603689807206769,
+    "radiated_over_larmor": 0.0020743938449092583
+   },
+   {
+    "wavenumber_times_base_radius": 7.75,
+    "flux_coefficient": 0.5451752859980477,
+    "gain_over_rigid_limit": 0.8753903597498732,
+    "radiated_over_larmor": 0.0015257037348652557
+   },
+   {
+    "wavenumber_times_base_radius": 8.0,
+    "flux_coefficient": 0.6044268665635113,
+    "gain_over_rigid_limit": 0.9705308838328661,
+    "radiated_over_larmor": 0.0013243614183246386
+   },
+   {
+    "wavenumber_times_base_radius": 8.25,
+    "flux_coefficient": 0.654249497686404,
+    "gain_over_rigid_limit": 1.0505313022350136,
+    "radiated_over_larmor": 0.0013960806611175087
+   },
+   {
+    "wavenumber_times_base_radius": 8.5,
+    "flux_coefficient": 0.6584210121164502,
+    "gain_over_rigid_limit": 1.057229521342534,
+    "radiated_over_larmor": 0.0016126411287260612
+   },
+   {
+    "wavenumber_times_base_radius": 8.75,
+    "flux_coefficient": 0.622176011982776,
+    "gain_over_rigid_limit": 0.9990307648672359,
+    "radiated_over_larmor": 0.0016516037622196927
+   },
+   {
+    "wavenumber_times_base_radius": 9.0,
+    "flux_coefficient": 0.5655551622499682,
+    "gain_over_rigid_limit": 0.9081144168779699,
+    "radiated_over_larmor": 0.0013826613852053807
+   },
+   {
+    "wavenumber_times_base_radius": 9.25,
+    "flux_coefficient": 0.5326405985822777,
+    "gain_over_rigid_limit": 0.8552633569159951,
+    "radiated_over_larmor": 0.001004669171355373
+   },
+   {
+    "wavenumber_times_base_radius": 9.5,
+    "flux_coefficient": 0.5561265150644178,
+    "gain_over_rigid_limit": 0.8929747965325547,
+    "radiated_over_larmor": 0.0007633611138368199
+   },
+   {
+    "wavenumber_times_base_radius": 9.75,
+    "flux_coefficient": 0.6119793560769738,
+    "gain_over_rigid_limit": 0.9826579495344848,
+    "radiated_over_larmor": 0.0007029763532914636
+   },
+   {
+    "wavenumber_times_base_radius": 10.0,
+    "flux_coefficient": 0.6555355586038888,
+    "gain_over_rigid_limit": 1.0525963359189163,
+    "radiated_over_larmor": 0.0008153990091220396
+   },
+   {
+    "wavenumber_times_base_radius": 10.25,
+    "flux_coefficient": 0.6543680113199778,
+    "gain_over_rigid_limit": 1.0507216000988273,
+    "radiated_over_larmor": 0.0010154704830139959
+   },
+   {
+    "wavenumber_times_base_radius": 10.5,
+    "flux_coefficient": 0.6009712106128634,
+    "gain_over_rigid_limit": 0.9649821218410757,
+    "radiated_over_larmor": 0.0010666248792007157
+   },
+   {
+    "wavenumber_times_base_radius": 10.75,
+    "flux_coefficient": 0.5362041392488197,
+    "gain_over_rigid_limit": 0.8609853498716307,
+    "radiated_over_larmor": 0.0008943233369736588
+   },
+   {
+    "wavenumber_times_base_radius": 11.0,
+    "flux_coefficient": 0.5254831455283892,
+    "gain_over_rigid_limit": 0.8437706029987553,
+    "radiated_over_larmor": 0.0007015334350224598
+   },
+   {
+    "wavenumber_times_base_radius": 11.25,
+    "flux_coefficient": 0.575585904487669,
+    "gain_over_rigid_limit": 0.9242208239025367,
+    "radiated_over_larmor": 0.0006083351210106196
+   },
+   {
+    "wavenumber_times_base_radius": 11.5,
+    "flux_coefficient": 0.632281468035069,
+    "gain_over_rigid_limit": 1.015257140193217,
+    "radiated_over_larmor": 0.0006139883943596655
+   },
+   {
+    "wavenumber_times_base_radius": 11.75,
+    "flux_coefficient": 0.6505983279721961,
+    "gain_over_rigid_limit": 1.0446686029312897,
+    "radiated_over_larmor": 0.0006801653908892876
+   },
+   {
+    "wavenumber_times_base_radius": 12.0,
+    "flux_coefficient": 0.626097276101003,
+    "gain_over_rigid_limit": 1.005327155946015,
+    "radiated_over_larmor": 0.0007120051141045152
+   },
+   {
+    "wavenumber_times_base_radius": 12.25,
+    "flux_coefficient": 0.5738068271575679,
+    "gain_over_rigid_limit": 0.9213641515917791,
+    "radiated_over_larmor": 0.0006465154662697281
+   },
+   {
+    "wavenumber_times_base_radius": 12.5,
+    "flux_coefficient": 0.5281151490427246,
+    "gain_over_rigid_limit": 0.8479968226430649,
+    "radiated_over_larmor": 0.0005161587260185741
+   },
+   {
+    "wavenumber_times_base_radius": 12.75,
+    "flux_coefficient": 0.5333969015955781,
+    "gain_over_rigid_limit": 0.8564777559980826,
+    "radiated_over_larmor": 0.00040942906219031583
+   },
+   {
+    "wavenumber_times_base_radius": 13.0,
+    "flux_coefficient": 0.5841362104880803,
+    "gain_over_rigid_limit": 0.9379500879354231,
+    "radiated_over_larmor": 0.0003707379010600945
+   },
+   {
+    "wavenumber_times_base_radius": 13.25,
+    "flux_coefficient": 0.6356658672106776,
+    "gain_over_rigid_limit": 1.0206914848672413,
+    "radiated_over_larmor": 0.00040452996832393063
+   },
+   {
+    "wavenumber_times_base_radius": 13.5,
+    "flux_coefficient": 0.6476235550196887,
+    "gain_over_rigid_limit": 1.0398919968892488,
+    "radiated_over_larmor": 0.00048146416036973406
+   },
+   {
+    "wavenumber_times_base_radius": 13.75,
+    "flux_coefficient": 0.6079996393303393,
+    "gain_over_rigid_limit": 0.9762677008126243,
+    "radiated_over_larmor": 0.0005173430409249587
+   },
+   {
+    "wavenumber_times_base_radius": 14.0,
+    "flux_coefficient": 0.5452378385765925,
+    "gain_over_rigid_limit": 0.8754908007009617,
+    "radiated_over_larmor": 0.0004665923873324902
+   },
+   {
+    "wavenumber_times_base_radius": 14.25,
+    "flux_coefficient": 0.5161621804401142,
+    "gain_over_rigid_limit": 0.8288038882715763,
+    "radiated_over_larmor": 0.0003849397464371939
+   },
+   {
+    "wavenumber_times_base_radius": 14.5,
+    "flux_coefficient": 0.5482604831330843,
+    "gain_over_rigid_limit": 0.8803442743885288,
+    "radiated_over_larmor": 0.00033276631723595963
+   },
+   {
+    "wavenumber_times_base_radius": 14.75,
+    "flux_coefficient": 0.6037906192334889,
+    "gain_over_rigid_limit": 0.969509258690599,
+    "radiated_over_larmor": 0.00032357042721010856
+   },
+   {
+    "wavenumber_times_base_radius": 15.0,
+    "flux_coefficient": 0.6344628028793956,
+    "gain_over_rigid_limit": 1.0187597191676365,
+    "radiated_over_larmor": 0.0003455271325466383
+   },
+   {
+    "wavenumber_times_base_radius": 15.25,
+    "flux_coefficient": 0.6247769245191773,
+    "gain_over_rigid_limit": 1.003207061591234,
+    "radiated_over_larmor": 0.00036466401918955674
+   },
+   {
+    "wavenumber_times_base_radius": 15.5,
+    "flux_coefficient": 0.582865772309964,
+    "gain_over_rigid_limit": 0.9359101397529862,
+    "radiated_over_larmor": 0.0003493906231766303
+   },
+   {
+    "wavenumber_times_base_radius": 15.75,
+    "flux_coefficient": 0.5329352876433688,
+    "gain_over_rigid_limit": 0.855736540440319,
+    "radiated_over_larmor": 0.0002993758022182251
+   },
+   {
+    "wavenumber_times_base_radius": 16.0,
+    "flux_coefficient": 0.5189803480354406,
+    "gain_over_rigid_limit": 0.8333290324013067,
+    "radiated_over_larmor": 0.00024673594515996217
+   },
+   {
+    "wavenumber_times_base_radius": 16.25,
+    "flux_coefficient": 0.5559924718652542,
+    "gain_over_rigid_limit": 0.8927595627768224,
+    "radiated_over_larmor": 0.00022028745581621038
+   },
+   {
+    "wavenumber_times_base_radius": 16.5,
+    "flux_coefficient": 0.6090986639529801,
+    "gain_over_rigid_limit": 0.9780324094934776,
+    "radiated_over_larmor": 0.00022841499912366648
+   },
+   {
+    "wavenumber_times_base_radius": 16.75,
+    "flux_coefficient": 0.6336448144674568,
+    "gain_over_rigid_limit": 1.0174462715690584,
+    "radiated_over_larmor": 0.00026079384067373407
+   },
+   {
+    "wavenumber_times_base_radius": 17.0,
+    "flux_coefficient": 0.6102490489378999,
+    "gain_over_rigid_limit": 0.9798795877344286,
+    "radiated_over_larmor": 0.00028290247695473154
+   },
+   {
+    "wavenumber_times_base_radius": 17.25,
+    "flux_coefficient": 0.5566497723862388,
+    "gain_over_rigid_limit": 0.8938149931206156,
+    "radiated_over_larmor": 0.00026845471147227855
+   },
+   {
+    "wavenumber_times_base_radius": 17.5,
+    "flux_coefficient": 0.5166830679924281,
+    "gain_over_rigid_limit": 0.8296402797102941,
+    "radiated_over_larmor": 0.0002316728451069577
+   },
+   {
+    "wavenumber_times_base_radius": 17.75,
+    "flux_coefficient": 0.5273665685289731,
+    "gain_over_rigid_limit": 0.846794823612542,
+    "radiated_over_larmor": 0.00020104068618348494
+   },
+   {
+    "wavenumber_times_base_radius": 18.0,
+    "flux_coefficient": 0.5735869643394664,
+    "gain_over_rigid_limit": 0.9210111168956425,
+    "radiated_over_larmor": 0.00018974733071971348
+   },
+   {
+    "wavenumber_times_base_radius": 18.25,
+    "flux_coefficient": 0.6115221342342592,
+    "gain_over_rigid_limit": 0.9819237864062962,
+    "radiated_over_larmor": 0.00019585948521601312
+   },
+   {
+    "wavenumber_times_base_radius": 18.5,
+    "flux_coefficient": 0.6165878885144934,
+    "gain_over_rigid_limit": 0.9900578903828924,
+    "radiated_over_larmor": 0.00020630245626688634
+   },
+   {
+    "wavenumber_times_base_radius": 18.75,
+    "flux_coefficient": 0.588259211390066,
+    "gain_over_rigid_limit": 0.9445704086570987,
+    "radiated_over_larmor": 0.00020487705798689093
+   },
+   {
+    "wavenumber_times_base_radius": 19.0,
+    "flux_coefficient": 0.5419942285563791,
+    "gain_over_rigid_limit": 0.8702825217943259,
+    "radiated_over_larmor": 0.00018550237817210386
+   },
+   {
+    "wavenumber_times_base_radius": 19.25,
+    "flux_coefficient": 0.5139292101564948,
+    "gain_over_rigid_limit": 0.8252183980446856,
+    "radiated_over_larmor": 0.00015879067088232521
+   },
+   {
+    "wavenumber_times_base_radius": 19.5,
+    "flux_coefficient": 0.532335604857314,
+    "gain_over_rigid_limit": 0.8547736271474698,
+    "radiated_over_larmor": 0.0001408942370616025
+   },
+   {
+    "wavenumber_times_base_radius": 19.75,
+    "flux_coefficient": 0.5795938264255587,
+    "gain_over_rigid_limit": 0.9306563618243185,
+    "radiated_over_larmor": 0.00013999110881564823
+   },
+   {
+    "wavenumber_times_base_radius": 20.0,
+    "flux_coefficient": 0.6129646271761986,
+    "gain_over_rigid_limit": 0.9842400036813865,
+    "radiated_over_larmor": 0.00015343042207895195
+   },
+   {
+    "wavenumber_times_base_radius": 20.25,
+    "flux_coefficient": 0.6057964534642305,
+    "gain_over_rigid_limit": 0.9727300355562141,
+    "radiated_over_larmor": 0.0001662608370270539
+   },
+   {
+    "wavenumber_times_base_radius": 20.5,
+    "flux_coefficient": 0.5654644966394143,
+    "gain_over_rigid_limit": 0.9079688347074679,
+    "radiated_over_larmor": 0.00016355821506006942
+   },
+   {
+    "wavenumber_times_base_radius": 20.75,
+    "flux_coefficient": 0.5233373541682065,
+    "gain_over_rigid_limit": 0.8403250963534941,
+    "radiated_over_larmor": 0.00014705315723760539
+   },
+   {
+    "wavenumber_times_base_radius": 21.0,
+    "flux_coefficient": 0.5152279980083223,
+    "gain_over_rigid_limit": 0.8273038674231601,
+    "radiated_over_larmor": 0.00012926392406459084
+   },
+   {
+    "wavenumber_times_base_radius": 21.25,
+    "flux_coefficient": 0.5460965751940793,
+    "gain_over_rigid_limit": 0.8768696778727982,
+    "radiated_over_larmor": 0.00011955864858487105
+   },
+   {
+    "wavenumber_times_base_radius": 21.5,
+    "flux_coefficient": 0.5844583921242098,
+    "gain_over_rigid_limit": 0.938467416408668,
+    "radiated_over_larmor": 0.00011961600706922662
+   },
+   {
+    "wavenumber_times_base_radius": 21.75,
+    "flux_coefficient": 0.601416108763776,
+    "gain_over_rigid_limit": 0.9656964967630175,
+    "radiated_over_larmor": 0.00012469155233838024
+   },
+   {
+    "wavenumber_times_base_radius": 22.0,
+    "flux_coefficient": 0.5875334819982525,
+    "gain_over_rigid_limit": 0.9434051017737949,
+    "radiated_over_larmor": 0.00012657452468343733
+   },
+   {
+    "wavenumber_times_base_radius": 22.25,
+    "flux_coefficient": 0.5502582164354274,
+    "gain_over_rigid_limit": 0.883552043557707,
+    "radiated_over_larmor": 0.00011961315075836037
+   },
+   {
+    "wavenumber_times_base_radius": 22.5,
+    "flux_coefficient": 0.5159961229156643,
+    "gain_over_rigid_limit": 0.8285372489726189,
+    "radiated_over_larmor": 0.00010626141901470898
+   },
+   {
+    "wavenumber_times_base_radius": 22.75,
+    "flux_coefficient": 0.5160916036153017,
+    "gain_over_rigid_limit": 0.8286905627528864,
+    "radiated_over_larmor": 9.462074048286913e-05
+   },
+   {
+    "wavenumber_times_base_radius": 23.0,
+    "flux_coefficient": 0.5510839099167925,
+    "gain_over_rigid_limit": 0.8848778632202253,
+    "radiated_over_larmor": 9.094939522918369e-05
+   },
+   {
+    "wavenumber_times_base_radius": 23.25,
+    "flux_coefficient": 0.5874260889447424,
+    "gain_over_rigid_limit": 0.9432326602744067,
+    "radiated_over_larmor": 9.575210679865648e-05
+   },
+   {
+    "wavenumber_times_base_radius": 23.5,
+    "flux_coefficient": 0.5941835231285651,
+    "gain_over_rigid_limit": 0.9540831021287792,
+    "radiated_over_larmor": 0.0001027009762424634
+   },
+   {
+    "wavenumber_times_base_radius": 23.75,
+    "flux_coefficient": 0.5686499116428219,
+    "gain_over_rigid_limit": 0.9130836696191068,
+    "radiated_over_larmor": 0.00010352219955681373
+   },
+   {
+    "wavenumber_times_base_radius": 24.0,
+    "flux_coefficient": 0.5312493253076029,
+    "gain_over_rigid_limit": 0.8530293832863974,
+    "radiated_over_larmor": 9.652839152342496e-05
+   }
+  ],
+  "largest_flux_coefficient": 0.6655427028846529,
+  "largest_gain": 1.0686648516000148,
+  "largest_at_wavenumber_times_base_radius": 6.75,
+  "tops": [
+   {
+    "around": 5.0,
+    "rows": [
+     {
+      "wavenumber_times_base_radius": 4.8,
+      "flux_coefficient": 0.638289056979906,
+      "gain_over_rigid_limit": 1.0249035522421832
+     },
+     {
+      "wavenumber_times_base_radius": 4.85,
+      "flux_coefficient": 0.6473836193965439,
+      "gain_over_rigid_limit": 1.0395067312015773
+     },
+     {
+      "wavenumber_times_base_radius": 4.9,
+      "flux_coefficient": 0.6549327644329737,
+      "gain_over_rigid_limit": 1.0516284266616827
+     },
+     {
+      "wavenumber_times_base_radius": 4.95,
+      "flux_coefficient": 0.6607397233142739,
+      "gain_over_rigid_limit": 1.0609526861332912
+     },
+     {
+      "wavenumber_times_base_radius": 5.0,
+      "flux_coefficient": 0.6646935770865217,
+      "gain_over_rigid_limit": 1.06730140656318
+     },
+     {
+      "wavenumber_times_base_radius": 5.05,
+      "flux_coefficient": 0.666762651007599,
+      "gain_over_rigid_limit": 1.070623727678315
+     },
+     {
+      "wavenumber_times_base_radius": 5.1,
+      "flux_coefficient": 0.6669835989848557,
+      "gain_over_rigid_limit": 1.0709785048192901
+     },
+     {
+      "wavenumber_times_base_radius": 5.15,
+      "flux_coefficient": 0.6654461388301651,
+      "gain_over_rigid_limit": 1.068509798272089
+     },
+     {
+      "wavenumber_times_base_radius": 5.2,
+      "flux_coefficient": 0.6622744339782052,
+      "gain_over_rigid_limit": 1.063416977811061
+     }
+    ],
+    "largest_flux_coefficient": 0.6669835989848557,
+    "largest_gain": 1.0709785048192901,
+    "largest_at_wavenumber_times_base_radius": 5.1
+   },
+   {
+    "around": 6.75,
+    "rows": [
+     {
+      "wavenumber_times_base_radius": 6.55,
+      "flux_coefficient": 0.6424686946132939,
+      "gain_over_rigid_limit": 1.0316148148131148
+     },
+     {
+      "wavenumber_times_base_radius": 6.6,
+      "flux_coefficient": 0.6502112430744252,
+      "gain_over_rigid_limit": 1.0440470590047468
+     },
+     {
+      "wavenumber_times_base_radius": 6.65,
+      "flux_coefficient": 0.6567366886431316,
+      "gain_over_rigid_limit": 1.0545249957172678
+     },
+     {
+      "wavenumber_times_base_radius": 6.7,
+      "flux_coefficient": 0.6618968806382047,
+      "gain_over_rigid_limit": 1.0628107387488432
+     },
+     {
+      "wavenumber_times_base_radius": 6.75,
+      "flux_coefficient": 0.6655427028846529,
+      "gain_over_rigid_limit": 1.0686648516000148
+     },
+     {
+      "wavenumber_times_base_radius": 6.8,
+      "flux_coefficient": 0.6675078844807899,
+      "gain_over_rigid_limit": 1.0718203523510565
+     },
+     {
+      "wavenumber_times_base_radius": 6.85,
+      "flux_coefficient": 0.6676054316704151,
+      "gain_over_rigid_limit": 1.0719769843034062
+     },
+     {
+      "wavenumber_times_base_radius": 6.9,
+      "flux_coefficient": 0.6656402949524378,
+      "gain_over_rigid_limit": 1.0688215556134233
+     },
+     {
+      "wavenumber_times_base_radius": 6.95,
+      "flux_coefficient": 0.6614387882921022,
+      "gain_over_rigid_limit": 1.0620751778495277
+     }
+    ],
+    "largest_flux_coefficient": 0.6676054316704151,
+    "largest_gain": 1.0719769843034062,
+    "largest_at_wavenumber_times_base_radius": 6.85
+   }
+  ],
+  "finer_body": {
+   "nodes": 1200,
+   "rigid_limit_coefficient": 0.6227797822996807,
+   "rows": [
+    {
+     "nodes": 1200,
+     "wavenumber_times_base_radius": 0.02,
+     "flux_coefficient": 0.6227339783861119,
+     "at_rho": 0.04092805457036505,
+     "at_z": 3.580751866097249,
+     "gain_over_rigid_limit": 0.9999264524718519,
+     "radiated_over_larmor": 1.0011734019128138,
+     "surface_radiated_over_larmor": 1.001261775400998,
+     "mechanical_over_larmor": 1.0012262128603093,
+     "power_balance_residual": 5.2749051657426776e-05,
+     "boundary_residual": 0.007161214156529695
+    },
+    {
+     "nodes": 1200,
+     "wavenumber_times_base_radius": 6.83,
+     "flux_coefficient": 0.6677674052025269,
+     "at_rho": 0.04122764025556717,
+     "at_z": 3.5803201423065545,
+     "gain_over_rigid_limit": 1.072236806944382,
+     "radiated_over_larmor": 0.0023052449747803733,
+     "surface_radiated_over_larmor": 0.002305316329569559,
+     "mechanical_over_larmor": 0.002305417042021101,
+     "power_balance_residual": 7.46416292456042e-05,
+     "boundary_residual": 0.007161102060441897
+    }
+   ]
+  }
+ }
+}

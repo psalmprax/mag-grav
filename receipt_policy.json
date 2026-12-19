@@ -20,6 +20,18 @@
     "omega/priority_bounds_results.json.rayleigh_rigid_rigid_wavenumber": {
       "tolerance": 1e-05,
       "reason": "Location of the minimum of the marginal Rayleigh number over wavenumber. The function is flat to second order there, so the minimizer is determined only to about the square root of the solver tolerance; the minimum value itself, rayleigh_rigid_rigid, stays under the strict rule. An independent Chebyshev collocation solve agrees on the value to 1.5e-9 and on the location to 1e-5."
+    },
+    "omega/max_cone_results.json.fitted.*": {
+      "tolerance": 1e-06,
+      "reason": "Every number in this block comes out of a least-squares fit of ring-source strengths to a boundary condition. The fitted systems are ill-conditioned by construction, so the fields are reproducible to nine or ten figures and not to the last bit. Observed spread across five NumPy, SciPy and OpenBLAS combinations is 2.4e-10 for results. The closed_form block of the same receipt stays under the strict rule, and where both exist the fitted spheroids agree with it to 1e-10 or better."
+    },
+    "omega/max_cone_results.json.fitted.*.at_*": {
+      "tolerance": 1e-05,
+      "reason": "Where on the surface a largest value sits. The value at a maximum does not change to first order with its place, so the place is fixed only to about the square root of the arithmetic noise. Observed spread 7e-8; the values themselves stay under the rule above."
+    },
+    "omega/max_cone_results.json.fitted.*_residual": {
+      "tolerance": 0.001,
+      "reason": "Sizes of fit residuals and of the power imbalance: diagnostics, read to two figures. The largest is 5e-3, far above the 1e-9 floor the name rule grants, and its observed spread is 4e-7 relative."
     }
   },
   "structural_zeros": {

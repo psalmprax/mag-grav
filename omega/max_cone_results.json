@@ -1,0 +1,348 @@
+{
+  "scope": "Charged perfectly conducting bodies of revolution, prescribed spin and axial vibration, first order in vibration amplitude and in v/c: spheroids against closed forms, and right circular cones with a spherical tip and a rounded base edge. No material model and no device.",
+  "physical_success": false,
+  "surface_field_V_m": 100000000000.0,
+  "speed_m_s": 10000.0,
+  "flux_scale_W_m2": 885418781280000.0,
+  "closed_form": {
+    "spheroids": {
+      "sphere": {
+        "capacitance": 1.0,
+        "demagnetising_factor": 0.3333333333333333,
+        "field_enhancement": 1.0,
+        "translation": 1.0,
+        "spin": 0.3333333333333333,
+        "combined": 1.0540925533894598,
+        "flux_W_m2": 933313343978418.9,
+        "orders_below_claim": 18.02997252483405
+      },
+      "prolate_2_to_1": {
+        "capacitance": 1.3151907222040506,
+        "demagnetising_factor": 0.17356399753396431,
+        "field_enhancement": 1.7091995761561454,
+        "translation": 0.4444444444444445,
+        "spin": 0.050103610348930926,
+        "combined": 0.44695010158801607,
+        "flux_W_m2": 395738014241033.4,
+        "orders_below_claim": 18.40259222978919
+      },
+      "oblate_1_to_2": {
+        "capacitance": 0.8269933431326881,
+        "demagnetising_factor": 0.5272002825625697,
+        "field_enhancement": 1.3801729981504733,
+        "translation": 1.0,
+        "spin": 0.5272002825625697,
+        "combined": 1.130460144336833,
+        "flux_W_m2": 1000930643284331.5,
+        "orders_below_claim": 17.99959601471095
+      },
+      "oblate_1_to_5": {
+        "capacitance": 0.7154727754217846,
+        "demagnetising_factor": 0.7504839124234782,
+        "field_enhancement": 2.733970327525893,
+        "translation": 1.0,
+        "spin": 0.7504839124234782,
+        "combined": 1.250290407388,
+        "flux_W_m2": 1107030608755557.6,
+        "orders_below_claim": 17.95584037096422
+      }
+    },
+    "sphere_combined_coefficient": 1.0540925533894598,
+    "sphere": {
+      "flux_W_m2": 933313343978418.9,
+      "orders_below_claim": 18.02997252483405
+    },
+    "oblate_supremum_combined_coefficient": 1.4142135623730951,
+    "oblate_supremum": {
+      "flux_W_m2": 1252171248866033.2,
+      "orders_below_claim": 17.902336272282398
+    },
+    "oblate_supremum_over_sphere": 1.3416407864998738,
+    "sphere_vibration_largest_coefficient": 1.4678898250138706
+  },
+  "fitted": {
+    "spheroid_nodes": 300,
+    "cone_nodes": 800,
+    "spheroids": {
+      "sphere": {
+        "nodes": 300,
+        "capacitance_over_4_pi_eps0_radius": 1.0000000000000007,
+        "field_enhancement": 1.0000000000000495,
+        "potential_residual": 4.884981308350689e-15,
+        "spin_residual": 1.887379141862862e-15,
+        "gauss_residual": 0.0,
+        "translation": 0.9999999999998985,
+        "spin": 0.33333333333330856,
+        "combined": 1.0540925533893564,
+        "capacitance_deviation": 6.661338147750939e-16,
+        "field_enhancement_deviation": 4.951594689828198e-14,
+        "translation_deviation": 1.0147438445073931e-13,
+        "spin_deviation": 7.427392034742297e-14,
+        "combined_deviation": 9.814371537686384e-14
+      },
+      "prolate_2_to_1": {
+        "nodes": 300,
+        "capacitance_over_4_pi_eps0_radius": 1.3151907222040486,
+        "field_enhancement": 1.7091995761561452,
+        "potential_residual": 7.771561172376096e-15,
+        "spin_residual": 3.2612801348364143e-15,
+        "gauss_residual": 2.220446049250313e-16,
+        "translation": 0.4444444444444918,
+        "spin": 0.05010361034893113,
+        "combined": 0.44695010158806053,
+        "capacitance_deviation": 1.5543122344752192e-15,
+        "field_enhancement_deviation": 1.1102230246251565e-16,
+        "translation_deviation": 1.0658141036401503e-13,
+        "spin_deviation": 3.9968028886505635e-15,
+        "combined_deviation": 9.947598300641403e-14
+      },
+      "oblate_1_to_2": {
+        "nodes": 300,
+        "capacitance_over_4_pi_eps0_radius": 0.8269933431326874,
+        "field_enhancement": 1.380172998150483,
+        "potential_residual": 2.9976021664879227e-15,
+        "spin_residual": 2.2239154962022675e-15,
+        "gauss_residual": 2.220446049250313e-16,
+        "translation": 1.0,
+        "spin": 0.527200282562566,
+        "combined": 1.1304601443368312,
+        "capacitance_deviation": 8.881784197001252e-16,
+        "field_enhancement_deviation": 7.105427357601002e-15,
+        "translation_deviation": 0.0,
+        "spin_deviation": 6.994405055138486e-15,
+        "combined_deviation": 1.5543122344752192e-15
+      },
+      "oblate_1_to_5": {
+        "nodes": 300,
+        "capacitance_over_4_pi_eps0_radius": 0.7154727754217878,
+        "field_enhancement": 2.733970327278051,
+        "potential_residual": 7.696332460227495e-11,
+        "spin_residual": 2.4882804705583794e-09,
+        "gauss_residual": 7.771561172376096e-15,
+        "translation": 1.0,
+        "spin": 0.750483912397064,
+        "combined": 1.2502904073721448,
+        "capacitance_deviation": 4.440892098500626e-15,
+        "field_enhancement_deviation": 9.065270756281052e-11,
+        "translation_deviation": 0.0,
+        "spin_deviation": 3.519617930436425e-11,
+        "combined_deviation": 1.2681078409571e-11
+      }
+    },
+    "sphere_vibration": [
+      {
+        "kR": 0.3,
+        "flux_coefficient": 1.089602912094518,
+        "exact_flux_coefficient": 1.0896029120946278,
+        "flux_coefficient_deviation": 1.006972283335017e-13,
+        "radiated_power_deviation": 3.774758283725532e-15,
+        "surface_power_deviation": 4.218847493575595e-15,
+        "mechanical_power_deviation": 3.774758283725532e-15,
+        "boundary_residual": 7.921208195549935e-16
+      },
+      {
+        "kR": 0.8556,
+        "flux_coefficient": 1.4678898250134433,
+        "exact_flux_coefficient": 1.4678898250135919,
+        "flux_coefficient_deviation": 1.0125233984581428e-13,
+        "radiated_power_deviation": 1.5543122344752192e-15,
+        "surface_power_deviation": 6.661338147750939e-16,
+        "mechanical_power_deviation": 6.661338147750939e-16,
+        "boundary_residual": 1.1881879241500115e-15
+      },
+      {
+        "kR": 3.0,
+        "flux_coefficient": 0.37011660509876576,
+        "exact_flux_coefficient": 0.3701166050988026,
+        "flux_coefficient_deviation": 9.958700530887654e-14,
+        "radiated_power_deviation": 3.1086244689504383e-15,
+        "surface_power_deviation": 1.1102230246251565e-16,
+        "mechanical_power_deviation": 3.3306690738754696e-16,
+        "boundary_residual": 2.7868346184160725e-15
+      }
+    ],
+    "cones": {
+      "half_angle_30": {
+        "half_angle_degrees": 30.0,
+        "tip_radius": 0.05,
+        "edge_radius": 0.1,
+        "nodes": 800,
+        "capacitance_over_4_pi_eps0_radius": 0.8710502936739384,
+        "field_enhancement": 6.222817055248831,
+        "potential_residual": 5.972849326241203e-09,
+        "spin_residual": 1.0234726995849963e-05,
+        "gauss_residual": 2.4694164491023685e-09,
+        "translation": {
+          "coefficient": 0.5331350382473397,
+          "at_rho": 0.036326622875455225,
+          "at_z": 1.6932023341890936
+        },
+        "spin": {
+          "coefficient": 0.07131211605045444,
+          "at_rho": 0.9879942765984826,
+          "at_z": -0.04750797076185987
+        },
+        "combined": {
+          "coefficient": 0.5332205501220322,
+          "at_rho": 0.03633086387995945,
+          "at_z": 1.693197849449985
+        },
+        "peak_field_on_axis": true,
+        "combined_over_sphere": 0.5058574300780787,
+        "flux_W_m2": 472123489642500.9,
+        "orders_below_claim": 18.325944391501938
+      },
+      "half_angle_15": {
+        "half_angle_degrees": 15.0,
+        "tip_radius": 0.05,
+        "edge_radius": 0.1,
+        "nodes": 800,
+        "capacitance_over_4_pi_eps0_radius": 1.1336392479275705,
+        "field_enhancement": 9.333766482520838,
+        "potential_residual": 1.3330528236821237e-08,
+        "spin_residual": 2.2852150701711138e-05,
+        "gauss_residual": 4.743167636434009e-09,
+        "translation": {
+          "coefficient": 0.6227796318816556,
+          "at_rho": 0.040929240017613194,
+          "at_z": 3.580750176733259
+        },
+        "spin": {
+          "coefficient": 0.0334206383901343,
+          "at_rho": 0.9777481005947901,
+          "at_z": -0.06289064202170616
+        },
+        "combined": {
+          "coefficient": 0.6227956175181536,
+          "at_rho": 0.0409285516313182,
+          "at_z": 3.5807511577608184
+        },
+        "peak_field_on_axis": true,
+        "combined_over_sphere": 0.5908358004385282,
+        "flux_W_m2": 551434936649448.56,
+        "orders_below_claim": 18.258505722246532
+      },
+      "half_angle_30_sharper_tip": {
+        "half_angle_degrees": 30.0,
+        "tip_radius": 0.025,
+        "edge_radius": 0.1,
+        "nodes": 800,
+        "capacitance_over_4_pi_eps0_radius": 0.871307672593853,
+        "field_enhancement": 9.778608353681935,
+        "potential_residual": 1.0449714649141129e-08,
+        "spin_residual": 1.4355374178782265e-05,
+        "gauss_residual": 5.577700523673457e-10,
+        "translation": {
+          "coefficient": 0.5316455400316128,
+          "at_rho": 0.01813971615574727,
+          "at_z": 1.7260489444700013
+        },
+        "spin": {
+          "coefficient": 0.028872477317115244,
+          "at_rho": 0.9879949861703361,
+          "at_z": -0.047506656469197585
+        },
+        "combined": {
+          "coefficient": 0.5317014784095647,
+          "at_rho": 0.01814072856978557,
+          "at_z": 1.7260478768798553
+        },
+        "peak_field_on_axis": true,
+        "combined_over_sphere": 0.5044163121159199,
+        "flux_W_m2": 470778475018171.0,
+        "orders_below_claim": 18.327183402231615
+      }
+    },
+    "finer_cones": {
+      "half_angle_30": {
+        "nodes": 1200,
+        "capacitance_over_4_pi_eps0_radius": 0.8710502936740141,
+        "field_enhancement": 6.222816988973838,
+        "potential_residual": 1.3461740611120376e-09,
+        "spin_residual": 4.880140284167489e-07,
+        "gauss_residual": 4.2538106370670903e-10,
+        "translation": 0.533135051615762,
+        "spin": 0.07131210489609971,
+        "combined": 0.5332205635439301,
+        "capacitance_deviation": 8.681944052568724e-14,
+        "field_enhancement_deviation": 1.0650320070304531e-08,
+        "translation_deviation": 2.5075114873374105e-08,
+        "spin_deviation": 1.5641598294369174e-07,
+        "combined_deviation": 2.5171381645705537e-08
+      },
+      "half_angle_15": {
+        "nodes": 1200,
+        "capacitance_over_4_pi_eps0_radius": 1.1336392479289497,
+        "field_enhancement": 9.333765408482169,
+        "potential_residual": 1.0547824169648834e-08,
+        "spin_residual": 1.6069206718502586e-06,
+        "gauss_residual": 9.702287862012327e-10,
+        "translation": 0.6227797823000355,
+        "spin": 0.03342058691805879,
+        "combined": 0.6227957679274491,
+        "capacitance_deviation": 1.2165823903842465e-12,
+        "field_enhancement_deviation": 1.1507023145451711e-07,
+        "translation_deviation": 2.4152745559113953e-07,
+        "spin_deviation": 1.5401284353400158e-06,
+        "combined_deviation": 2.415066695515833e-07
+      }
+    },
+    "cone_vibration": {
+      "half_angle_30": [
+        {
+          "wavenumber_times_base_radius": 0.02,
+          "flux_coefficient": 0.5330965497884842,
+          "at_rho": 0.03632546927678224,
+          "at_z": 1.6932035538943528,
+          "gain_over_rigid_limit": 0.9999278072981622,
+          "radiated_over_larmor": 1.0002608408669524,
+          "surface_radiated_over_larmor": 1.0004039883860942,
+          "mechanical_over_larmor": 1.0002672350691886,
+          "power_balance_residual": 6.392534801817673e-06,
+          "boundary_residual": 0.005165958035415259
+        },
+        {
+          "wavenumber_times_base_radius": 9.72,
+          "flux_coefficient": 0.6132818570107982,
+          "at_rho": 0.036833615938951215,
+          "at_z": 1.692658220610316,
+          "gain_over_rigid_limit": 1.1503311788077895,
+          "radiated_over_larmor": 0.002173916634743791,
+          "surface_radiated_over_larmor": 0.0021741899065437446,
+          "mechanical_over_larmor": 0.0021739522891089176,
+          "power_balance_residual": 1.6400980864083906e-05,
+          "boundary_residual": 0.005165396110848843
+        }
+      ],
+      "half_angle_15": [
+        {
+          "wavenumber_times_base_radius": 0.02,
+          "flux_coefficient": 0.6227643350761776,
+          "at_rho": 0.04092866383389779,
+          "at_z": 3.580750997862989,
+          "gain_over_rigid_limit": 0.9999754378520186,
+          "radiated_over_larmor": 1.0013206118812181,
+          "surface_radiated_over_larmor": 1.0013035563278898,
+          "mechanical_over_larmor": 1.001299762279457,
+          "power_balance_residual": 2.082210384334738e-05,
+          "boundary_residual": 0.00381758063861288
+        },
+        {
+          "wavenumber_times_base_radius": 6.83,
+          "flux_coefficient": 0.6678030995057459,
+          "at_rho": 0.04122824228712812,
+          "at_z": 3.580319264909432,
+          "gain_over_rigid_limit": 1.0722943804184109,
+          "radiated_over_larmor": 0.002305520526162595,
+          "surface_radiated_over_larmor": 0.0023053793039835083,
+          "mechanical_over_larmor": 0.0023055549314294384,
+          "power_balance_residual": 1.4922993073790507e-05,
+          "boundary_residual": 0.0038172498531121074
+        }
+      ]
+    },
+    "largest_cone_coefficient_rigid": 0.6227956175181536,
+    "largest_cone_coefficient_any_frequency_solved": 0.6678030995057459,
+    "cones_below_sphere": true
+  }
+}

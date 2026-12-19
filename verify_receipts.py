@@ -72,6 +72,7 @@ MODULE_RECEIPTS = {
     "omega.r34": "omega/r34_results.json",
     "omega.priority_bounds": "omega/priority_bounds_results.json",
     "omega.max_sphere": "omega/max_sphere_results.json",
+    "omega.max_cone": "omega/max_cone_results.json",
 }
 
 EMPTY_POLICY = {"provenance_paths": {}, "relative_tolerances": {},

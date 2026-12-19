@@ -3,8 +3,8 @@
 A specification document drifts in three ways: the table gains or loses a row,
 a field is dropped, or a quoted number stops matching the receipt it names.
 Each is checked here, and the number comparison has its own negative controls.
-Result documents that cite receipts in the same form, MAX_SPHERE.md so far,
-have their numbers checked by the same rule.
+Result documents that cite receipts in the same form, MAX_SPHERE.md and
+MAX_CONE.md so far, have their numbers checked by the same rule.
 """
 import json
 import re
@@ -15,8 +15,9 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 SPECS = (HERE / 'PRIORITY_SPECS.md').read_text(encoding='utf-8')
 MAX_SPHERE = (HERE / 'MAX_SPHERE.md').read_text(encoding='utf-8')
+MAX_CONE = (HERE / 'MAX_CONE.md').read_text(encoding='utf-8')
 # Every document whose receipt citations are checked, with the fewest it may hold.
-CITING = {'PRIORITY_SPECS.md': (SPECS, 30), 'MAX_SPHERE.md': (MAX_SPHERE, 30)}
+CITING = {'PRIORITY_SPECS.md': (SPECS, 30), 'MAX_SPHERE.md': (MAX_SPHERE, 30), 'MAX_CONE.md': (MAX_CONE, 30)}
 TODO = (HERE / 'CONSOLIDATED_RESEARCH_TODO.md').read_text(encoding='utf-8')
 ARCHIVE = (HERE / 'RESEARCH_ARCHIVE.md').read_text(encoding='utf-8')
 
@@ -151,18 +152,23 @@ class PrioritySpecs(unittest.TestCase):
         self.assertIn('(PRIORITY_SPECS.md)', TODO)
         self.assertIn('No physical success.', SPECS)
         for name in ('priority_bounds.py', 'CONSOLIDATED_RESEARCH_TODO.md',
-                     'RESEARCH_ARCHIVE.md', 'R34.md', 'R33_IMPULSE.md', 'MAX_SPHERE.md'):
+                     'RESEARCH_ARCHIVE.md', 'R34.md', 'R33_IMPULSE.md', 'MAX_SPHERE.md', 'MAX_CONE.md'):
             self.assertTrue((HERE / name).is_file(), name)
             self.assertIn(name, SPECS)
 
-    def test_max_result_document_is_linked_and_claims_no_result(self):
+    def test_max_result_documents_are_linked_and_claim_no_result(self):
         self.assertIn('No physical success.', MAX_SPHERE)
         for name in ('PRIORITY_SPECS.md', 'max_sphere.py', 'max_sphere_results.json',
-                     'test_max_sphere.py', 'test_max_sphere_reference.py', 'R34.md'):
+                     'test_max_sphere.py', 'test_max_sphere_reference.py', 'R34.md', 'MAX_CONE.md'):
             self.assertTrue((HERE / name).is_file(), name)
             self.assertIn(f'({name})', MAX_SPHERE)
-        # Every relative link in either document points at a file that exists.
-        for text in (SPECS, MAX_SPHERE):
+        self.assertIn('No physical success.', MAX_CONE)
+        for name in ('PRIORITY_SPECS.md', 'MAX_SPHERE.md', 'max_cone.py', 'max_cone_results.json',
+                     'max_cone_scan.json', 'test_max_cone.py', 'test_max_cone_reference.py'):
+            self.assertTrue((HERE / name).is_file(), name)
+            self.assertIn(f'({name})', MAX_CONE)
+        # Every relative link in the three documents points at a file that exists.
+        for text in (SPECS, MAX_SPHERE, MAX_CONE):
             for target in re.findall(r'\]\(([^)#:]+)\)', text):
                 self.assertTrue((HERE / target).is_file(), target)
 
@@ -178,6 +184,14 @@ class PrioritySpecs(unittest.TestCase):
         outcomes = SPECS[SPECS.index('\n## Recorded outcomes'):SPECS.index('\n## Sources')]
         for phrase in ('Not retired.', 'ten_orders_met_everywhere = true',
                        'bound.ten_orders_met_everywhere = false'):
+            self.assertIn(phrase, outcomes)
+        # The cone outcome: below the sphere, and the sphere not the best shape.
+        cone = json.loads((HERE / 'max_cone_results.json').read_text(encoding='utf-8'))
+        self.assertIs(cone['physical_success'], False)
+        self.assertIs(cone['fitted']['cones_below_sphere'], True)
+        self.assertGreater(cone['closed_form']['oblate_supremum_over_sphere'], 1)
+        for phrase in ('The cone is solved as well', 'The sphere is not the most favourable shape.',
+                       'No bound on the spin part of an arbitrary body is proven.'):
             self.assertIn(phrase, outcomes)
         # The row is still in the active table, as "not retired" says.
         self.assertIn('MAX', sections())
