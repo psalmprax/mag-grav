@@ -33,6 +33,11 @@ is granted in two narrow ways and never to a result:
   * by declaration in receipt_policy.json, to a named value that is zero in
     exact arithmetic and prints as roundoff noise (structural_zeros).
 
+A looser relative tolerance is granted only by declaration, with its reason
+(relative_tolerances): to one value, or with * and ? to a family of values
+that share the reason, such as every number that comes out of a least-squares
+fit. It is capped at one percent, beyond which nothing is being compared.
+
 Usage:
     python verify_receipts.py                 # everything
     python verify_receipts.py 32 37           # only run_r32.py and run_r37.py
@@ -72,6 +77,7 @@ MODULE_RECEIPTS = {
 EMPTY_POLICY = {"provenance_paths": {}, "relative_tolerances": {},
                 "structural_zeros": {}}
 RELATIVE_TOLERANCE = 1e-9
+WIDEST_DECLARED_TOLERANCE = 1e-2
 # Fields a run asserts are zero: conservation residuals, ledger errors, drift.
 # These carry a huge relative spread at a negligible magnitude, so they get an
 # absolute floor. Nothing that reports a result may match this pattern, and a
@@ -100,6 +106,14 @@ def load_policy(announce=True):
                 or not 0 < floor <= NEAR_ZERO_FLOOR:
             raise SystemExit(f"policy: structural zero {target} needs a floor "
                              f"in (0, {NEAR_ZERO_FLOOR:g}]")
+    for target, entry in policy["relative_tolerances"].items():
+        tolerance = entry.get("tolerance")
+        if isinstance(tolerance, bool) or not isinstance(tolerance, (int, float)) \
+                or not RELATIVE_TOLERANCE < tolerance <= WIDEST_DECLARED_TOLERANCE \
+                or not str(entry.get("reason", "")).strip():
+            raise SystemExit(f"policy: tolerance for {target} needs a reason and a "
+                             f"value in ({RELATIVE_TOLERANCE:g}, "
+                             f"{WIDEST_DECLARED_TOLERANCE:g}]")
     if announce:
         for name, key in (("provenance", "provenance_paths"),
                           ("tolerance", "relative_tolerances"),
@@ -122,6 +136,19 @@ def structural_floor(label, policy):
     return 0.0
 
 
+def declared_tolerance(label, policy):
+    """Declared relative tolerance for a value, else the strict default.
+
+    A declaration names one value or, with * and ?, a family of them. List
+    indices are ignored, as for structural zeros. Where several declarations
+    match, the widest applies.
+    """
+    plain = LIST_INDEX.sub("", label)
+    return max((entry["tolerance"]
+                for pattern, entry in policy["relative_tolerances"].items()
+                if fnmatchcase(plain, pattern)), default=RELATIVE_TOLERANCE)
+
+
 def compare(expected, actual, label="receipt", policy=None):
     """Raise Mismatch unless actual matches expected under the rules above."""
     policy = policy or EMPTY_POLICY
@@ -138,9 +165,7 @@ def compare(expected, actual, label="receipt", policy=None):
     elif isinstance(expected, float):
         if isinstance(actual, bool) or not isinstance(actual, (int, float)):
             raise Mismatch(f"{label}: expected a number, got {actual!r}")
-        override = policy["relative_tolerances"].get(label)
-        relative = override["tolerance"] if override else RELATIVE_TOLERANCE
-        tol = relative * abs(expected)
+        tol = declared_tolerance(label, policy) * abs(expected)
         if NEAR_ZERO_FIELD.search(label.rsplit(".", 1)[-1]):
             tol = max(tol, NEAR_ZERO_FLOOR)
         tol = max(tol, structural_floor(label, policy))
@@ -230,8 +255,24 @@ def controls():
         if not rejects(expected, actual, label, declared):
             raise SystemExit(f"control failed: structural-zero policy accepted "
                              f"{actual!r} for {expected!r} at {label}")
+    # A declared relative tolerance loosens the declared family only, list
+    # elements included, takes the widest matching declaration, and still
+    # rejects a change beyond what was declared.
+    loosened = {**EMPTY_POLICY, "relative_tolerances": {
+        "run.fitted.*": {"tolerance": 1e-6},
+        "run.fitted.*.at_*": {"tolerance": 1e-5}}}
+    compare(0.533135, 0.533135 * (1 + 5e-7), "run.fitted.cone.coefficient", loosened)
+    compare([0.04], [0.04 * (1 + 5e-6)], "run.fitted.cone.at_rho", loosened)
+    for expected, actual, label in (
+            (0.533135, 0.533135 * (1 + 5e-7), "run.exact.cone.coefficient"),   # undeclared
+            (0.533135, 0.533135 * (1 + 5e-6), "run.fitted.cone.coefficient"),  # too far
+            ([0.04], [0.04 * (1 + 5e-5)], "run.fitted.cone.at_rho")):          # too far
+        if not rejects(expected, actual, label, loosened):
+            raise SystemExit(f"control failed: tolerance policy accepted "
+                             f"{actual!r} for {expected!r} at {label}")
     print("controls: verifier rejects value, count, verdict, wording, key, "
-          "length and type changes, and confines every absolute floor")
+          "length and type changes, and confines every absolute floor and "
+          "every declared tolerance")
 
 
 def snapshot(directory):
