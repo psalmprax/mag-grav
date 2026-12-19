@@ -31,6 +31,9 @@ def main():
     print("=== EDFI reference models ===", flush=True)
     subprocess.run([sys.executable, "-m", "unittest", "edfi.test_induction", "edfi.test_arrays", "edfi.test_multilayer", "edfi.test_stack_search", "edfi.test_material_screen", "edfi.test_external_force", "edfi.test_dmce", "-v"],
                    cwd=ROOT, env=env, check=True)
+    print("=== Preserved verification logs ===", flush=True)
+    subprocess.run([sys.executable, "-m", "unittest", "test_verify_logs", "-v"],
+                   cwd=ROOT, env=env, check=True)
     print("=== OMEGA integrated discovery foundation ===", flush=True)
     subprocess.run([sys.executable, "-m", "unittest", "omega.test_core", "omega.test_discovery", "omega.test_advanced", "omega.test_r3", "omega.test_r4", "omega.test_r5", "omega.test_r5_integration", "omega.test_autonomous", "omega.test_action", "omega.test_r8", "omega.test_r9", "omega.test_r10", "omega.test_r11", "omega.test_r12", "omega.test_r13", "omega.test_r14", "omega.test_r15", "omega.test_r16", "omega.test_r34", "omega.test_priority_bounds", "omega.test_priority_specs", "omega.test_max_sphere", "omega.test_max_sphere_reference", "omega.test_max_cone", "omega.test_max_cone_reference", "-v"],
                    cwd=ROOT, env=env, check=True)

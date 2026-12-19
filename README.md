@@ -25,7 +25,7 @@ python -m pip install -r requirements.txt
 python verify_unified.py
 ```
 
-The unified runner executes the original physics regression runner the metrology tests and the SELF-LIFT tests. Either suite failing causes a nonzero exit. Existing historical results and verification logs are preserved; they are not evidence of a physical breakthrough.
+The unified runner executes the original physics regression runner the metrology tests and the SELF-LIFT tests. Either suite failing causes a nonzero exit. Existing historical results and verification logs are preserved; they are not evidence of a physical breakthrough. `python verify_logs.py` checks every preserved log against `log_manifest.json`, which also records which logs are separate runs of the same suite and not copies.
 
 ## Integration provenance
 
