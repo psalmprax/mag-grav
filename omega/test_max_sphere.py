@@ -237,6 +237,129 @@ class PoyntingTheorem(unittest.TestCase):
                 m.poynting_balance(R, SIGMA, SPIN, V, 1.3/R, inner, outer, 0.0)
 
 
+class SourceBalance(unittest.TestCase):
+    TERMS = ('coulomb', 'cross', 'storage', 'flux', 'mechanical')
+
+    def test_balance_closes_at_every_instant_with_the_body_inside(self):
+        # Acceptance (3) in full: the rate of change of field energy in a ball
+        # that contains the moving body, plus the flux out of it, is the power
+        # fed by whatever moves the body. Every instant, both bodies.
+        for model in m.MODELS:
+            for x in (0.3, 1.3, 3.0, 7.5):
+                for outer in (1.2*R, 2.5*R):
+                    for j in range(8):
+                        parts = m.energy_balance_with_source(R, SIGMA, V, x/R, outer, 0.1+2*pi*j/8, 48, model)
+                        self.assertLess(abs(parts['residual']), 1e-11, (model, x, outer, j))
+
+    def test_every_term_is_needed(self):
+        # The balance is not carried by one or two terms: each of the five
+        # reaches at least 30% of the largest at some phase.
+        for model in m.MODELS:
+            largest = dict.fromkeys(self.TERMS, 0.0)
+            for j in range(24):
+                parts = m.energy_balance_with_source(R, SIGMA, V, 1.3/R, 1.2*R, 0.1+2*pi*j/24, 48, model)
+                scale = max(abs(parts[key]) for key in self.TERMS)
+                for key in self.TERMS:
+                    largest[key] = max(largest[key], abs(parts[key])/scale)
+            for key in self.TERMS:
+                self.assertGreater(largest[key], 0.3, (model, key))
+
+    def test_cycle_average_is_the_radiated_power(self):
+        for model in m.MODELS:
+            rows = [m.energy_balance_with_source(R, SIGMA, V, 1.3/R, 2.5*R, 2*pi*j/24, 48, model)
+                    for j in range(24)]
+            power = m.radiated_power(R, SIGMA, V, 1.3/R, model)
+            mean = {key: sum(row[key] for row in rows)/24 for key in self.TERMS}
+            self.assertAlmostEqual(mean['flux']/power, 1, places=12)
+            self.assertAlmostEqual(mean['mechanical']/power, 1, places=12)
+            self.assertLess(abs(mean['coulomb']+mean['cross']+mean['storage'])/power, 1e-12)
+
+    def test_quadrature_refinement_converges(self):
+        for model in m.MODELS:
+            residuals = [abs(m.energy_balance_with_source(R, SIGMA, V, 1.3/R, 2.5*R, 0.7, n, model)['residual'])
+                         for n in (4, 6, 8, 12)]
+            self.assertEqual(residuals, sorted(residuals, reverse=True))
+            self.assertGreater(residuals[0], 1e-6)
+            self.assertLess(residuals[-1], 1e-11)
+
+    def test_slow_motion_stores_the_kinetic_energy_of_the_electromagnetic_mass(self):
+        # At low frequency the power fed in is d/dt of m v^2/2 with m = (4/3) U/c^2.
+        x, phase = 1e-3, 0.6
+        k = x/R
+        mass = m.electromagnetic_mass(R, SIGMA)
+        velocity, acceleration = V*cos(phase), -k*C*V*sin(phase)
+        for model in m.MODELS:
+            parts = m.energy_balance_with_source(R, SIGMA, V, k, 50*R, phase, 48, model)
+            self.assertAlmostEqual(parts['mechanical']/(mass*velocity*acceleration), 1, delta=1e-2)
+
+    def test_carried_dipole_is_the_static_limit_of_the_field(self):
+        for model in m.MODELS:
+            for r, theta in ((1.2*R, 0.5), (3.0*R, 2.1)):
+                e_r, e_theta, _ = m.vibration_fields(R, SIGMA, V, 1e-4/R, r, theta, 'out', model)
+                d_r, d_theta = m.carried_dipole(R, SIGMA, V, 1e-4/R, r, theta)
+                self.assertLess(abs(e_r-d_r)/abs(d_r), 1e-6)
+                self.assertLess(abs(e_theta-d_theta)/abs(d_theta), 1e-6)
+
+    def test_refused_inputs(self):
+        for call in (lambda: m.energy_balance_with_source(R, SIGMA, V, 1.3/R, R, 0.0),
+                     lambda: m.energy_balance_with_source(R, SIGMA, V, 1.3/R, 0.5*R, 0.0),
+                     lambda: m.energy_balance_with_source(R, SIGMA, V, 1.3/R, 2*R, 0.0, 48, 'dielectric'),
+                     lambda: m.energy_balance_with_source(R, SIGMA, V, 0.0, 2*R, 0.0)):
+            with self.assertRaises(ValueError):
+                call()
+
+
+class SlowMotion(unittest.TestCase):
+    def test_acceleration_field_is_the_slow_limit_of_the_regular_field(self):
+        # The full bound-charge field, less the carried dipole, tends to the
+        # acceleration field. The departure is first order in kR.
+        departures = []
+        for x in (1e-3, 1e-2, 3e-2):
+            k, worst = x/R, 0.0
+            amplitude = -1j*k*C*V                          # acceleration amplitude
+            for r, theta, side in ((0.5*R, 0.7, 'in'), (0.9*R, 2.0, 'in'), (1.2*R, 0.5, 'out'),
+                                   (3.0*R, 1.9, 'out')):
+                e_r, e_theta, _ = m.vibration_fields(R, SIGMA, V, k, r, theta, side)
+                if side == 'out':
+                    d_r, d_theta = m.carried_dipole(R, SIGMA, V, k, r, theta)
+                    e_r, e_theta = e_r-d_r, e_theta-d_theta
+                u_r, u_theta = m.acceleration_field(R, SIGMA, 1.0, r, theta)
+                worst = max(worst, abs(e_r-amplitude*u_r)/abs(amplitude*u_r),
+                            abs(e_theta-amplitude*u_theta)/abs(amplitude*u_theta))
+            self.assertLess(worst, 5*x)
+            departures.append(worst)
+        self.assertAlmostEqual(departures[1]/departures[0], 10, delta=0.5)
+
+    def test_acceleration_field_inside_is_the_self_force_per_charge(self):
+        charge = 4*pi*R**2*SIGMA
+        acceleration = 7.0
+        for r, theta in INSIDE:
+            e_r, e_theta = m.acceleration_field(R, SIGMA, acceleration, r, theta)
+            along = e_r*cos(theta)-e_theta*sin(theta)
+            self.assertAlmostEqual(along*charge/(-m.electromagnetic_mass(R, SIGMA)*acceleration), 1, places=13)
+            self.assertAlmostEqual((e_r*sin(theta)+e_theta*cos(theta))/along, 0, places=13)
+        # The component along the surface is continuous across it.
+        for theta in (0.4, 1.3, 2.5):
+            inside = m.acceleration_field(R, SIGMA, acceleration, R*(1-1e-12), theta)[1]
+            outside = m.acceleration_field(R, SIGMA, acceleration, R*(1+1e-12), theta)[1]
+            self.assertAlmostEqual(outside/inside, 1, places=10)
+
+    def test_charge_induced_on_the_conductor(self):
+        # Slow limit: -2 sigma a R/c^2, from electrostatics alone.
+        acceleration = 3.0
+        self.assertAlmostEqual(m.induced_charge_from_acceleration(R, SIGMA, acceleration)
+                               / (-2*SIGMA*acceleration*R/C**2), 1, places=13)
+        # Full solution: the closed form, which tends to that limit.
+        for x in (1e-2, 5e-2, 0.5, 1.3, 7.5):
+            full = m.induced_charge(R, SIGMA, V, x/R)
+            closed = 2j*SIGMA*(V/C)*x/(1-1j*x-x*x)
+            self.assertLess(abs(full/closed-1), 1e-13/(x*x)+1e-13)
+            slow = m.induced_charge_from_acceleration(R, SIGMA, 1.0)*(-1j*x/R*C*V)
+            self.assertLess(abs(full/slow-1/(1-1j*x-x*x)), 1e-13/(x*x)+1e-13)
+        self.assertLess(abs(m.induced_charge(R, SIGMA, V, 1e-2/R)
+                            / (m.induced_charge_from_acceleration(R, SIGMA, 1.0)*(-1j*1e-2/R*C*V))-1), 2e-2)
+
+
 class PeakFlux(unittest.TestCase):
     def test_surface_gain_exceeds_one(self):
         gain, where = m.surface_gain_maximum()
@@ -513,7 +636,8 @@ class Report(unittest.TestCase):
                     self.assertTrue(isfinite(value), key)
             for key in ('jefimenko_field_error', 'faraday_relative_residual',
                         'flux_radius_relative_error', 'self_force_relative_error',
-                        'power_balance_relative_error', 'poynting_residual_outside'):
+                        'power_balance_relative_error', 'poynting_residual_outside',
+                        'source_balance_residual'):
                 self.assertLess(section[key], 1e-9, (model, key))
             self.assertAlmostEqual(section['searched_surface_coefficient']
                                    / section['combined_surface_coefficient'], 1, places=6)
@@ -523,6 +647,8 @@ class Report(unittest.TestCase):
         self.assertLess(r['bound']['potential_quadrature_relative_error'], 1e-9)
         self.assertLess(r['bound']['poynting_residual_inside'], 1e-9)
         self.assertEqual(r['conductor']['interior_field_over_surface_field'], 0.0)
+        self.assertAlmostEqual(r['conductor']['induced_charge_over_slow_limit'],
+                               1/sqrt(1-0.05**2+0.05**4), places=11)
 
     def test_surface_result_holds_at_every_frequency(self):
         # The surface coefficient is the maximum over all kR, so the surface

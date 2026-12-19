@@ -41,8 +41,9 @@ Every closed form here is checked against something that does not share its
 derivation: Biot-Savart and retarded (Jefimenko) quadrature over the surface
 currents, Faraday's law by finite differences, flux integrals at several
 radii, the Sommerfeld-Page delay formula for the self-force, the Maxwell
-stress on the conductor, and the instantaneous Poynting theorem in
-source-free shells.
+stress on the conductor, the instantaneous Poynting theorem in source-free
+shells, and the instantaneous energy balance of a ball that contains the
+moving body, with the mechanical power as its source.
 
 The prescribed motion is rigid at every frequency. A solid moves that way only
 below its first elastic resonance, where Omega R is of the order of the speed
@@ -493,6 +494,130 @@ def poynting_residual(radius, sigma, spin, speed, wavenumber, inner, outer, phas
     return poynting_balance(radius, sigma, spin, speed, wavenumber, inner, outer, phase, n, model)['residual']
 
 
+# --------------------------------------- energy balance with the source inside
+
+def carried_dipole(radius, sigma, speed, wavenumber, r, theta):
+    """First-order change (E_r, E_theta) of the Coulomb field outside a rigidly displaced shell.
+
+    Complex amplitudes for displacement amplitude i V/Omega. This is the part
+    of the first-order field that is singular on the surface; removing it
+    leaves a field that is regular there.
+    """
+    _positive(radius, wavenumber, r)
+    _finite(sigma, speed, theta)
+    moment = 1j*speed/(wavenumber*C)*sigma*radius**2/(EPS0*r**3)
+    return 2*moment*cos(theta), moment*sin(theta)
+
+
+def energy_balance_with_source(radius, sigma, speed, wavenumber, outer, phase, n=48, model='bound'):
+    """Terms of the instantaneous energy balance in the ball r < outer, body included.
+
+    The linearized field is singular on the moving surface, so the balance
+    cannot be integrated across it term by term. Instead the exact field is
+    split as E = E_C + E', with E_C the Coulomb field of the charge where it
+    is now. E' carries no net flux through any sphere, so to second order the
+    energy in the ball is
+
+        the energy of E_C, which changes because the ball is no longer centred
+        on the charge:                       rate  -Q^2 xi v/(6 pi eps0 b^3)
+        the cross term of E_C and E', which reduces to a surface integral:
+                                             -(Q xi/3) E'_r(b, pole)
+        the energy of E' and of B, both regular everywhere.
+
+    Their rates plus the flux through r = b equal the power fed by whatever
+    moves the body, -F v, with F the self-force. The second-order fields are
+    not needed: they enter only through their flux through a sphere, which is
+    fixed by the enclosed charge. Rotation adds nothing at this order.
+    """
+    _positive(radius, wavenumber, outer)
+    _finite(sigma, speed, phase)
+    if model not in MODELS:
+        raise ValueError("model must be 'bound' or 'conductor'")
+    if not outer > radius:
+        raise ValueError("the ball must contain the body")
+    rate = wavenumber*C
+    charge = 4*pi*radius**2*sigma
+    turn = cmath.exp(-1j*phase)
+
+    def now(amplitude):
+        return (amplitude*turn).real, (-1j*rate*amplitude*turn).real
+    shift, velocity = now(1j*speed/rate)
+
+    def regular(r, theta, side):
+        e_r, e_theta, b_phi = vibration_fields(radius, sigma, speed, wavenumber, r, theta, side, model)
+        if side == 'out':
+            d_r, d_theta = carried_dipole(radius, sigma, speed, wavenumber, r, theta)
+            e_r, e_theta = e_r-d_r, e_theta-d_theta
+        return now(e_r), now(e_theta), now(b_phi)
+    coulomb = -charge**2*shift*velocity/(6*pi*EPS0*outer**3)
+    (pole, pole_rate), _, _ = regular(outer, 0.0, 'out')
+    cross = -(charge/3)*(velocity*pole+shift*pole_rate)
+
+    def layer(r, side):
+        def integrand(u):
+            (e_r, de_r), (e_t, de_t), (b_p, db_p) = regular(r, acos(u), side)
+            return EPS0*(e_r*de_r+e_t*de_t)+b_p*db_p/MU0
+        return 2*pi*r*r*_integrate(integrand, -1.0, 1.0, 8)
+    storage = _integrate(lambda r: layer(r, 'out'), radius, outer, n)
+    if model == 'bound':
+        storage += _integrate(lambda r: layer(r, 'in'), 0.0, radius, n)
+
+    def outflow(u):
+        _, e_theta, b_phi = vibration_fields(radius, sigma, speed, wavenumber, outer, acos(u), 'out', model)
+        return now(e_theta)[0]*now(b_phi)[0]/MU0
+    flux = 2*pi*outer**2*_integrate(outflow, -1.0, 1.0, 8)
+    mechanical = -now(self_force(radius, sigma, speed, wavenumber, model))[0]*velocity
+    scale = max(abs(coulomb), abs(cross), abs(storage), abs(flux), abs(mechanical))
+    return dict(coulomb=coulomb, cross=cross, storage=storage, flux=flux, mechanical=mechanical,
+                residual=(coulomb+cross+storage+flux-mechanical)/scale)
+
+
+# --------------------------------------------------- slow motion, any amplitude
+
+def acceleration_field(radius, sigma, acceleration, r, theta):
+    """(E_r, E_theta) that the acceleration of a rigid charged shell adds to its Coulomb field.
+
+    Order 1/c^2, in coordinates centred on the shell where it is now:
+    E = -a phi/c^2 + grad(a . grad chi)/(8 pi eps0 c^2), with phi the Coulomb
+    potential and chi the integral of the charge times distance. The result
+    depends on the acceleration alone. The position of the shell, and so the
+    amplitude of its motion, does not enter. Inside it is uniform,
+    -(2/3) a Q/(4 pi eps0 c^2 R), which is the self-force per unit charge.
+    """
+    _positive(radius, r)
+    _finite(sigma, acceleration, theta)
+    scale = acceleration*sigma*radius**2/(EPS0*C**2)       # a Q/(4 pi eps0 c^2)
+    if r < radius:
+        inside = -2*scale/(3*radius)
+        return inside*cos(theta), -inside*sin(theta)
+    return (scale*cos(theta)*(-1/r+radius**2/(3*r**3)),
+            scale*sin(theta)*(1/(2*r)+radius**2/(6*r**3)))
+
+
+def induced_charge_from_acceleration(radius, sigma, acceleration):
+    """Coefficient of cos(theta) in the charge that acceleration induces on a conducting sphere.
+
+    The acceleration field has a component along the surface. Charge moves
+    until a dipole field cancels it, which is electrostatics. The result is
+    -2 sigma a R/c^2, at any amplitude of the motion.
+    """
+    probe = 1.0
+    e_r, e_theta = acceleration_field(radius, sigma, acceleration, radius, probe)
+    moment = -e_theta*radius**3/sin(probe)                 # dipole potential moment cos(theta)/r^2
+    return EPS0*(e_r/cos(probe)+2*moment/radius**3)
+
+
+def induced_charge(radius, sigma, speed, wavenumber):
+    """The same coefficient from the full conductor solution, as a complex amplitude.
+
+    The charge on the conductor beyond that of a rigidly displaced uniform
+    shell: eps0 times the normal field at the surface, less the carried dipole.
+    Closed form 2 i sigma (V/c) kR/(1 - i kR - (kR)^2).
+    """
+    e_r = vibration_fields(radius, sigma, speed, wavenumber, radius, 0.0, 'out', 'conductor')[0]
+    return EPS0*(e_r-carried_dipole(radius, sigma, speed, wavenumber, radius, 0.0)[0])
+
+
 # ------------------------------------------------------------- peak fluxes
 
 def surface_gain(x, model='bound'):
@@ -679,6 +804,11 @@ def _model_report(model, radius, sigma, spin, speed):
         / (slow*C*speed*electromagnetic_mass(radius, sigma)),
         poynting_residual_outside=max(abs(poynting_residual(
             radius, sigma, spin, speed, k, 1.2*radius, 2.5*radius, ph, 24, model)) for ph in phases),
+        # The same balance in a ball that contains the moving body, with the
+        # mechanical power as its source.
+        source_balance_residual=max(abs(energy_balance_with_source(
+            radius, sigma, speed, k, outer, ph, 48, model)['residual'])
+            for outer in (1.2*radius, 2.5*radius) for ph in phases),
         surface_gain_maximum=gain,
         surface_gain_argmax_kR=argmax,
         combined_surface_coefficient=coefficient,
@@ -765,6 +895,11 @@ def report():
         ten_orders_met_everywhere=bool(worst > 10))
     # No vibration field enters a conductor, and its exterior flux is largest at the surface.
     conductor.update(
+        # Charge induced by acceleration: the full solution at kR = 0.05 over
+        # its slow limit -2 sigma a R/c^2. They differ at order (kR)^2. A
+        # smaller kR would lose the difference of two nearly equal fields.
+        induced_charge_over_slow_limit=abs(induced_charge(radius, sigma, speed, 0.05/radius))
+        / abs(induced_charge_from_acceleration(radius, sigma, 0.05/radius*C*speed)),
         sheet_ratio_at_kR_40=sheet_ratio(40.0, 'conductor'),
         interior_field_over_surface_field=max(
             abs(vibration_fields(radius, sigma, speed, k, r, t, None, 'conductor')[2])

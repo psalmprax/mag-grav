@@ -5,10 +5,11 @@ and searches are its own. Its tests therefore share those primitives. Here the
 same statements are rebuilt from scipy.special, numpy's Gauss-Legendre rule and
 scipy.optimize, so an error in a shared primitive cannot hide.
 
-One check goes beyond the module. The module expands to first order in the
-vibration amplitude; the last-but-one test sums exact retarded fields for a
-shell moving by as much as its own radius, which is what supports the figures
-quoted inside the rigid limit.
+Two checks go beyond the module. The module expands to first order in the
+vibration amplitude; these sum exact retarded fields for a shell moving by as
+much as its own radius, which is what supports the figures quoted inside the
+rigid limit: the magnetic field is v x E/c^2, and the field added by
+acceleration does not depend on how far the shell has moved.
 """
 import unittest
 
@@ -189,6 +190,34 @@ class Reference(unittest.TestCase):
             self.assertAlmostEqual(coarse[1]/fine[1], 100, delta=2)
         # The comparison is not vacuous: at kR = 0.3 the two fields differ visibly.
         self.assertGreater(departure(0.3, 0.3)[0], 0.05)
+
+    def test_acceleration_field_is_the_same_at_any_amplitude(self):
+        # A shell at its turning point is at rest and accelerating. Its exact
+        # retarded field, less its Coulomb field, is the acceleration field of
+        # the module to second order in kR, whether it has moved by a hundredth
+        # of its radius or by the whole of it. The conductor differs from bound
+        # charge only by the charge this field induces, so this is what carries
+        # the rigid-limit figures over to the conductor.
+        def unit(theta, azimuth):
+            return (np.array([np.sin(theta)*np.cos(azimuth), np.sin(theta)*np.sin(azimuth), np.cos(theta)]),
+                    np.array([np.cos(theta)*np.cos(azimuth), np.cos(theta)*np.sin(azimuth), -np.sin(theta)]))
+
+        def departure(amplitude, x):
+            omega, worst = x*C/R, 0.0
+            for r, theta, azimuth in ((1.5*R, 0.6, 0.0), (2.5*R, 1.9, 1.1), (4.0*R, 2.8, 2.0)):
+                r_hat, theta_hat = unit(theta, azimuth)
+                point = r*r_hat+np.array([0.0, 0.0, amplitude*R])
+                exact = moving_shell_field(R, SIGMA, amplitude*R, omega, point, 0.0)[0]
+                coulomb = carried_static_field(R, SIGMA, amplitude*R, omega, point, 0.0)[0]
+                e_r, e_theta = m.acceleration_field(R, SIGMA, -amplitude*R*omega**2, r, theta)
+                predicted = e_r*r_hat+e_theta*theta_hat
+                worst = max(worst, np.linalg.norm(exact-coulomb-predicted)/np.linalg.norm(predicted))
+            return worst
+        for amplitude in (0.01, 0.3, 1.0):
+            coarse, fine = departure(amplitude, 2e-2), departure(amplitude, 2e-3)
+            self.assertLess(coarse, 4e-3, amplitude)
+            self.assertLess(fine, 4e-5, amplitude)
+            self.assertAlmostEqual(coarse/fine, 100, delta=3)
 
     def test_radiated_power_from_a_far_field_integral(self):
         u, w = np.polynomial.legendre.leggauss(16)
