@@ -1,0 +1,176 @@
+{
+  "simulation_only": true,
+  "physical_success": false,
+  "scenarios": [
+    {
+      "assumptions": {
+        "amplitude": 0.02,
+        "initial": 0.001,
+        "jitter": 5.0,
+        "bias": 0.0,
+        "drift": 0.0,
+        "noise": 0.1000261
+      },
+      "plan": {
+        "times": [
+          285
+        ],
+        "cost": 2,
+        "margin": 0.0018239800547295015,
+        "separated": true,
+        "worst": {
+          "rates": [
+            1.0,
+            1.2
+          ],
+          "margin": 0.0018239800547295015,
+          "minimizing": [
+            3.8415999999999997,
+            3.8435999999999995,
+            -0.0
+          ]
+        },
+        "evaluated": 18
+      },
+      "replay": {
+        "seed": 962251,
+        "draws": 120,
+        "excluded_true_rate": 0,
+        "nonunique": 0
+      },
+      "ambiguous_trace": null
+    },
+    {
+      "assumptions": {
+        "amplitude": 0.02,
+        "initial": 0.001,
+        "jitter": 5.0,
+        "bias": 0.001,
+        "drift": 0.0,
+        "noise": 0.1000261
+      },
+      "plan": {
+        "times": [
+          285
+        ],
+        "cost": 2,
+        "margin": 0.0003455808104917413,
+        "separated": true,
+        "worst": {
+          "rates": [
+            1.0,
+            1.2
+          ],
+          "margin": 0.0003455808104917413,
+          "minimizing": [
+            3.8415999999999997,
+            3.8415999999999997,
+            -0.002
+          ]
+        },
+        "evaluated": 18
+      },
+      "replay": {
+        "seed": 962251,
+        "draws": 120,
+        "excluded_true_rate": 0,
+        "nonunique": 0
+      },
+      "ambiguous_trace": null
+    },
+    {
+      "assumptions": {
+        "amplitude": 0.02,
+        "initial": 0.001,
+        "jitter": 5.0,
+        "bias": 0.002,
+        "drift": 0.0005,
+        "noise": 0.1000261
+      },
+      "plan": {
+        "times": [
+          285
+        ],
+        "cost": 2,
+        "margin": -0.002027446827742807,
+        "separated": false,
+        "worst": {
+          "rates": [
+            1.0,
+            1.2
+          ],
+          "margin": -0.002027446827742807,
+          "minimizing": [
+            3.8436,
+            3.8415999999999997,
+            -0.004
+          ]
+        },
+        "evaluated": 171
+      },
+      "replay": {
+        "seed": 962251,
+        "draws": 120,
+        "excluded_true_rate": 0,
+        "nonunique": 0
+      },
+      "ambiguous_trace": {
+        "observations": [
+          3.8426,
+          1.1034031082542533
+        ],
+        "rates": [
+          1.0,
+          1.2
+        ]
+      }
+    },
+    {
+      "assumptions": {
+        "amplitude": 0.02,
+        "initial": 0.001,
+        "jitter": 5.0,
+        "bias": 0.005,
+        "drift": 0.001,
+        "noise": 0.1000261
+      },
+      "plan": {
+        "times": [
+          285
+        ],
+        "cost": 2,
+        "margin": -0.007146529742447338,
+        "separated": false,
+        "worst": {
+          "rates": [
+            1.0,
+            1.2
+          ],
+          "margin": -0.007146529742447338,
+          "minimizing": [
+            3.8495999999999997,
+            3.8415999999999997,
+            -0.01
+          ]
+        },
+        "evaluated": 171
+      },
+      "replay": {
+        "seed": 962251,
+        "draws": 120,
+        "excluded_true_rate": 0,
+        "nonunique": 0
+      },
+      "ambiguous_trace": {
+        "observations": [
+          3.8455999999999997,
+          1.104343566796901
+        ],
+        "rates": [
+          1.0,
+          1.2
+        ]
+      }
+    }
+  ]
+}
