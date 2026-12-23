@@ -99,7 +99,7 @@ def graph(T, rate, phase, first, second):
     dp=g.scale(13,mul(amp,omega)) if first else z
     q=g.scale(g.sub(one,14),amp2) if second else z
     dq=g.scale(15,mul(amp2,omega)) if second else z
-    e=tuple(g.const(interval(x)) for x in phase)
+    e=tuple(g.const(x if isinstance(x,tuple) else interval(x)) for x in phase)
     ec=g.conj(e)
     mix=g.ca(b,g.cmul(ec,c))
     interactions=[g.cscale(g.cmul(b,c),p),
@@ -143,8 +143,19 @@ def step(g,y,h,order):
         final.append(v)
     return final
 
+def _arc(bounds):
+    # Rational half-angle chart u = tan(phi/2) on [-1,1].
+    a,b=map(Q,bounds)
+    if not -1<=a<=b<=1:
+        raise ValueError('phase outside half-angle chart')
+    def cosine(v):return (1-v*v)/(1+v*v)
+    def sine(v):return 2*v/(1+v*v)
+    return (interval(min(cosine(a),cosine(b)),1 if a<=0<=b else max(cosine(a),cosine(b))),
+            interval(sine(a),sine(b)))
+
+
 def integrate(*,T=8,overlap=Q(1,2),rate=('1','1'),phase=(Q(1),Q(0)),
-              h=Q(1,5),order=12,max_steps=4000):
+              h=Q(1,5),order=12,max_steps=4000,seed_scale=(1,1),phase_chart=None):
     if (type(T) is not int or not 1<=T<=32 or not 0<=Q(overlap)<=1 or
         len(phase)!=2 or sum(Q(x)**2 for x in phase)!=1 or not 5<=order<=16 or
         not 0<Q(h)<=Q(1,4) or type(max_steps) is not int or not 1<=max_steps<=10000):
@@ -152,7 +163,13 @@ def integrate(*,T=8,overlap=Q(1,2),rate=('1','1'),phase=(Q(1),Q(0)),
     rate=interval(*rate)
     if not 0<rate[0]<=rate[1]<=2*S:raise ValueError('rate range outside model')
     phase=tuple(map(Q,phase)); delay=T*(1-Q(overlap)); end=T+delay
-    y=[ONE,ZERO,ZERO,ZERO,sqrt_q(Q(1,40)),ZERO,ZERO,ZERO,sqrt_q(Q(1,40)),ZERO,
+    if phase_chart is not None:
+        if phase!=(1,0):raise ValueError('choose point phase or chart')
+        phase=_arc(phase_chart)
+    s0,s1=map(Q,seed_scale)
+    if not 0<=s0<=s1<=2:raise ValueError('invalid preparation amplitude')
+    amp=mul(sqrt_q(Q(1,40)),interval(s0,s1))
+    y=[ONE,ZERO,ZERO,ZERO,amp,ZERO,ZERO,ZERO,amp,ZERO,
        ZERO,ZERO,ONE,ZERO,ONE,ZERO]
     edges=sorted({Q(0),delay,Q(T),end})
     count=0
@@ -170,7 +187,8 @@ def integrate(*,T=8,overlap=Q(1,2),rate=('1','1'),phase=(Q(1),Q(0)),
     n=[add(square(y[i]),square(y[i+1])) for i in range(0,10,2)]
     bare=sum_i(mul(x,interval(f)) for x,f in zip(n,(4,2,2,1,1)))
     total=add(bare,y[11])
-    if not total[0]<=interval(Q(163,40))[0]<=total[1]:
+    initial=interval(4+Q(3,40)*s0*s0,4+Q(3,40)*s1*s1)
+    if not total[0]<=initial[0]<=initial[1]<=total[1]:
         raise ArithmeticError('bare energy ledger outside enclosure')
     return dict(scale=S,steps=count,target=add(n[3],n[4]),signed_work=y[10],loss=y[11],
                 bare=bare,ledger=total,amplitudes=y[:10],physical_success=False)
