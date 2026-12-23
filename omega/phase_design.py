@@ -19,8 +19,13 @@ CONTROLS = [(T, overlap, j*pi/16) for T, overlap in ((24, .75), (17, .375))
             for j in range(16)]
 
 
-def simulate(T, overlap, step, phases, losses):
+def simulate(T, overlap, step, phases, losses, *, seed_scale=1., read_delay=100.):
     """Vector RK4. Integrate signed modulation work and lost bare energy."""
+    seed_scale, read_delay = (np.broadcast_to(np.asarray(x, dtype=float), (len(phases),))
+                              for x in (seed_scale, read_delay))
+    if (not np.isfinite([seed_scale, read_delay]).all() or
+            (seed_scale < 0).any() or (read_delay < 0).any()):
+        raise ValueError("invalid initial amplitude or read delay")
     delay = T*(1-overlap)
     steps = ceil((T+delay)/step)
     h = (T+delay)/steps
@@ -28,7 +33,7 @@ def simulate(T, overlap, step, phases, losses):
     gamma = np.array([.004, .012, .02, .008, .008])[:, None]*losses
     e = np.exp(1j*phases)
     y = np.zeros((7, len(phases)), dtype=np.complex128)
-    y[0], y[2], y[4] = 1., sqrt(.025), sqrt(.025)
+    y[0], y[2], y[4] = 1., sqrt(.025)*seed_scale, sqrt(.025)*seed_scale
 
     def pulse(t):
         if not 0 < t < T:
@@ -59,12 +64,12 @@ def simulate(T, overlap, step, phases, losses):
         c = rhs(t+h/2, y+h/2*b)
         d = rhs(t+h, y+h*c)
         y += (h/6)*(a+2*b+2*c+d)
-    residual = float(np.max(np.abs((f*np.abs(y[:5])**2).sum(axis=0)+y[6].real-4.075)))
+    residual = float(np.max(np.abs((f*np.abs(y[:5])**2).sum(axis=0)+y[6].real-(4.+.075*seed_scale**2))))
     if not np.isfinite(y).all() or residual > 2e-6:
         raise ArithmeticError("bare energy and damping ledger disagree")
     # After the pulse both couplings vanish. Closed-form free decay
-    # supplies a separate observable after 100 normalized time units.
-    delayed = (f*np.abs(y[:5])**2*np.exp(-100*gamma)).sum(axis=0)
+    # supplies a separate observable after the requested delay (default 100).
+    delayed = (f*np.abs(y[:5])**2*np.exp(-read_delay*gamma)).sum(axis=0)
     return np.abs(y[3])**2+np.abs(y[4])**2, y[5].real, y[6].real, delayed, residual
 
 

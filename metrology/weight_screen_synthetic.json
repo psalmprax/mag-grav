@@ -1,0 +1,71 @@
+{
+  "synthetic": true,
+  "trials": {
+    "0": {
+      "status": "below_weight_under_bounds",
+      "blank_consistent": true,
+      "weight_interval_uN": [
+        "19619999/2",
+        "19620001/2"
+      ],
+      "differential_uN": [
+        "-200167/100000",
+        "200167/100000"
+      ],
+      "upper_weight_fraction": "200167/980999950000",
+      "active_uN": [
+        "-200167/200000",
+        "200167/200000"
+      ],
+      "blank_uN": [
+        "-200167/200000",
+        "200167/200000"
+      ],
+      "physical_success": false
+    },
+    "100": {
+      "status": "below_weight_under_bounds",
+      "blank_consistent": true,
+      "weight_interval_uN": [
+        "19619999/2",
+        "19620001/2"
+      ],
+      "differential_uN": [
+        "9799833/100000",
+        "10200167/100000"
+      ],
+      "upper_weight_fraction": "10200167/980999950000",
+      "active_uN": [
+        "19799833/200000",
+        "20200167/200000"
+      ],
+      "blank_uN": [
+        "-200167/200000",
+        "200167/200000"
+      ],
+      "physical_success": false
+    },
+    "9810000": {
+      "status": "overlaps_weight",
+      "blank_consistent": true,
+      "weight_interval_uN": [
+        "19619999/2",
+        "19620001/2"
+      ],
+      "differential_uN": [
+        "980999799833/100000",
+        "981000200167/100000"
+      ],
+      "upper_weight_fraction": "981000200167/980999950000",
+      "active_uN": [
+        "1961999799833/200000",
+        "1962000200167/200000"
+      ],
+      "blank_uN": [
+        "-200167/200000",
+        "200167/200000"
+      ],
+      "physical_success": false
+    }
+  }
+}

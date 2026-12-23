@@ -1,0 +1,1352 @@
+{
+  "studies": [
+    {
+      "half_width": [
+        0,
+        0,
+        0
+      ],
+      "drift_ticks": 0,
+      "grid_rows": 1,
+      "held_rows": 1,
+      "max_residual": 1.3162155809709475e-09,
+      "inseparable_pairs": [],
+      "nominal_replay": {
+        "terminal_paths": 208,
+        "failed_paths": 0,
+        "outside": 0
+      },
+      "tests": {
+        "two": {
+          "status": "solved",
+          "visits": 699,
+          "cost": 2,
+          "first": 3,
+          "replay": {
+            "cost": 2,
+            "readings": 2,
+            "cells": 410
+          },
+          "held": {
+            "terminal_paths": 208,
+            "failed_paths": 0,
+            "outside": 0
+          },
+          "policy": {
+            "action": 3,
+            "branches": [
+              {
+                "mask": 2402338,
+                "policy": {
+                  "action": 52,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 13320196,
+                "policy": {
+                  "action": 60,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 5393,
+                "policy": {
+                  "action": 16,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 6433,
+                "policy": {
+                  "action": 4,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 10092544,
+                "policy": {
+                  "action": 44,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 584,
+                "policy": {
+                  "action": 1,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 648,
+                "policy": {
+                  "action": 1,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 1168,
+                "policy": {
+                  "action": 1,
+                  "branches": []
+                }
+              }
+            ]
+          }
+        },
+        "four": {
+          "status": "solved",
+          "visits": 2507,
+          "cost": 2,
+          "first": 3,
+          "replay": {
+            "cost": 2,
+            "readings": 2,
+            "cells": 410
+          },
+          "held": {
+            "terminal_paths": 208,
+            "failed_paths": 0,
+            "outside": 0
+          },
+          "policy": {
+            "action": 3,
+            "branches": [
+              {
+                "mask": 2402338,
+                "policy": {
+                  "action": 52,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 13320196,
+                "policy": {
+                  "action": 60,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 5393,
+                "policy": {
+                  "action": 16,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 6433,
+                "policy": {
+                  "action": 4,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 10092544,
+                "policy": {
+                  "action": 44,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 584,
+                "policy": {
+                  "action": 1,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 648,
+                "policy": {
+                  "action": 1,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 1168,
+                "policy": {
+                  "action": 1,
+                  "branches": []
+                }
+              }
+            ]
+          }
+        },
+        "priced": {
+          "status": "solved",
+          "visits": 278111,
+          "cost": 6,
+          "first": 4,
+          "replay": {
+            "cost": 6,
+            "readings": 3,
+            "cells": 769
+          },
+          "held": {
+            "terminal_paths": 252,
+            "failed_paths": 0,
+            "outside": 0
+          },
+          "policy": {
+            "action": 4,
+            "branches": [
+              {
+                "mask": 2064384,
+                "policy": {
+                  "action": 20,
+                  "branches": [
+                    {
+                      "mask": 229376,
+                      "policy": {
+                        "action": 60,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 1146880,
+                      "policy": {
+                        "action": 60,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 1835008,
+                      "policy": {
+                        "action": 44,
+                        "branches": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "mask": 9404416,
+                "policy": {
+                  "action": 20,
+                  "branches": [
+                    {
+                      "mask": 229376,
+                      "policy": {
+                        "action": 60,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 786432,
+                      "policy": {
+                        "action": 44,
+                        "branches": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "mask": 12812288,
+                "policy": {
+                  "action": 2,
+                  "branches": [
+                    {
+                      "mask": 12779520,
+                      "policy": {
+                        "action": 60,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 4292608,
+                      "policy": {
+                        "action": 60,
+                        "branches": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "mask": 14712832,
+                "policy": {
+                  "action": 28,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 280,
+                "policy": {
+                  "action": 36,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 392,
+                "policy": {
+                  "action": 12,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 28672,
+                "policy": {
+                  "action": 3,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 3,
+                "policy": {
+                  "action": 12,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 6,
+                "policy": {
+                  "action": 12,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 192,
+                "policy": {
+                  "action": 20,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 544,
+                "policy": {
+                  "action": 0,
+                  "branches": []
+                }
+              }
+            ]
+          }
+        }
+      },
+      "drive_off": {
+        "delay": 230,
+        "separation_ticks": 679047
+      },
+      "extended": [],
+      "guarded": null
+    },
+    {
+      "half_width": [
+        0.005,
+        0.001,
+        1.0
+      ],
+      "drift_ticks": 50,
+      "grid_rows": 27,
+      "held_rows": 24,
+      "max_residual": 1.3191945313906217e-09,
+      "inseparable_pairs": [
+        [
+          14,
+          13
+        ]
+      ],
+      "nominal_replay": {
+        "terminal_paths": 3884,
+        "failed_paths": 1744,
+        "outside": 1260
+      },
+      "tests": {
+        "two": {
+          "status": "inseparable"
+        },
+        "four": {
+          "status": "inseparable"
+        },
+        "priced": {
+          "status": "inseparable"
+        }
+      },
+      "drive_off": {
+        "delay": 240,
+        "separation_ticks": 553467
+      },
+      "extended": [
+        {
+          "depth": 2,
+          "status": "infeasible_at_depth",
+          "visits": 11534,
+          "cost": null,
+          "policy": null
+        },
+        {
+          "depth": 4,
+          "status": "solved",
+          "visits": 206674,
+          "cost": 3,
+          "policy": {
+            "action": 0,
+            "branches": [
+              {
+                "mask": 16744448,
+                "policy": {
+                  "action": 24,
+                  "branches": [
+                    {
+                      "mask": 229376,
+                      "policy": {
+                        "action": 55,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 1835008,
+                      "policy": {
+                        "action": 39,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 6291456,
+                      "policy": {
+                        "action": 3,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 12582912,
+                      "policy": {
+                        "action": 23,
+                        "branches": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "mask": 1560,
+                "policy": {
+                  "action": 23,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 3120,
+                "policy": {
+                  "action": 1,
+                  "branches": [
+                    {
+                      "mask": 48,
+                      "policy": {
+                        "action": 3,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 3072,
+                      "policy": {
+                        "action": 3,
+                        "branches": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "mask": 12291,
+                "policy": {
+                  "action": 19,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 24582,
+                "policy": {
+                  "action": 1,
+                  "branches": [
+                    {
+                      "mask": 6,
+                      "policy": {
+                        "action": 7,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 24576,
+                      "policy": {
+                        "action": 128,
+                        "branches": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "mask": 776,
+                "policy": {
+                  "action": 1,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 192,
+                "policy": {
+                  "action": 3,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 384,
+                "policy": {
+                  "action": 3,
+                  "branches": []
+                }
+              }
+            ]
+          },
+          "replay": {
+            "cost": 3,
+            "readings": 3,
+            "cells": 714
+          },
+          "held": {
+            "terminal_paths": 7188,
+            "failed_paths": 0,
+            "outside": 0
+          }
+        }
+      ],
+      "guarded": {
+        "status": "solved",
+        "visits": 160273,
+        "cost": 3,
+        "policy": {
+          "action": 0,
+          "branches": [
+            {
+              "mask": 16744448,
+              "policy": {
+                "action": 24,
+                "branches": [
+                  {
+                    "mask": 229376,
+                    "policy": {
+                      "action": 55,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 1835008,
+                    "policy": {
+                      "action": 39,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 6291456,
+                    "policy": {
+                      "action": 3,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 12582912,
+                    "policy": {
+                      "action": 23,
+                      "branches": []
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "mask": 1560,
+              "policy": {
+                "action": 23,
+                "branches": []
+              }
+            },
+            {
+              "mask": 3120,
+              "policy": {
+                "action": 1,
+                "branches": [
+                  {
+                    "mask": 48,
+                    "policy": {
+                      "action": 3,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 3072,
+                    "policy": {
+                      "action": 3,
+                      "branches": []
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "mask": 12291,
+              "policy": {
+                "action": 19,
+                "branches": []
+              }
+            },
+            {
+              "mask": 24582,
+              "policy": {
+                "action": 1,
+                "branches": [
+                  {
+                    "mask": 6,
+                    "policy": {
+                      "action": 7,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 24576,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "mask": 776,
+              "policy": {
+                "action": 1,
+                "branches": []
+              }
+            },
+            {
+              "mask": 192,
+              "policy": {
+                "action": 3,
+                "branches": []
+              }
+            },
+            {
+              "mask": 384,
+              "policy": {
+                "action": 3,
+                "branches": []
+              }
+            }
+          ]
+        },
+        "replay": {
+          "cost": 3,
+          "readings": 3,
+          "cells": 714
+        },
+        "fresh_rows": 32,
+        "fresh_residual": 8.23066059751909e-11,
+        "original": {
+          "terminal_paths": 7264,
+          "failed_paths": 0,
+          "outside": 0
+        },
+        "fresh": {
+          "terminal_paths": 9608,
+          "failed_paths": 0,
+          "outside": 0
+        }
+      }
+    },
+    {
+      "half_width": [
+        0.02,
+        0.005,
+        2.0
+      ],
+      "drift_ticks": 100,
+      "grid_rows": 27,
+      "held_rows": 24,
+      "max_residual": 1.3310605950778154e-09,
+      "inseparable_pairs": [
+        [
+          14,
+          13
+        ],
+        [
+          17,
+          16
+        ]
+      ],
+      "nominal_replay": {
+        "terminal_paths": 3872,
+        "failed_paths": 1691,
+        "outside": 1175
+      },
+      "tests": {
+        "two": {
+          "status": "inseparable"
+        },
+        "four": {
+          "status": "inseparable"
+        },
+        "priced": {
+          "status": "inseparable"
+        }
+      },
+      "drive_off": {
+        "delay": 250,
+        "separation_ticks": 433717
+      },
+      "extended": [
+        {
+          "depth": 2,
+          "status": "infeasible_at_depth",
+          "visits": 11481,
+          "cost": null,
+          "policy": null
+        },
+        {
+          "depth": 4,
+          "status": "solved",
+          "visits": 230883,
+          "cost": 3,
+          "policy": {
+            "action": 0,
+            "branches": [
+              {
+                "mask": 16744448,
+                "policy": {
+                  "action": 24,
+                  "branches": [
+                    {
+                      "mask": 229376,
+                      "policy": {
+                        "action": 128,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 1835008,
+                      "policy": {
+                        "action": 51,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 6291456,
+                      "policy": {
+                        "action": 3,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 12582912,
+                      "policy": {
+                        "action": 35,
+                        "branches": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "mask": 28679,
+                "policy": {
+                  "action": 1,
+                  "branches": [
+                    {
+                      "mask": 7,
+                      "policy": {
+                        "action": 19,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 28672,
+                      "policy": {
+                        "action": 128,
+                        "branches": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "mask": 1560,
+                "policy": {
+                  "action": 23,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 3120,
+                "policy": {
+                  "action": 1,
+                  "branches": [
+                    {
+                      "mask": 48,
+                      "policy": {
+                        "action": 3,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 3072,
+                      "policy": {
+                        "action": 3,
+                        "branches": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "mask": 776,
+                "policy": {
+                  "action": 1,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 192,
+                "policy": {
+                  "action": 3,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 384,
+                "policy": {
+                  "action": 3,
+                  "branches": []
+                }
+              }
+            ]
+          },
+          "replay": {
+            "cost": 3,
+            "readings": 3,
+            "cells": 794
+          },
+          "held": {
+            "terminal_paths": 8916,
+            "failed_paths": 0,
+            "outside": 0
+          }
+        }
+      ],
+      "guarded": {
+        "status": "solved",
+        "visits": 279003,
+        "cost": 3,
+        "policy": {
+          "action": 0,
+          "branches": [
+            {
+              "mask": 16744448,
+              "policy": {
+                "action": 24,
+                "branches": [
+                  {
+                    "mask": 229376,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 1835008,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 6291456,
+                    "policy": {
+                      "action": 3,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 12582912,
+                    "policy": {
+                      "action": 51,
+                      "branches": []
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "mask": 28679,
+              "policy": {
+                "action": 1,
+                "branches": [
+                  {
+                    "mask": 7,
+                    "policy": {
+                      "action": 35,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 28672,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "mask": 1560,
+              "policy": {
+                "action": 23,
+                "branches": []
+              }
+            },
+            {
+              "mask": 3120,
+              "policy": {
+                "action": 1,
+                "branches": [
+                  {
+                    "mask": 48,
+                    "policy": {
+                      "action": 19,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 3072,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "mask": 776,
+              "policy": {
+                "action": 1,
+                "branches": []
+              }
+            },
+            {
+              "mask": 192,
+              "policy": {
+                "action": 3,
+                "branches": []
+              }
+            },
+            {
+              "mask": 384,
+              "policy": {
+                "action": 3,
+                "branches": []
+              }
+            }
+          ]
+        },
+        "replay": {
+          "cost": 3,
+          "readings": 3,
+          "cells": 794
+        },
+        "fresh_rows": 32,
+        "fresh_residual": 8.304912313406021e-11,
+        "original": {
+          "terminal_paths": 9248,
+          "failed_paths": 0,
+          "outside": 0
+        },
+        "fresh": {
+          "terminal_paths": 12354,
+          "failed_paths": 0,
+          "outside": 0
+        }
+      }
+    },
+    {
+      "half_width": [
+        0.06,
+        0.02,
+        5.0
+      ],
+      "drift_ticks": 250,
+      "grid_rows": 27,
+      "held_rows": 24,
+      "max_residual": 1.3750875993423506e-09,
+      "inseparable_pairs": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          19,
+          18
+        ],
+        [
+          20,
+          19
+        ],
+        [
+          22,
+          21
+        ],
+        [
+          23,
+          22
+        ]
+      ],
+      "nominal_replay": {
+        "terminal_paths": 3908,
+        "failed_paths": 1773,
+        "outside": 1225
+      },
+      "tests": {
+        "two": {
+          "status": "inseparable"
+        },
+        "four": {
+          "status": "inseparable"
+        },
+        "priced": {
+          "status": "inseparable"
+        }
+      },
+      "drive_off": {
+        "delay": 285,
+        "separation_ticks": 106908
+      },
+      "extended": [
+        {
+          "depth": 2,
+          "status": "infeasible_at_depth",
+          "visits": 8514,
+          "cost": null,
+          "policy": null
+        },
+        {
+          "depth": 4,
+          "status": "solved",
+          "visits": 539506,
+          "cost": 3,
+          "policy": {
+            "action": 0,
+            "branches": [
+              {
+                "mask": 16744448,
+                "policy": {
+                  "action": 24,
+                  "branches": [
+                    {
+                      "mask": 229376,
+                      "policy": {
+                        "action": 128,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 1835008,
+                      "policy": {
+                        "action": 128,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 14680064,
+                      "policy": {
+                        "action": 128,
+                        "branches": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "mask": 3640,
+                "policy": {
+                  "action": 1,
+                  "branches": [
+                    {
+                      "mask": 56,
+                      "policy": {
+                        "action": 128,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 3584,
+                      "policy": {
+                        "action": 128,
+                        "branches": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "mask": 28679,
+                "policy": {
+                  "action": 1,
+                  "branches": [
+                    {
+                      "mask": 7,
+                      "policy": {
+                        "action": 128,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 28672,
+                      "policy": {
+                        "action": 128,
+                        "branches": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "mask": 1816,
+                "policy": {
+                  "action": 1,
+                  "branches": [
+                    {
+                      "mask": 24,
+                      "policy": {
+                        "action": 128,
+                        "branches": []
+                      }
+                    },
+                    {
+                      "mask": 1536,
+                      "policy": {
+                        "action": 128,
+                        "branches": []
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "mask": 192,
+                "policy": {
+                  "action": 128,
+                  "branches": []
+                }
+              },
+              {
+                "mask": 384,
+                "policy": {
+                  "action": 128,
+                  "branches": []
+                }
+              }
+            ]
+          },
+          "replay": {
+            "cost": 3,
+            "readings": 3,
+            "cells": 944
+          },
+          "held": {
+            "terminal_paths": 12408,
+            "failed_paths": 1,
+            "outside": 0
+          }
+        }
+      ],
+      "guarded": {
+        "status": "solved",
+        "visits": 559582,
+        "cost": 3,
+        "policy": {
+          "action": 0,
+          "branches": [
+            {
+              "mask": 16744448,
+              "policy": {
+                "action": 24,
+                "branches": [
+                  {
+                    "mask": 229376,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 1835008,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 14680064,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "mask": 3640,
+              "policy": {
+                "action": 1,
+                "branches": [
+                  {
+                    "mask": 56,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 3584,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "mask": 28679,
+              "policy": {
+                "action": 1,
+                "branches": [
+                  {
+                    "mask": 7,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 28672,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "mask": 1816,
+              "policy": {
+                "action": 1,
+                "branches": [
+                  {
+                    "mask": 24,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 1536,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "mask": 904,
+              "policy": {
+                "action": 1,
+                "branches": [
+                  {
+                    "mask": 384,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "mask": 192,
+              "policy": {
+                "action": 128,
+                "branches": []
+              }
+            }
+          ]
+        },
+        "replay": {
+          "cost": 3,
+          "readings": 3,
+          "cells": 973
+        },
+        "fresh_rows": 32,
+        "fresh_residual": 8.571898746367879e-11,
+        "original": {
+          "terminal_paths": 13298,
+          "failed_paths": 0,
+          "outside": 0
+        },
+        "fresh": {
+          "terminal_paths": 17898,
+          "failed_paths": 0,
+          "outside": 0
+        }
+      }
+    }
+  ],
+  "physical_success": false
+}
