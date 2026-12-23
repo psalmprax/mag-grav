@@ -1,0 +1,485 @@
+{
+  "sensitivity": [
+    {
+      "amplitude": 0.0,
+      "paired_radius_limit": "unneeded",
+      "grid": [
+        {
+          "delay": 285,
+          "margin": 0.010691012005926481,
+          "separated": true,
+          "reference": null
+        },
+        {
+          "delay": 285,
+          "margin": 0.010691012005926481,
+          "separated": true,
+          "reference": 0.1
+        },
+        {
+          "delay": 285,
+          "margin": 0.010691012005926481,
+          "separated": true,
+          "reference": 0.01
+        },
+        {
+          "delay": 285,
+          "margin": 0.010691012005926481,
+          "separated": true,
+          "reference": 0.005
+        },
+        {
+          "delay": 285,
+          "margin": 0.010691012005926481,
+          "separated": true,
+          "reference": 0.001
+        },
+        {
+          "delay": 285,
+          "margin": 0.010691012005926481,
+          "separated": true,
+          "reference": 0.0
+        }
+      ]
+    },
+    {
+      "amplitude": 0.001,
+      "paired_radius_limit": "unneeded",
+      "grid": [
+        {
+          "delay": 290,
+          "margin": 0.0061050815925289825,
+          "separated": true,
+          "reference": null
+        },
+        {
+          "delay": 290,
+          "margin": 0.0061050815925289825,
+          "separated": true,
+          "reference": 0.1
+        },
+        {
+          "delay": 290,
+          "margin": 0.0061050815925289825,
+          "separated": true,
+          "reference": 0.01
+        },
+        {
+          "delay": 285,
+          "margin": 0.007661732546315303,
+          "separated": true,
+          "reference": 0.005
+        },
+        {
+          "delay": 285,
+          "margin": 0.009748135569364491,
+          "separated": true,
+          "reference": 0.001
+        },
+        {
+          "delay": 285,
+          "margin": 0.01026973632512651,
+          "separated": true,
+          "reference": 0.0
+        }
+      ]
+    },
+    {
+      "amplitude": 0.005,
+      "paired_radius_limit": 0.016724430909352606,
+      "grid": [
+        {
+          "delay": 310,
+          "margin": -0.011266128163920253,
+          "separated": false,
+          "reference": null
+        },
+        {
+          "delay": 310,
+          "margin": -0.011266128163920253,
+          "separated": false,
+          "reference": 0.1
+        },
+        {
+          "delay": 290,
+          "margin": 0.0034064567074183483,
+          "separated": true,
+          "reference": 0.01
+        },
+        {
+          "delay": 285,
+          "margin": 0.005980844687356157,
+          "separated": true,
+          "reference": 0.005
+        },
+        {
+          "delay": 285,
+          "margin": 0.008067247710405123,
+          "separated": true,
+          "reference": 0.001
+        },
+        {
+          "delay": 285,
+          "margin": 0.008588848466167365,
+          "separated": true,
+          "reference": 0.0
+        }
+      ]
+    },
+    {
+      "amplitude": 0.01,
+      "paired_radius_limit": 0.012583763381883273,
+      "grid": [
+        {
+          "delay": 335,
+          "margin": -0.030944952313993745,
+          "separated": false,
+          "reference": null
+        },
+        {
+          "delay": 335,
+          "margin": -0.030944952313993745,
+          "separated": false,
+          "reference": 0.1
+        },
+        {
+          "delay": 290,
+          "margin": 0.0013157333613382782,
+          "separated": true,
+          "reference": 0.01
+        },
+        {
+          "delay": 285,
+          "margin": 0.0038892183081973286,
+          "separated": true,
+          "reference": 0.005
+        },
+        {
+          "delay": 285,
+          "margin": 0.005975621331246295,
+          "separated": true,
+          "reference": 0.001
+        },
+        {
+          "delay": 285,
+          "margin": 0.006497222087008536,
+          "separated": true,
+          "reference": 0.0
+        }
+      ]
+    },
+    {
+      "amplitude": 0.02,
+      "paired_radius_limit": 0.004496889190782838,
+      "grid": [
+        {
+          "delay": 385,
+          "margin": -0.06438807560695436,
+          "separated": false,
+          "reference": null
+        },
+        {
+          "delay": 345,
+          "margin": -0.04301211486229495,
+          "separated": false,
+          "reference": 0.1
+        },
+        {
+          "delay": 290,
+          "margin": -0.0028341154968766213,
+          "separated": false,
+          "reference": 0.01
+        },
+        {
+          "delay": 285,
+          "margin": -0.00026242296831946454,
+          "separated": false,
+          "reference": 0.005
+        },
+        {
+          "delay": 285,
+          "margin": 0.0018239800547295015,
+          "separated": true,
+          "reference": 0.001
+        },
+        {
+          "delay": 285,
+          "margin": 0.002345580810491743,
+          "separated": true,
+          "reference": 0.0
+        }
+      ]
+    },
+    {
+      "amplitude": 0.05,
+      "paired_radius_limit": null,
+      "grid": [
+        {
+          "delay": 500,
+          "margin": -0.13094987961096777,
+          "separated": false,
+          "reference": null
+        },
+        {
+          "delay": 350,
+          "margin": -0.05479763441633401,
+          "separated": false,
+          "reference": 0.1
+        },
+        {
+          "delay": 290,
+          "margin": -0.015030879399953845,
+          "separated": false,
+          "reference": 0.01
+        },
+        {
+          "delay": 285,
+          "margin": -0.0124644549434626,
+          "separated": false,
+          "reference": 0.005
+        },
+        {
+          "delay": 285,
+          "margin": -0.010378051920413633,
+          "separated": false,
+          "reference": 0.001
+        },
+        {
+          "delay": 285,
+          "margin": -0.009856451164651392,
+          "separated": false,
+          "reference": 0.0
+        }
+      ]
+    }
+  ],
+  "experiment": {
+    "paired": {
+      "delay": 285,
+      "margin": 0.0018239800547295015,
+      "separated": true,
+      "reference": 0.001
+    },
+    "calibration_trials": 5049,
+    "designs": [
+      {
+        "status": "infeasible_at_depth",
+        "visits": 7611,
+        "cost": null,
+        "policy": null
+      },
+      {
+        "status": "solved",
+        "visits": 181841,
+        "cost": 4,
+        "policy": {
+          "action": 0,
+          "branches": [
+            {
+              "mask": 16744448,
+              "policy": {
+                "action": 24,
+                "branches": [
+                  {
+                    "mask": 229376,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 1835008,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 14680064,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "mask": 3640,
+              "policy": {
+                "action": 1,
+                "branches": [
+                  {
+                    "mask": 56,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 3584,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "mask": 28679,
+              "policy": {
+                "action": 1,
+                "branches": [
+                  {
+                    "mask": 7,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 28672,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "mask": 1816,
+              "policy": {
+                "action": 1,
+                "branches": [
+                  {
+                    "mask": 24,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  },
+                  {
+                    "mask": 1536,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "mask": 904,
+              "policy": {
+                "action": 1,
+                "branches": [
+                  {
+                    "mask": 384,
+                    "policy": {
+                      "action": 128,
+                      "branches": []
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "mask": 192,
+              "policy": {
+                "action": 128,
+                "branches": []
+              }
+            }
+          ]
+        },
+        "checked": {
+          "cost": 4,
+          "readings": 3,
+          "cells": 673
+        }
+      }
+    ],
+    "ledger": 1.3750875993423506e-09,
+    "fresh": {
+      "seed": 966501,
+      "draws": 32,
+      "residual": 8.527312189698932e-11,
+      "paths": 51416,
+      "failed": 0,
+      "paired_nodes": 5607,
+      "max_cost": 4
+    }
+  },
+  "forces": {
+    "synthetic": true,
+    "zero": {
+      "status": "below_weight_under_bounds",
+      "blank_consistent": true,
+      "weight_interval_uN": [
+        "19619999/2",
+        "19620001/2"
+      ],
+      "differential_uN": [
+        "-200167/100000",
+        "200167/100000"
+      ],
+      "upper_weight_fraction": "200167/980999950000",
+      "active_uN": [
+        "-200167/200000",
+        "200167/200000"
+      ],
+      "blank_uN": [
+        "-200167/200000",
+        "200167/200000"
+      ],
+      "physical_success": false
+    },
+    "injection": {
+      "status": "below_weight_under_bounds",
+      "blank_consistent": true,
+      "weight_interval_uN": [
+        "19619999/2",
+        "19620001/2"
+      ],
+      "differential_uN": [
+        "9799833/100000",
+        "10200167/100000"
+      ],
+      "upper_weight_fraction": "10200167/980999950000",
+      "active_uN": [
+        "19799833/200000",
+        "20200167/200000"
+      ],
+      "blank_uN": [
+        "-200167/200000",
+        "200167/200000"
+      ],
+      "physical_success": false
+    },
+    "compensated": {
+      "status": "below_weight_under_bounds",
+      "blank_consistent": true,
+      "weight_interval_uN": [
+        "19619999/2",
+        "19620001/2"
+      ],
+      "differential_uN": [
+        "-200167/100000",
+        "200167/100000"
+      ],
+      "upper_weight_fraction": "200167/980999950000",
+      "active_uN": [
+        "-200167/200000",
+        "200167/200000"
+      ],
+      "blank_uN": [
+        "-200167/200000",
+        "200167/200000"
+      ],
+      "physical_success": false
+    },
+    "physical_success": false
+  }
+}
