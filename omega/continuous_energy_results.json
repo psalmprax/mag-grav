@@ -1,0 +1,590 @@
+{
+  "ledger": {
+    "energy": [
+      19820697,
+      37047436
+    ],
+    "loss": [
+      3727372,
+      20930397
+    ],
+    "delayed": [
+      1594765,
+      27335853
+    ],
+    "lower_modes": [
+      0,
+      37047436
+    ],
+    "scale": 10000000
+  },
+  "rate_scale": 1000000,
+  "measurement_scale": 10000000,
+  "results": [
+    {
+      "late_error": "0.1000261",
+      "power": "0",
+      "cases": [
+        {
+          "floor": {
+            "diameter": 235000,
+            "pair": [
+              313,
+              128
+            ],
+            "readings": [
+              39184000,
+              24599634,
+              19304097,
+              16064155,
+              14196578,
+              12797239,
+              11526626,
+              10372896,
+              8933758,
+              7347377,
+              5618514
+            ]
+          },
+          "tolerance": 250000,
+          "visits": 11,
+          "status": "unresolved",
+          "first_time": null,
+          "depth": 1
+        },
+        {
+          "floor": {
+            "diameter": 235000,
+            "pair": [
+              313,
+              128
+            ],
+            "readings": [
+              39184000,
+              24599634,
+              19304097,
+              16064155,
+              14196578,
+              12797239,
+              11526626,
+              10372896,
+              8933758,
+              7347377,
+              5618514
+            ]
+          },
+          "tolerance": 250000,
+          "visits": 88,
+          "status": "feasible",
+          "checked": {
+            "cost": 2,
+            "diameter": 250000,
+            "readings": 2,
+            "cells": 1474
+          },
+          "first_time": 345,
+          "depth": 2
+        },
+        {
+          "floor": {
+            "diameter": 235000,
+            "pair": [
+              313,
+              128
+            ],
+            "readings": [
+              39184000,
+              24599634,
+              19304097,
+              16064155,
+              14196578,
+              12797239,
+              11526626,
+              10372896,
+              8933758,
+              7347377,
+              5618514
+            ]
+          },
+          "tolerance": 120000,
+          "visits": 0,
+          "status": "impossible_in_box_model",
+          "first_time": null,
+          "depth": 1
+        },
+        {
+          "floor": {
+            "diameter": 235000,
+            "pair": [
+              313,
+              128
+            ],
+            "readings": [
+              39184000,
+              24599634,
+              19304097,
+              16064155,
+              14196578,
+              12797239,
+              11526626,
+              10372896,
+              8933758,
+              7347377,
+              5618514
+            ]
+          },
+          "tolerance": 120000,
+          "visits": 0,
+          "status": "impossible_in_box_model",
+          "first_time": null,
+          "depth": 2
+        },
+        {
+          "floor": {
+            "diameter": 235000,
+            "pair": [
+              313,
+              128
+            ],
+            "readings": [
+              39184000,
+              24599634,
+              19304097,
+              16064155,
+              14196578,
+              12797239,
+              11526626,
+              10372896,
+              8933758,
+              7347377,
+              5618514
+            ]
+          },
+          "tolerance": 80000,
+          "visits": 0,
+          "status": "impossible_in_box_model",
+          "first_time": null,
+          "depth": 1
+        },
+        {
+          "floor": {
+            "diameter": 235000,
+            "pair": [
+              313,
+              128
+            ],
+            "readings": [
+              39184000,
+              24599634,
+              19304097,
+              16064155,
+              14196578,
+              12797239,
+              11526626,
+              10372896,
+              8933758,
+              7347377,
+              5618514
+            ]
+          },
+          "tolerance": 80000,
+          "visits": 0,
+          "status": "impossible_in_box_model",
+          "first_time": null,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "late_error": "0.01",
+      "power": "0",
+      "cases": [
+        {
+          "floor": {
+            "diameter": 80000,
+            "pair": [
+              265,
+              204
+            ],
+            "readings": [
+              39184000,
+              24497982,
+              18969453,
+              15654442,
+              13770901,
+              12374322,
+              11118204,
+              9988420,
+              8595019,
+              7082070,
+              5465475
+            ]
+          },
+          "tolerance": 250000,
+          "visits": 11,
+          "status": "feasible",
+          "checked": {
+            "cost": 1,
+            "diameter": 220000,
+            "readings": 1,
+            "cells": 1279
+          },
+          "first_time": 160,
+          "depth": 1
+        },
+        {
+          "floor": {
+            "diameter": 80000,
+            "pair": [
+              265,
+              204
+            ],
+            "readings": [
+              39184000,
+              24497982,
+              18969453,
+              15654442,
+              13770901,
+              12374322,
+              11118204,
+              9988420,
+              8595019,
+              7082070,
+              5465475
+            ]
+          },
+          "tolerance": 250000,
+          "visits": 11,
+          "status": "feasible",
+          "checked": {
+            "cost": 1,
+            "diameter": 220000,
+            "readings": 1,
+            "cells": 1279
+          },
+          "first_time": 160,
+          "depth": 2
+        },
+        {
+          "floor": {
+            "diameter": 80000,
+            "pair": [
+              265,
+              204
+            ],
+            "readings": [
+              39184000,
+              24497982,
+              18969453,
+              15654442,
+              13770901,
+              12374322,
+              11118204,
+              9988420,
+              8595019,
+              7082070,
+              5465475
+            ]
+          },
+          "tolerance": 120000,
+          "visits": 11,
+          "status": "feasible",
+          "checked": {
+            "cost": 1,
+            "diameter": 120000,
+            "readings": 1,
+            "cells": 1279
+          },
+          "first_time": 345,
+          "depth": 1
+        },
+        {
+          "floor": {
+            "diameter": 80000,
+            "pair": [
+              265,
+              204
+            ],
+            "readings": [
+              39184000,
+              24497982,
+              18969453,
+              15654442,
+              13770901,
+              12374322,
+              11118204,
+              9988420,
+              8595019,
+              7082070,
+              5465475
+            ]
+          },
+          "tolerance": 120000,
+          "visits": 11,
+          "status": "feasible",
+          "checked": {
+            "cost": 1,
+            "diameter": 120000,
+            "readings": 1,
+            "cells": 1279
+          },
+          "first_time": 345,
+          "depth": 2
+        },
+        {
+          "floor": {
+            "diameter": 80000,
+            "pair": [
+              265,
+              204
+            ],
+            "readings": [
+              39184000,
+              24497982,
+              18969453,
+              15654442,
+              13770901,
+              12374322,
+              11118204,
+              9988420,
+              8595019,
+              7082070,
+              5465475
+            ]
+          },
+          "tolerance": 80000,
+          "visits": 11,
+          "status": "unresolved",
+          "first_time": null,
+          "depth": 1
+        },
+        {
+          "floor": {
+            "diameter": 80000,
+            "pair": [
+              265,
+              204
+            ],
+            "readings": [
+              39184000,
+              24497982,
+              18969453,
+              15654442,
+              13770901,
+              12374322,
+              11118204,
+              9988420,
+              8595019,
+              7082070,
+              5465475
+            ]
+          },
+          "tolerance": 80000,
+          "visits": 2475,
+          "status": "feasible",
+          "checked": {
+            "cost": 2,
+            "diameter": 80000,
+            "readings": 2,
+            "cells": 8824
+          },
+          "first_time": 450,
+          "depth": 2
+        }
+      ]
+    },
+    {
+      "late_error": "0.01",
+      "power": "0.00001",
+      "cases": [
+        {
+          "floor": {
+            "diameter": 90000,
+            "pair": [
+              277,
+              208
+            ],
+            "readings": [
+              39184000,
+              24435849,
+              18890078,
+              15567349,
+              13680408,
+              12281803,
+              11024240,
+              9893469,
+              8499262,
+              6985937,
+              5369423
+            ]
+          },
+          "tolerance": 250000,
+          "visits": 11,
+          "status": "feasible",
+          "checked": {
+            "cost": 1,
+            "diameter": 220000,
+            "readings": 1,
+            "cells": 1279
+          },
+          "first_time": 160,
+          "depth": 1
+        },
+        {
+          "floor": {
+            "diameter": 90000,
+            "pair": [
+              277,
+              208
+            ],
+            "readings": [
+              39184000,
+              24435849,
+              18890078,
+              15567349,
+              13680408,
+              12281803,
+              11024240,
+              9893469,
+              8499262,
+              6985937,
+              5369423
+            ]
+          },
+          "tolerance": 250000,
+          "visits": 11,
+          "status": "feasible",
+          "checked": {
+            "cost": 1,
+            "diameter": 220000,
+            "readings": 1,
+            "cells": 1279
+          },
+          "first_time": 160,
+          "depth": 2
+        },
+        {
+          "floor": {
+            "diameter": 90000,
+            "pair": [
+              277,
+              208
+            ],
+            "readings": [
+              39184000,
+              24435849,
+              18890078,
+              15567349,
+              13680408,
+              12281803,
+              11024240,
+              9893469,
+              8499262,
+              6985937,
+              5369423
+            ]
+          },
+          "tolerance": 120000,
+          "visits": 11,
+          "status": "feasible",
+          "checked": {
+            "cost": 1,
+            "diameter": 115000,
+            "readings": 1,
+            "cells": 1279
+          },
+          "first_time": 390,
+          "depth": 1
+        },
+        {
+          "floor": {
+            "diameter": 90000,
+            "pair": [
+              277,
+              208
+            ],
+            "readings": [
+              39184000,
+              24435849,
+              18890078,
+              15567349,
+              13680408,
+              12281803,
+              11024240,
+              9893469,
+              8499262,
+              6985937,
+              5369423
+            ]
+          },
+          "tolerance": 120000,
+          "visits": 11,
+          "status": "feasible",
+          "checked": {
+            "cost": 1,
+            "diameter": 115000,
+            "readings": 1,
+            "cells": 1279
+          },
+          "first_time": 390,
+          "depth": 2
+        },
+        {
+          "floor": {
+            "diameter": 90000,
+            "pair": [
+              277,
+              208
+            ],
+            "readings": [
+              39184000,
+              24435849,
+              18890078,
+              15567349,
+              13680408,
+              12281803,
+              11024240,
+              9893469,
+              8499262,
+              6985937,
+              5369423
+            ]
+          },
+          "tolerance": 80000,
+          "visits": 0,
+          "status": "impossible_in_box_model",
+          "first_time": null,
+          "depth": 1
+        },
+        {
+          "floor": {
+            "diameter": 90000,
+            "pair": [
+              277,
+              208
+            ],
+            "readings": [
+              39184000,
+              24435849,
+              18890078,
+              15567349,
+              13680408,
+              12281803,
+              11024240,
+              9893469,
+              8499262,
+              6985937,
+              5369423
+            ]
+          },
+          "tolerance": 80000,
+          "visits": 0,
+          "status": "impossible_in_box_model",
+          "first_time": null,
+          "depth": 2
+        }
+      ]
+    }
+  ],
+  "physical_success": false
+}

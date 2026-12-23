@@ -1,0 +1,577 @@
+{
+  "times": [
+    0,
+    160,
+    285,
+    450
+  ],
+  "records": [
+    {
+      "noise": "0.1000261",
+      "samples": [
+        {
+          "readings": [
+            "3.974902397",
+            "1.870971346",
+            "0.993527031",
+            "0.498576995"
+          ],
+          "simulated_rate": 1.152303581179622,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                1110937,
+                1200000
+              ]
+            ],
+            "hull_width": 89063,
+            "rate_scale": 1000000,
+            "visits": 123,
+            "excluded": 5,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "3.921275247",
+            "2.186430427",
+            "1.523637579",
+            "0.826086752"
+          ],
+          "simulated_rate": 0.8660916625497902,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                815625,
+                906250
+              ]
+            ],
+            "hull_width": 90625,
+            "rate_scale": 1000000,
+            "visits": 129,
+            "excluded": 7,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "3.939255954",
+            "2.346705516",
+            "1.540861956",
+            "0.857824496"
+          ],
+          "simulated_rate": 0.8429560937295819,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                800000,
+                900000
+              ]
+            ],
+            "hull_width": 100000,
+            "rate_scale": 1000000,
+            "visits": 131,
+            "excluded": 2,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "4.073342801",
+            "1.878723839",
+            "1.032865698",
+            "0.530884391"
+          ],
+          "simulated_rate": 1.155270553485162,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                1101562,
+                1200000
+              ]
+            ],
+            "hull_width": 98438,
+            "rate_scale": 1000000,
+            "visits": 131,
+            "excluded": 3,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "4.040828622",
+            "2.350173945",
+            "1.434604260",
+            "0.871670727"
+          ],
+          "simulated_rate": 0.8596537389682228,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                832812,
+                932813
+              ]
+            ],
+            "hull_width": 100001,
+            "rate_scale": 1000000,
+            "visits": 143,
+            "excluded": 8,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "4.029766201",
+            "2.104715323",
+            "1.230642168",
+            "0.587645311"
+          ],
+          "simulated_rate": 1.0231215241294391,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                970312,
+                1128125
+              ]
+            ],
+            "hull_width": 157813,
+            "rate_scale": 1000000,
+            "visits": 219,
+            "excluded": 9,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "4.109343153",
+            "1.995874770",
+            "1.120826503",
+            "0.627148370"
+          ],
+          "simulated_rate": 1.0818787816013224,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                1043750,
+                1156250
+              ]
+            ],
+            "hull_width": 112500,
+            "rate_scale": 1000000,
+            "visits": 157,
+            "excluded": 7,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "3.849026461",
+            "1.992919423",
+            "1.125540541",
+            "0.548330185"
+          ],
+          "simulated_rate": 1.025499118470828,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                984375,
+                1146875
+              ]
+            ],
+            "hull_width": 162500,
+            "rate_scale": 1000000,
+            "visits": 221,
+            "excluded": 7,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "3.950267292",
+            "2.336146966",
+            "1.549122673",
+            "0.952568138"
+          ],
+          "simulated_rate": 0.8442703287309294,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                800000,
+                862500
+              ]
+            ],
+            "hull_width": 62500,
+            "rate_scale": 1000000,
+            "visits": 87,
+            "excluded": 4,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "4.049912791",
+            "2.049874827",
+            "1.283414648",
+            "0.667650841"
+          ],
+          "simulated_rate": 1.07795120648083,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                957812,
+                1100000
+              ]
+            ],
+            "hull_width": 142188,
+            "rate_scale": 1000000,
+            "visits": 191,
+            "excluded": 5,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "3.944191970",
+            "2.410272103",
+            "1.408751719",
+            "0.902945732"
+          ],
+          "simulated_rate": 0.8561536213517486,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                826562,
+                864063
+              ]
+            ],
+            "hull_width": 37501,
+            "rate_scale": 1000000,
+            "visits": 63,
+            "excluded": 8,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "3.869528385",
+            "2.353922228",
+            "1.545990166",
+            "0.785980393"
+          ],
+          "simulated_rate": 0.8325426491118056,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                807812,
+                873438
+              ]
+            ],
+            "hull_width": 65626,
+            "rate_scale": 1000000,
+            "visits": 95,
+            "excluded": 6,
+            "pending": 0
+          }
+        }
+      ],
+      "mean_width": 0.10156291666666667,
+      "maximum_width": 0.1625
+    },
+    {
+      "noise": "0.01",
+      "samples": [
+        {
+          "readings": [
+            "3.881056472",
+            "2.103405778",
+            "1.302494643",
+            "0.697219136"
+          ],
+          "simulated_rate": 0.9565895718625613,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                932812,
+                975000
+              ]
+            ],
+            "hull_width": 42188,
+            "rate_scale": 1000000,
+            "visits": 65,
+            "excluded": 6,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "4.101214571",
+            "2.371461888",
+            "1.566391783",
+            "0.899649821"
+          ],
+          "simulated_rate": 0.8323340328921047,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                825000,
+                860938
+              ]
+            ],
+            "hull_width": 35938,
+            "rate_scale": 1000000,
+            "visits": 57,
+            "excluded": 6,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "3.988754600",
+            "2.310901070",
+            "1.490303109",
+            "0.842672476"
+          ],
+          "simulated_rate": 0.8641085910013668,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                845312,
+                881250
+              ]
+            ],
+            "hull_width": 35938,
+            "rate_scale": 1000000,
+            "visits": 61,
+            "excluded": 8,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "3.899666504",
+            "1.934419982",
+            "1.099356807",
+            "0.531684630"
+          ],
+          "simulated_rate": 1.1186376135293243,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                1082812,
+                1132813
+              ]
+            ],
+            "hull_width": 50001,
+            "rate_scale": 1000000,
+            "visits": 81,
+            "excluded": 9,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "4.138844091",
+            "1.944266946",
+            "1.116644478",
+            "0.499742451"
+          ],
+          "simulated_rate": 1.1690589670307219,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                1148437,
+                1179688
+              ]
+            ],
+            "hull_width": 31251,
+            "rate_scale": 1000000,
+            "visits": 59,
+            "excluded": 10,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "3.973902048",
+            "1.979742549",
+            "1.196072930",
+            "0.581823076"
+          ],
+          "simulated_rate": 1.0646505853631392,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                1046875,
+                1081250
+              ]
+            ],
+            "hull_width": 34375,
+            "rate_scale": 1000000,
+            "visits": 59,
+            "excluded": 8,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "3.975273702",
+            "2.118070281",
+            "1.309416915",
+            "0.687680015"
+          ],
+          "simulated_rate": 0.9824069598167327,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                954687,
+                995313
+              ]
+            ],
+            "hull_width": 40626,
+            "rate_scale": 1000000,
+            "visits": 65,
+            "excluded": 7,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "3.884854299",
+            "2.084180715",
+            "1.253083202",
+            "0.655728592"
+          ],
+          "simulated_rate": 0.9978261361412507,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                967187,
+                1010938
+              ]
+            ],
+            "hull_width": 43751,
+            "rate_scale": 1000000,
+            "visits": 75,
+            "excluded": 10,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "4.025786096",
+            "2.172313397",
+            "1.367243454",
+            "0.734395408"
+          ],
+          "simulated_rate": 0.9418125341851369,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                926562,
+                965625
+              ]
+            ],
+            "hull_width": 39063,
+            "rate_scale": 1000000,
+            "visits": 63,
+            "excluded": 7,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "3.992820167",
+            "2.270454834",
+            "1.468526517",
+            "0.796724451"
+          ],
+          "simulated_rate": 0.8927204224514916,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                876562,
+                901563
+              ]
+            ],
+            "hull_width": 25001,
+            "rate_scale": 1000000,
+            "visits": 51,
+            "excluded": 10,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "4.118174501",
+            "2.336267444",
+            "1.468295494",
+            "0.798092054"
+          ],
+          "simulated_rate": 0.9108565604256058,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                893750,
+                923438
+              ]
+            ],
+            "hull_width": 29688,
+            "rate_scale": 1000000,
+            "visits": 53,
+            "excluded": 8,
+            "pending": 0
+          }
+        },
+        {
+          "readings": [
+            "4.103327003",
+            "2.248446983",
+            "1.427613764",
+            "0.754226686"
+          ],
+          "simulated_rate": 0.9310721986223236,
+          "result": {
+            "status": "outer_bound",
+            "intervals": [
+              [
+                921875,
+                950000
+              ]
+            ],
+            "hull_width": 28125,
+            "rate_scale": 1000000,
+            "visits": 47,
+            "excluded": 6,
+            "pending": 0
+          }
+        }
+      ],
+      "mean_width": 0.03632875,
+      "maximum_width": 0.050001
+    }
+  ],
+  "physical_success": false
+}
