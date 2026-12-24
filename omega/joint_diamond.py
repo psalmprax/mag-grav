@@ -79,3 +79,57 @@ def design(receipt,*,bias=(-3000,3000),quantum=1000,mapper=map):
     result=model.plan(prices,depth=4,budget=100000)
     return dict(quantum=quantum,bias=bias,scale=tick,actions=FIELDS,prices=prices,
                 worlds=len(model.targets),decision=result,physical_success=False)
+
+
+def adaptive_cover(domain,*,T=8,overlap='1/2',max_width=Q(1,50),max_cells=64,quadrant=0):
+    """Adaptively bisect a 3D (rate, seed_scale, phase_chart) box until every cell clears max_width."""
+    if len(domain)!=3 or type(max_cells) is not int or not 1<=max_cells<=1024 or Q(max_width)<=0:
+        raise ValueError('invalid adaptive cover settings')
+    if type(quadrant) is not int or quadrant not in (0,1,2,3):
+        raise ValueError('invalid phase chart quadrant')
+    root=tuple((Q(a),Q(b)) for a,b in domain)
+    if any(a>b for a,b in root):
+        raise ValueError('invalid domain')
+    spans=[b-a if b>a else Q(1) for a,b in root]
+    pending=[root]
+    approved=[]
+    tried=0
+    while pending and tried<max_cells:
+        box=pending.pop()
+        tried+=1
+        rate,scale,phase=box
+        pc=phase if quadrant==0 else (quadrant,phase[0],phase[1])
+        try:
+            r=integrate(T=T,overlap=Q(overlap),rate=rate,seed_scale=scale,phase_chart=pc)
+        except ArithmeticError:
+            r=None
+        if r is not None and Q(r['target'][1]-r['target'][0],S)<=Q(max_width):
+            approved.append(dict(box=[[str(a),str(b)] for a,b in box],
+                                 enclosure={k:list(r[k]) for k in FIELDS}))
+            continue
+        # Bisect along the axis with largest normalized remaining span.
+        axis=max(range(3),key=lambda i:(box[i][1]-box[i][0])/spans[i])
+        if box[axis][0]==box[axis][1]:
+            pending.append(box); break
+        mid=(box[axis][0]+box[axis][1])/2
+        left=list(box); left[axis]=(box[axis][0],mid)
+        right=list(box); right[axis]=(mid,box[axis][1])
+        pending.extend((tuple(right),tuple(left)))
+    res=dict(domain=[[str(a),str(b)] for a,b in root],quadrant=quadrant,T=T,overlap=str(overlap),
+             scale=S,attempts=tried,cells=approved,
+             pending=[[[str(a),str(b)] for a,b in b] for b in pending],
+             status='unresolved' if pending else 'covered',physical_success=False)
+    if not pending:
+        # Exact non-overlap + volume completeness check for axis-aligned sub-boxes.
+        boxes=[tuple((Q(a),Q(b)) for a,b in c['box']) for c in approved]
+        for i,b1 in enumerate(boxes):
+            for b2 in boxes[i+1:]:
+                if all(max(b1[d][0],b2[d][0])<min(b1[d][1],b2[d][1]) for d in range(3)):
+                    raise ArithmeticError('overlapping 3D adaptive boxes')
+        vol=sum(prod(b[d][1]-b[d][0] for d in range(3) if root[d][1]>root[d][0]) for b in boxes)
+        want_vol=prod(root[d][1]-root[d][0] for d in range(3) if root[d][1]>root[d][0])
+        if vol!=want_vol:
+            raise ArithmeticError('incomplete 3D adaptive cover')
+        res['hull']={k:[min(c['enclosure'][k][0] for c in approved),
+                        max(c['enclosure'][k][1] for c in approved)] for k in FIELDS}
+    return res

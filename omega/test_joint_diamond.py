@@ -1,7 +1,7 @@
 import unittest
 from fractions import Fraction as Q
 from omega.validated_diamond import S,_arc,integrate
-from omega.joint_diamond import cover,replay,grid
+from omega.joint_diamond import cover,replay,grid,adaptive_cover
 
 
 class JointTests(unittest.TestCase):
@@ -13,6 +13,12 @@ class JointTests(unittest.TestCase):
                 self.assertTrue(x[0]<=(1-u*u)/(1+u*u)*S<=x[1])
                 self.assertTrue(y[0]<=2*u/(1+u*u)*S<=y[1])
         with self.assertRaises(ValueError):_arc((0,2))
+        # Quadrant 2 covers the rear semicircle including destructive interference phi = pi (-1, 0).
+        r_pi=integrate(T=2,phase_chart=(2,'-0.1','0.1'))
+        r_pt=integrate(T=2,phase=(Q(-1),Q(0)))
+        for k in ('target','signed_work','loss','bare'):
+            self.assertTrue(r_pi[k][0]<=r_pt[k][0]<=r_pt[k][1]<=r_pi[k][1])
+        with self.assertRaises(ValueError):integrate(T=2,order=12.0)
 
     def test_joint_cell_and_tamper(self):
         domain=[('.8','1.2'),('.98','1.02'),('.45','.55')]
@@ -27,3 +33,7 @@ class JointTests(unittest.TestCase):
         self.assertNotIn('hull',partial)
         with self.assertRaises(ValueError):replay(partial)
         with self.assertRaises(ValueError):grid(domain,(2,0,1))
+        ac=adaptive_cover(domain,T=2,max_width=Q(1,100),max_cells=16)
+        self.assertEqual(ac['status'],'covered')
+        for k,(a,b) in ac['hull'].items():
+            self.assertTrue(a<=point[k][0]<=point[k][1]<=b)

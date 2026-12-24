@@ -54,19 +54,36 @@ class Graph:
         self.n=n; self.nodes=[('input',i) for i in range(n)]
     def const(self,v):
         self.nodes.append(('const',v));return len(self.nodes)-1
+    def _is_zero(self,idx):
+        return self.nodes[idx]==('const',ZERO)
     def op(self,k,a,b):
         self.nodes.append((k,a,b));return len(self.nodes)-1
-    def a(self,a,b):return self.op('add',a,b)
-    def m(self,a,b):return self.op('mul',a,b)
-    def scale(self,a,v):return self.m(a,self.const(v))
-    def minus(self,a):return self.scale(a,interval(-1))
+    def a(self,a,b):
+        if self._is_zero(a): return b
+        if self._is_zero(b): return a
+        return self.op('add',a,b)
+    def m(self,a,b):
+        if self._is_zero(a): return a
+        if self._is_zero(b): return b
+        return self.op('mul',a,b)
+    def sqr(self,a):
+        if self._is_zero(a): return a
+        self.nodes.append(('sqr',a));return len(self.nodes)-1
+    def scale(self,a,v):
+        if v==ZERO or self._is_zero(a): return self.const(ZERO)
+        if v==ONE: return a
+        if v==(-S,-S): return self.minus(a)
+        self.nodes.append(('cscale',a,v));return len(self.nodes)-1
+    def minus(self,a):
+        if self._is_zero(a): return a
+        self.nodes.append(('neg',a));return len(self.nodes)-1
     def sub(self,a,b):return self.a(a,self.minus(b))
     def conj(self,a):return a[0],self.minus(a[1])
     def cmul(self,a,b):
         return self.sub(self.m(a[0],b[0]),self.m(a[1],b[1])),self.a(self.m(a[0],b[1]),self.m(a[1],b[0]))
     def cscale(self,a,b):return self.m(a[0],b),self.m(a[1],b)
     def ca(self,a,b):return self.a(a[0],b[0]),self.a(a[1],b[1])
-    def norm(self,a):return self.a(self.m(a[0],a[0]),self.m(a[1],a[1]))
+    def norm(self,a):return self.a(self.sqr(a[0]),self.sqr(a[1]))
     def linear(self,values):
         out=values[0]
         for x in values[1:]:out=self.a(out,x)
@@ -75,11 +92,23 @@ class Graph:
         coef=[[v] for v in y]+[[] for _ in self.nodes[self.n:]]
         for k in range(degree):
             for i,node in enumerate(self.nodes[self.n:],self.n):
-                tag,*args=node
-                if tag=='const':v=args[0] if k==0 else ZERO
-                elif tag=='add':v=add(coef[args[0]][k],coef[args[1]][k])
+                tag=node[0]
+                if tag=='const':v=node[1] if k==0 else ZERO
+                elif tag=='add':v=add(coef[node[1]][k],coef[node[2]][k])
+                elif tag=='neg':v=neg(coef[node[1]][k])
+                elif tag=='cscale':v=mul(coef[node[1]][k],node[2])
+                elif tag=='sqr':
+                    a=coef[node[1]]
+                    if k==0:
+                        v=square(a[0])
+                    else:
+                        half=(k+1)//2
+                        s=sum_i(mul(a[j],a[k-j]) for j in range(half))
+                        v=(2*s[0],2*s[1])
+                        if k%2==0:
+                            v=add(v,square(a[half]))
                 else:
-                    a,b=(coef[j] for j in args)
+                    a,b=coef[node[1]],coef[node[2]]
                     v=sum_i(mul(a[j],b[k-j]) for j in range(k+1))
                 coef[i].append(v)
             for i,j in enumerate(self.output):
@@ -144,7 +173,17 @@ def step(g,y,h,order):
     return final
 
 def _arc(bounds):
-    # Rational half-angle chart u = tan(phi/2) on [-1,1].
+    # Rational half-angle chart u = tan(phi/2) on [-1,1], or 3-tuple (quadrant, a, b)
+    # rotating the chart by quadrant * pi/2 (quadrant in 0..3) to cover the full circle.
+    if len(bounds)==3:
+        quad,a,b=bounds
+        if type(quad) is not int or quad not in (0,1,2,3):
+            raise ValueError('invalid phase chart quadrant')
+        c,s=_arc((a,b))
+        if quad==0: return c,s
+        if quad==1: return neg(s),c
+        if quad==2: return neg(c),neg(s)
+        return s,neg(c)
     a,b=map(Q,bounds)
     if not -1<=a<=b<=1:
         raise ValueError('phase outside half-angle chart')
@@ -157,7 +196,8 @@ def _arc(bounds):
 def integrate(*,T=8,overlap=Q(1,2),rate=('1','1'),phase=(Q(1),Q(0)),
               h=Q(1,5),order=12,max_steps=4000,seed_scale=(1,1),phase_chart=None):
     if (type(T) is not int or not 1<=T<=32 or not 0<=Q(overlap)<=1 or
-        len(phase)!=2 or sum(Q(x)**2 for x in phase)!=1 or not 5<=order<=16 or
+        len(phase)!=2 or sum(Q(x)**2 for x in phase)!=1 or
+        type(order) is not int or not 5<=order<=16 or
         not 0<Q(h)<=Q(1,4) or type(max_steps) is not int or not 1<=max_steps<=10000):
         raise ValueError('invalid integration settings')
     rate=interval(*rate)
