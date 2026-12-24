@@ -15,7 +15,7 @@ def _vec(x,n):
         raise ValueError("noncanonical field vector")
 
 
-def check(system, candidate):
+def check(system, candidate, *, backend="numpy"):
     """Prove all indices by a finite Krylov witness plus Cayley-Hamilton.
 
     If r = (A^k+c1 A^(k-1)+...+ck I)v, then the recurrence
@@ -40,26 +40,50 @@ def check(system, candidate):
     if not 0<=k<=d or type(candidate["observed"]) is not int or not max(8,2*k+4)<=candidate["observed"]<=512:
         raise ValueError("unsupported degree or observation record")
     _vec(lag,k); _vec(initial,k)
-    def dot(x,y):
-        return sum(a*b for a,b in zip(x,y))%FIELD
-    def advance(x):
-        return [dot(row,x) for row in A]
-    # Horner evaluation of the monic annihilator on v. Independent of
-    # the discovery algorithm or execution polynomial representation.
-    r=v[:]
-    x=v[:]
-    for j,c in enumerate(lag):
-        if dot(u,x)!=initial[j]:
-            raise ValueError("incorrect initial value")
-        x=advance(x)
-        r=[(a+c*b)%FIELD for a,b in zip(advance(r),v)]
-    residual=[]
-    for j in range(d):
-        y=dot(u,r)
-        residual.append(y)
-        if y:
-            raise ValueError(f"nonzero Krylov residual at {j}")
-        r=advance(r)
+    if backend == "numpy":
+        import numpy as np
+        matrix = np.asarray(A, dtype=np.int64)
+        left = np.asarray(u, dtype=np.int64)
+        right = np.asarray(v, dtype=np.int64)
+        # Each unscaled dot product is bounded by 128*(FIELD-1)**2,
+        # and Horner's scaled vector addition by FIELD**2.
+        residual_state = right.copy()
+        state = right.copy()
+        for index, coefficient in enumerate(lag):
+            if int(left @ state % FIELD) != initial[index]:
+                raise ValueError("incorrect initial value")
+            state = (matrix @ state) % FIELD
+            residual_state = (matrix @ residual_state + coefficient * right) % FIELD
+        residual = [0] * d
+        for index in range(d):
+            if not np.any(residual_state):
+                break
+            if int(left @ residual_state % FIELD):
+                raise ValueError(f"nonzero Krylov residual at {index}")
+            residual_state = (matrix @ residual_state) % FIELD
+    elif backend == "python":
+        def dot(x,y):
+            return sum(a*b for a,b in zip(x,y))%FIELD
+        def advance(x):
+            return [dot(row,x) for row in A]
+        # Horner evaluation of the monic annihilator on v. Independent of
+        # the discovery algorithm or execution polynomial representation.
+        r=v[:]
+        x=v[:]
+        for j,c in enumerate(lag):
+            if dot(u,x)!=initial[j]:
+                raise ValueError("incorrect initial value")
+            x=advance(x)
+            r=[(a+c*b)%FIELD for a,b in zip(advance(r),v)]
+        residual=[]
+        for j in range(d):
+            y=dot(u,r)
+            residual.append(y)
+            if y:
+                raise ValueError(f"nonzero Krylov residual at {j}")
+            r=advance(r)
+    else:
+        raise ValueError("unknown verification backend")
     return dict(status="proved",scope="all nonnegative indices over declared finite field",
                 dimension=d,order=k,checks=d,system_sha256=sha256(_canonical(system)).hexdigest(),
                 recurrence_sha256=sha256(_canonical(candidate)).hexdigest(),

@@ -46,6 +46,14 @@ class DeviceTests(TestCase):
                       cases=[example(shape,i) for shape in shapes]) for i in range(2)]
         with patch("metrology.device_certificate.SHAPES",shapes):
             self.assertTrue(certify(reports)["passed"])
+            split=[dict(r,protocol=2,pid=100+i,host="fixture",pci_bus="0000:01:00.0")
+                   for i,r in enumerate(reports)]
+            self.assertTrue(certify(split)["passed"])
+            for key,value in (("pid",100),("pci_bus","different"),("host","different")):
+                forged=deepcopy(split)
+                forged[1][key]=value
+                with self.assertRaises(ValueError):
+                    certify(forged)
             forged=deepcopy(reports)
             forged[1]["driver"]="different"
             with self.assertRaises(ValueError):

@@ -58,6 +58,15 @@ def certify(reports):
     fields = ("gpu","torch","triton","cupy","driver","runtime","capability","source")
     if any(not reports[0].get(k) or reports[0][k]!=reports[1].get(k) for k in fields):
         raise ValueError("incompatible measurement environment")
+    versions = [r.get("protocol",1) for r in reports]
+    if versions not in ([1,1],[2,2]):
+        raise ValueError("incompatible measurement protocols")
+    if versions==[2,2]:
+        if (any(not reports[0].get(k) or reports[0][k]!=reports[1].get(k)
+                for k in ("host","pci_bus")) or
+            any(type(r.get("pid")) is not int or r["pid"]<1 for r in reports) or
+            reports[0]["pid"]==reports[1]["pid"]):
+            raise ValueError("require independent processes on the same host and PCI device")
     decisions = []
     for r in reports:
         if len(r["cases"])!=len(SHAPES):
