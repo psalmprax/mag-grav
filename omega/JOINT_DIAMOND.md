@@ -50,3 +50,21 @@ export PYTHONPATH=.:../axiom-gtc/src OPENBLAS_NUM_THREADS=1
 python -m unittest omega.test_validated_diamond omega.test_joint_diamond
 python -m omega.bench_joint_diamond
 ```
+
+## Adaptive measurements
+
+`adaptive_cover(domain, T=2, quadrant=2, max_width='1/100', max_cells=64)`
+returns a `joint-adaptive-v1` receipt. The quadrant rotates the phase chart
+by a multiple of π/2. The budget counts attempted boxes including parents.
+The width threshold applies to target population within each accepted box.
+A pending box prevents replay and planning.
+
+Both `replay` and `design` regenerate the subdivision from the root, phase
+chart, exact rational width, budget and integration settings. They compare
+every saved leaf, enclosure and the hull. The planner uses regenerated
+damping intervals and observables. The serial adaptive traversal preserves
+the split order. The mapper argument accelerates uniform grids only.
+Older uniform receipts remain readable. Earlier adaptive receipts omit
+the subdivision settings, so regenerate them from the original experiment.
+Replay verifies consistency with the supplied settings. It cannot establish
+the origin of the experiment or validate physical lift.

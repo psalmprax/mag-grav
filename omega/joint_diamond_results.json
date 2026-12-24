@@ -1,5 +1,6 @@
 {
   "receipt": {
+    "schema": "joint-uniform-v1",
     "domain": [
       [
         ".8",

@@ -37,3 +37,63 @@ class JointTests(unittest.TestCase):
         self.assertEqual(ac['status'],'covered')
         for k,(a,b) in ac['hull'].items():
             self.assertTrue(a<=point[k][0]<=point[k][1]<=b)
+
+    def test_quadrants_and_legacy_replay(self):
+        import json
+        domain=[('1','1'),('1','1'),('0','0')]
+        for q in range(4):
+            with self.subTest(quadrant=q):
+                r=adaptive_cover(domain,T=2,max_width=1,quadrant=q)
+                self.assertEqual(replay(json.loads(json.dumps(r))),1)
+                self.assertFalse(r['physical_success'])
+        uniform=cover(domain,(1,1,1),T=2)
+        del uniform['schema']
+        self.assertEqual(replay(uniform),1)
+        with self.assertRaises(ValueError):
+            replay(dict(uniform,schema='future'))
+        del r['max_width']
+        with self.assertRaises(ValueError):
+            replay(r)
+
+    def test_adaptive_subdivision_and_tamper(self):
+        from copy import deepcopy
+        domain=[('.8','1.2'),('1','1'),('0','0')]
+        r=adaptive_cover(domain,T=2,max_width='0.00015',max_cells=3)
+        self.assertEqual(replay(r),2)
+        self.assertEqual(r['attempts'],3)
+        self.assertEqual(r['max_width'],'3/20000')
+        partial=adaptive_cover(domain,T=2,max_width='0.00015',max_cells=2)
+        self.assertEqual(partial['status'],'unresolved')
+        with self.assertRaises(ValueError):
+            replay(partial)
+        for key in ('enclosure','box','missing','quadrant','width','budget'):
+            bad=deepcopy(r)
+            if key=='enclosure': bad['cells'][0]['enclosure']['target'][0]+=1
+            if key=='box': bad['cells'][0]['box'][0][1]='1.2'
+            if key=='missing': bad['cells'].pop()
+            if key=='quadrant': bad['quadrant']=2
+            if key=='width': bad['max_width']='1'
+            if key=='budget': bad['max_cells']=2
+            with self.subTest(key=key), self.assertRaises(ArithmeticError):
+                replay(bad)
+
+    def test_relative_interiors(self):
+        from omega.joint_diamond import _check_partition
+        root=((0,4),(1,1),(0,0))
+        left=((0,2),(1,1),(0,0))
+        for bad in ([left,left], [left], [((1,5),(1,1),(0,0))]):
+            with self.assertRaises(ArithmeticError):
+                _check_partition(root,bad)
+
+    def test_adaptive_planning(self):
+        from importlib.util import find_spec
+        if find_spec('axiom_gtc') is None:
+            self.skipTest('requires sibling AXIOM-GTC')
+        from omega.joint_diamond import design
+        domain=[('.8','1.2'),('1','1'),('0','0')]
+        adaptive=adaptive_cover(domain,T=2,max_width='0.00015',max_cells=3)
+        regular=cover(domain,(2,1,1),T=2)
+        self.assertEqual(design(adaptive),design(regular))
+        adaptive['cells'][0]['enclosure']['loss'][1]+=1
+        with self.assertRaises(ArithmeticError):
+            design(adaptive)
