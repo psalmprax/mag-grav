@@ -1,0 +1,2 @@
+# AXIOM-OMEGA R11 exploratory materials and physical validation
+ASE EMT model FCC equilibrium lattice spacing compared with seven reference lattice constants and a separate numerical local-minimum stencil. This is a numerical reference benchmark, not a new experiment or a material discovery. Kepler invariant is applied to public development data, not a new fundamental law. Actual observations, uncertainty, and independent laboratory replication remain required. AXIOM-LOOP records raw exploratory results.
