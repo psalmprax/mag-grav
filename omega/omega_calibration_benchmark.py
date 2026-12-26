@@ -3,11 +3,18 @@ import numpy as np
 from scipy.stats import t as student_t
 
 def calibrate(reading,sign,time,temperature):
+    reading,sign,time,temperature=(np.asarray(a,float) for a in (reading,sign,time,temperature))
+    if reading.ndim!=1 or len(reading)<=4 or any(a.shape!=reading.shape or not np.isfinite(a).all() for a in (reading,sign,time,temperature)):
+        raise ValueError("calibration needs finite aligned observations and residual degrees of freedom")
     X=np.column_stack([sign,np.ones_like(sign),time,temperature])
-    if np.linalg.matrix_rank(X)!=4:raise ValueError("unidentifiable calibration")
-    coef=np.linalg.lstsq(X,reading,rcond=None)[0];r=reading-X@coef
+    coef,_,rank,_=np.linalg.lstsq(X,reading,rcond=None)
+    if rank!=4:raise ValueError("unidentifiable calibration")
+    r=reading-X@coef
     variance=float(r@r/(len(r)-4))
-    se=float(np.sqrt(variance*np.linalg.inv(X.T@X)[0,0]))
+    _,R=np.linalg.qr(X,mode="reduced")
+    e=np.eye(4)[0]
+    se=float(np.sqrt(variance)*np.linalg.norm(np.linalg.solve(R.T,e)))
+    if not np.isfinite(coef).all() or not np.isfinite(se):raise ValueError("nonfinite calibration")
     return float(coef[0]),se
 
 def run(seeds=128):
