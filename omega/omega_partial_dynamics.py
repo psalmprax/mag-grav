@@ -6,7 +6,7 @@ import numpy as np
 from scipy.optimize import least_squares
 
 def design(X):return np.column_stack((X[:,0],X[:,1],X[:,0]**3))
-def fit(X,y,robust):
+def fit(X,y,robust,constrained=True):
     X=np.asarray(X,float);y=np.asarray(y,float)
     if X.ndim!=2 or X.shape[1]!=2 or y.shape!=(len(X),):raise ValueError("shape")
     good=np.isfinite(X).all(axis=1)&np.isfinite(y)
@@ -18,7 +18,7 @@ def fit(X,y,robust):
     # dE/dt=-c*v^2 for this unforced oscillator, not arbitrary magnets.
     residual=A@ordinary-b
     scale=max(1e-6,1.4826*np.median(np.abs(residual-np.median(residual))))
-    r=least_squares(lambda c:A@c-b,np.maximum(ordinary,1e-8),bounds=(0,np.inf),loss="soft_l1",f_scale=scale)
+    r=least_squares(lambda c:A@c-b,np.maximum(ordinary,1e-8) if constrained else ordinary,bounds=(0,np.inf) if constrained else (-np.inf,np.inf),loss="soft_l1",f_scale=scale)
     if not r.success:raise ValueError("fit failed")
     return r.x
 
@@ -31,15 +31,17 @@ def experiment(seeds=32):
         y[r.choice(len(y),100,replace=False)]=np.nan
         for j in range(2):X[r.choice(len(y),40,replace=False),j]=np.nan
         Xt=r.uniform(-2,2,(400,2));truth=-design(Xt)@coef
-        a,b=fit(X,y,False),fit(X,y,True)
+        a,b,u=fit(X,y,False),fit(X,y,True),fit(X,y,True,constrained=False)
         rows.append({"seed":seed,"observed":int((np.isfinite(X).all(axis=1)&np.isfinite(y)).sum()),
                      "ols_rmse":float(np.sqrt(np.mean((-design(Xt)@a-truth)**2))),
                      "robust_rmse":float(np.sqrt(np.mean((-design(Xt)@b-truth)**2))),
+                     "unconstrained_robust_rmse":float(np.sqrt(np.mean((-design(Xt)@u-truth)**2))),
                      "dissipation_identity_max_error":float(np.max(np.abs(Xt[:,1]*(-design(Xt)@b+b[0]*Xt[:,0]+b[2]*Xt[:,0]**3)+b[1]*Xt[:,1]**2))),
                      "nonnegative":bool(np.all(b>=0))})
     return {"seeds":seeds,"mean_ols_rmse":float(np.mean([x["ols_rmse"] for x in rows])),
             "mean_robust_rmse":float(np.mean([x["robust_rmse"] for x in rows])),
             "robust_wins":sum(x["robust_rmse"]<x["ols_rmse"] for x in rows),
+            "mean_unconstrained_robust_rmse":float(np.mean([x["unconstrained_robust_rmse"] for x in rows])),
             "max_energy_identity_error":max(x["dissipation_identity_max_error"] for x in rows),"rows":rows}
 if __name__=="__main__":
     import json
