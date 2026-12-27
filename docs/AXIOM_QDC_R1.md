@@ -1,0 +1,4 @@
+# AXIOM-QDC R1 — topology routing (experimental)
+An abstract line, ring or grid support model proposes frequency/degree placement and bounded token-state BFS for swap-out/swap-back routing. Every multiwire gate must occupy connected support; CCX/CCZ on a connected triple are abstract native primitives, not a claim about a real processor's native gates. The emitted SWAP network is independently verified by APEDP against the logical function. No physical noise, timing, pulse or fault-tolerant resource claim.
+
+The second route retains the actual placement across gate boundaries, tracking all displaced logical wires, then restores the entire input placement by deterministic spanning-tree leaf elimination. It competes against swap-out/swap-back under the same graph and exact verifier, and makes no claim of optimal routing.
