@@ -1,0 +1,8 @@
+{
+  "verified_certificates": 320,
+  "strictly_narrower": 320,
+  "zero_controls_contained": 99,
+  "independent_sharp_ablation_certificates": 160,
+  "shared_drift_violation_certificates": 12,
+  "flexible_recovery_certificates": 12
+}

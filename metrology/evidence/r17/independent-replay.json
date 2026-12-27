@@ -1,0 +1,7 @@
+{
+  "union_receipts": 120,
+  "single_model_receipts": 120,
+  "certificate_replays": 240,
+  "solver_calls": 0,
+  "pass": true
+}

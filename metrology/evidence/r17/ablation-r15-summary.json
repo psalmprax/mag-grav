@@ -1,0 +1,9 @@
+{
+  "shared_cases": 160,
+  "strictly_narrower_than_independent_sharp": 160,
+  "median_additional_reduction": 0.05266973379172256,
+  "aggregate_additional_reduction": 0.06074425966511177,
+  "maximum_additional_reduction": 0.2259184384144005,
+  "shared_drift_violation_controls_rejected": 12,
+  "independent_drift_controls_recovered": 12
+}
