@@ -57,3 +57,10 @@ see [R17 model uncertainty](metrology/R17_MODEL_UNCERTAINTY.md).
 Run the standalone `python verify_metrology.py` for the scoped and
 enumerated test receipt, or the existing unified runner for the broader
 inherited suite. This change does not certify external model assumptions.
+
+## Exact generic conservation ledger (R26)
+
+[Ledger reconciliation](metrology/R26_LEDGER_RECONCILIATION.md) checks
+signed accounting identities with shared hard-bounded uncertainty, including
+joint feasibility and independently replayable exact witnesses. This is
+synthetic generic arithmetic validation only; it makes no physical claims.
