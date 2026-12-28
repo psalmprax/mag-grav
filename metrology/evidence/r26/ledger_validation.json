@@ -1,0 +1,853 @@
+{
+  "scope": "synthetic generic arithmetic ledger validation only",
+  "source_base": "85775c9d211dfe10a79db332cffcb0fbdfcb97ee",
+  "python": "3.12.16",
+  "panel": {
+    "seed": 741015,
+    "cases": 120,
+    "consistent_oracle": 76,
+    "inconsistent_oracle": 44,
+    "joint_matches": 120,
+    "certificates_replayed": 120,
+    "marginal_false_acceptances": 44,
+    "marginal_correct": 76,
+    "runtime_s": 0.2948830819999557,
+    "rows": [
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": true,
+        "exact": true,
+        "marginal": true,
+        "replay": true
+      },
+      {
+        "oracle": false,
+        "exact": false,
+        "marginal": true,
+        "replay": true
+      }
+    ]
+  },
+  "scoped_metrology_suite": {
+    "scope": "metrology only",
+    "discovered": 84,
+    "run": 84,
+    "passed": 84,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "cases": [
+      "metrology.test_blind_pairs.Blind.test_control",
+      "metrology.test_blind_pairs.Blind.test_tampering",
+      "metrology.test_causal_audit.CausalAuditTests.test_bilinear_and_series",
+      "metrology.test_causal_audit.CausalAuditTests.test_graph_admission",
+      "metrology.test_causal_audit.CausalAuditTests.test_reject_tampering",
+      "metrology.test_device_certificate.DeviceTests.test_replay_and_reject",
+      "metrology.test_device_certificate.DeviceTests.test_replicated_receipts",
+      "metrology.test_domain_extension.ExactDomainTests.test_degree_bound_rejects_late_divergence",
+      "metrology.test_domain_extension.ExactDomainTests.test_equal_witnesses_and_delayed_error",
+      "metrology.test_factorial_latency.FactorTests.test_separate_gain_and_tamper",
+      "metrology.test_forces.Contrast.test_coverage",
+      "metrology.test_forces.Contrast.test_equal_and_jitter",
+      "metrology.test_forces.Contrast.test_labels_and_time",
+      "metrology.test_forces.Contrast.test_no_independent_bound",
+      "metrology.test_forces.Contrast.test_no_joint_force",
+      "metrology.test_forces.Contrast.test_readout_bounds_achievable_for_contrast",
+      "metrology.test_forces.Contrast.test_signal",
+      "metrology.test_joint_interval.JointTests.test_against_live_stage_baseline",
+      "metrology.test_joint_interval.JointTests.test_exact_simple_interval",
+      "metrology.test_joint_interval.JointTests.test_farkas_incompatible_repeat",
+      "metrology.test_joint_interval.JointTests.test_independent_vertex_oracle",
+      "metrology.test_joint_interval.JointTests.test_input_guards",
+      "metrology.test_joint_interval.JointTests.test_missing_reference_structural_null",
+      "metrology.test_joint_interval.JointTests.test_omitted_curvature_detected_not_a_signal",
+      "metrology.test_joint_interval.JointTests.test_point_and_zero_rank",
+      "metrology.test_joint_interval.JointTests.test_rank_deficient_identified_sum",
+      "metrology.test_joint_interval.JointTests.test_shared_drift_assumption_ablation",
+      "metrology.test_joint_interval.JointTests.test_shared_floor_does_not_shrink_with_repetition",
+      "metrology.test_joint_interval.JointTests.test_tampered_bound_certificates_rejected",
+      "metrology.test_ledger_reconciliation.LedgerReconciliationTests.test_abstention_not_certificate",
+      "metrology.test_ledger_reconciliation.LedgerReconciliationTests.test_artifact_explains_nominal_nonzero",
+      "metrology.test_ledger_reconciliation.LedgerReconciliationTests.test_cannot_discard_independent_artifact_bound",
+      "metrology.test_ledger_reconciliation.LedgerReconciliationTests.test_correlation_cancels_only_with_exact_opposite_coefficients",
+      "metrology.test_ledger_reconciliation.LedgerReconciliationTests.test_independent_exact_oracle_120",
+      "metrology.test_ledger_reconciliation.LedgerReconciliationTests.test_marginal_acceptance_and_aggregate_cancellation_do_not_imply_joint",
+      "metrology.test_ledger_reconciliation.LedgerReconciliationTests.test_repeated_shared_uncertainty_not_divided",
+      "metrology.test_ledger_reconciliation.LedgerReconciliationTests.test_schema_rejects_bad_inputs",
+      "metrology.test_ledger_reconciliation.LedgerReconciliationTests.test_signed_quantity_ledger",
+      "metrology.test_ledger_reconciliation.LedgerReconciliationTests.test_tampering_is_rejected",
+      "metrology.test_linear_certificate.LinearProofTests.test_cache_accounting",
+      "metrology.test_linear_certificate.LinearProofTests.test_delayed_visible_mode",
+      "metrology.test_linear_certificate.LinearProofTests.test_universal_observation",
+      "metrology.test_linear_certificate.LinearProofTests.test_zero_and_transient",
+      "metrology.test_minimax.Minimax.test_assumptions_absent",
+      "metrology.test_minimax.Minimax.test_forgery",
+      "metrology.test_minimax.Minimax.test_seeded_exact_certificate",
+      "metrology.test_minimax.Minimax.test_uniform_perfect_layout",
+      "metrology.test_model_union.ModelUnionTest.test_exact_disconnected_union",
+      "metrology.test_model_union.ModelUnionTest.test_exact_panel",
+      "metrology.test_model_union.ModelUnionTest.test_false_exclusion_from_wrong_model",
+      "metrology.test_model_union.ModelUnionTest.test_invalid_records",
+      "metrology.test_model_union.ModelUnionTest.test_reject_inconsistent_and_no_vacuous_zero_claim",
+      "metrology.test_model_union.ModelUnionTest.test_tampering",
+      "metrology.test_model_union.ModelUnionTest.test_unidentified_model_prevents_exclusion",
+      "metrology.test_paired.Paired.test_bias_differs",
+      "metrology.test_paired.Paired.test_go_no_go",
+      "metrology.test_paired.Paired.test_independent_lp",
+      "metrology.test_paired.Paired.test_reject_decisive_artifact",
+      "metrology.test_paired.Paired.test_systematic_floor",
+      "metrology.test_paired_latency.PairedLatencyTests.test_promote_and_revert",
+      "metrology.test_paired_latency.PairedLatencyTests.test_reject_bad_trials",
+      "metrology.test_replication.Replication.test_bad_receipt_or_changed_bound",
+      "metrology.test_replication.Replication.test_control_failure",
+      "metrology.test_replication.Replication.test_duplicates",
+      "metrology.test_replication.Replication.test_incompatible",
+      "metrology.test_replication.Replication.test_incomplete_or_tampered",
+      "metrology.test_replication.Replication.test_informative_null",
+      "metrology.test_replication.Replication.test_overlap_cannot_replace_replication",
+      "metrology.test_replication.Replication.test_small_but_nonzero",
+      "metrology.test_transfer.Transfer.test_artifact_mimics_signal",
+      "metrology.test_transfer.Transfer.test_do_not_dilute_common_uncertainty",
+      "metrology.test_transfer.Transfer.test_fail_incompatible",
+      "metrology.test_transfer.Transfer.test_independent_lp",
+      "metrology.test_transfer.Transfer.test_requires_transfer",
+      "metrology.test_weight_screen.WeightTests.test_control_and_injections",
+      "metrology.test_weight_screen.WeightTests.test_drift_and_missing_bound",
+      "metrology.test_weight_screen.WeightTests.test_impulse",
+      "metrology.test_weight_screen.WeightTests.test_mismatch",
+      "metrology.test_window_impulse.AbsoluteTest.test_clock_error_can_erase_sign",
+      "metrology.test_window_impulse.AbsoluteTest.test_constant_signal_and_distinct_artifact_budgets",
+      "metrology.test_window_impulse.WindowImpulseTest.test_both_polarities_and_artifact_budget",
+      "metrology.test_window_impulse.WindowImpulseTest.test_independent_direct_sum_and_sharp_endpoint_bound",
+      "metrology.test_window_impulse.WindowImpulseTest.test_reject_incomplete_or_inconsistent_inputs",
+      "metrology.test_window_impulse.WindowImpulseTest.test_return_to_rest_still_fools_static_contrast"
+    ]
+  },
+  "synthetic_example": {
+    "record_sha256": "0a06bef0fdcc1af8c6e48017e4805518d94e5cf99f5b12db90427fb42f08a934",
+    "individual_intervals": {
+      "accounting_balance": [
+        "-1/10",
+        "1/10"
+      ]
+    },
+    "aggregate_interval": [
+      "-1/10",
+      "1/10"
+    ],
+    "status": "jointly_consistent",
+    "certificate": {
+      "shared_meter_offset": "0",
+      "independent_accounting_error": "0"
+    }
+  }
+}

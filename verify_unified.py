@@ -3,7 +3,6 @@ import os
 from pathlib import Path
 import subprocess
 import sys
-import unittest
 
 ROOT = Path(__file__).resolve().parent
 
@@ -14,17 +13,8 @@ def main():
     subprocess.run([sys.executable, str(ROOT / "verify_all.py")], cwd=ROOT,
                    env=env, check=True)
     print("=== Bounded-force metrology suite ===", flush=True)
-    # Discover as the metrology package, not via a sys.path insert of its
-    # directory: the flat form shadowed intra-package names and left
-    # `import metrology.replication` broken outside this runner.
-    sys.path.insert(0, str(ROOT))
-    suite = unittest.defaultTestLoader.discover(str(ROOT / "metrology"),
-                                                pattern="test_*.py",
-                                                top_level_dir=str(ROOT))
-    if not suite.countTestCases():
-        raise RuntimeError("No metrology tests discovered")
-    if not unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful():
-        return 1
+    subprocess.run([sys.executable, str(ROOT / "verify_metrology.py")], cwd=ROOT,
+                   env=env, check=True)
     print("=== SELF-LIFT inverse benchmark ===", flush=True)
     subprocess.run([sys.executable, "-m", "unittest", "self_lift.test_model", "self_lift.test_autonomous", "self_lift.test_field_exchange", "self_lift.test_material_response", "self_lift.test_certified_response", "self_lift.test_hermitian_response", "-v"],
                    cwd=ROOT, env=env, check=True)

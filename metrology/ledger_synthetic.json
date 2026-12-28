@@ -1,0 +1,17 @@
+{
+  "unit": "J",
+  "expected_quantities": ["input", "output", "inventory_before", "inventory_after"],
+  "nuisances": [
+    {"id": "shared_meter_offset", "lower": "-1/4", "upper": "1/4"},
+    {"id": "independent_accounting_error", "lower": "-1/10", "upper": "1/10"}
+  ],
+  "quantities": [
+    {"id": "input", "unit": "J", "nominal": "10", "errors": {"shared_meter_offset": "1"}},
+    {"id": "output", "unit": "J", "nominal": "7", "errors": {"shared_meter_offset": "1"}},
+    {"id": "inventory_before", "unit": "J", "nominal": "2", "errors": {}},
+    {"id": "inventory_after", "unit": "J", "nominal": "5", "errors": {"independent_accounting_error": "1"}}
+  ],
+  "balances": [
+    {"id": "accounting_balance", "terms": {"input": "1", "output": "-1", "inventory_before": "1", "inventory_after": "-1"}}
+  ]
+}

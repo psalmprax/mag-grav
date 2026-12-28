@@ -1,0 +1,9 @@
+{
+  "note": "Generic synthetic normalized readout units. Parameters: calibration effect, shared bias, bounded reference transfer.",
+  "target": ["1","0","0"],
+  "rows": [
+    {"coefficients":["1","1","0"],"lower":"19/10","upper":"21/10"},
+    {"coefficients":["0","1","1"],"lower":"9/10","upper":"11/10"},
+    {"coefficients":["0","0","1"],"lower":"-1/5","upper":"1/5"}
+  ]
+}

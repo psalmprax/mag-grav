@@ -1,0 +1,147 @@
+{
+  "stage": "64188319240c679483e9e867f97016e9786573a6",
+  "draft": "64643a1648293ba57446ee2964f1706c29e26676",
+  "changed_paths": 39,
+  "new_test_modules": 11,
+  "static_test_functions": 27,
+  "modules": [
+    {
+      "path": "omega/test_artcog_physics.py",
+      "module": "omega.test_artcog_physics",
+      "top_level_tests": [],
+      "class_methods": [
+        "PairedTests.test_amplitude_one",
+        "PairedTests.test_shared_gain_invariance",
+        "PairedTests.test_reset_control",
+        "PairedTests.test_unresolved",
+        "PairedTests.test_endpoints",
+        "PairedTests.test_invalid_times",
+        "PairedTests.test_interior_controls",
+        "PairedTests.test_fixture"
+      ],
+      "explicitly_named_in_unified": false,
+      "metrology_discovery": false,
+      "executed": false
+    },
+    {
+      "path": "omega/test_omega_corrective.py",
+      "module": "omega.test_omega_corrective",
+      "top_level_tests": [
+        "test_no_residual_degrees_of_freedom",
+        "test_nonfinite_and_misaligned",
+        "test_constrained_ordinary_fit"
+      ],
+      "class_methods": [],
+      "explicitly_named_in_unified": false,
+      "metrology_discovery": false,
+      "executed": false
+    },
+    {
+      "path": "omega/test_omega_hypothesis_quotient.py",
+      "module": "omega.test_omega_hypothesis_quotient",
+      "top_level_tests": [],
+      "class_methods": [
+        "QuotientTests.test_duplicates_do_not_block_discrimination",
+        "QuotientTests.test_all_equivalent",
+        "QuotientTests.test_malformed"
+      ],
+      "explicitly_named_in_unified": false,
+      "metrology_discovery": false,
+      "executed": false
+    },
+    {
+      "path": "omega/test_omega_probe_design.py",
+      "module": "omega.test_omega_probe_design",
+      "top_level_tests": [],
+      "class_methods": [
+        "ProbeTests.test_weighted_optimal",
+        "ProbeTests.test_unidentifiable",
+        "ProbeTests.test_exhaustive_policy"
+      ],
+      "explicitly_named_in_unified": false,
+      "metrology_discovery": false,
+      "executed": false
+    },
+    {
+      "path": "omega/test_omega_qdc_topology.py",
+      "module": "omega.test_omega_qdc_topology",
+      "top_level_tests": [
+        "test_swaps_reversible_and_connected",
+        "test_retained_layout_reduces_repeated_nonlocal_gate_overhead"
+      ],
+      "class_methods": [],
+      "explicitly_named_in_unified": false,
+      "metrology_discovery": false,
+      "executed": false
+    },
+    {
+      "path": "tests/test_omega_adelic_r1_dynamics.py",
+      "module": "tests.test_omega_adelic_r1_dynamics",
+      "top_level_tests": [
+        "test_gauge"
+      ],
+      "class_methods": [],
+      "explicitly_named_in_unified": false,
+      "metrology_discovery": false,
+      "executed": false
+    },
+    {
+      "path": "tests/test_omega_discovery_roadmap.py",
+      "module": "tests.test_omega_discovery_roadmap",
+      "top_level_tests": [
+        "test_passive_energy_audit_detects_changed_path",
+        "test_laws_and_probe_falsification"
+      ],
+      "class_methods": [],
+      "explicitly_named_in_unified": false,
+      "metrology_discovery": false,
+      "executed": false
+    },
+    {
+      "path": "tests/test_omega_qdc_fault_tolerant.py",
+      "module": "tests.test_omega_qdc_fault_tolerant",
+      "top_level_tests": [
+        "test_magic_factory_and_idle_model"
+      ],
+      "class_methods": [],
+      "explicitly_named_in_unified": false,
+      "metrology_discovery": false,
+      "executed": false
+    },
+    {
+      "path": "tests/test_omega_qdc_native.py",
+      "module": "tests.test_omega_qdc_native",
+      "top_level_tests": [
+        "test_native_route_no_abstract_swap"
+      ],
+      "class_methods": [],
+      "explicitly_named_in_unified": false,
+      "metrology_discovery": false,
+      "executed": false
+    },
+    {
+      "path": "tests/test_omega_qdc_r4_execution.py",
+      "module": "tests.test_omega_qdc_r4_execution",
+      "top_level_tests": [
+        "test_fault_batch"
+      ],
+      "class_methods": [],
+      "explicitly_named_in_unified": false,
+      "metrology_discovery": false,
+      "executed": false
+    },
+    {
+      "path": "tests/test_omega_r11_materials.py",
+      "module": "tests.test_omega_r11_materials",
+      "top_level_tests": [
+        "test_known_law_diagnostic_and_invalid",
+        "test_equilibrium_reference_is_stable"
+      ],
+      "class_methods": [],
+      "explicitly_named_in_unified": false,
+      "metrology_discovery": false,
+      "executed": false
+    }
+  ],
+  "scope": "static only; draft excluded, no cross-project merge"
+}

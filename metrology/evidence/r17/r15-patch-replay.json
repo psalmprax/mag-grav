@@ -1,0 +1,15 @@
+{
+  "base": "64188319240c679483e9e867f97016e9786573a6",
+  "files_replayed": 8,
+  "sha256": {
+    "METROLOGY_README.md": "3d4609ec9c78e9b8bb5d419a795343e2cc36db8322ece3fcca4e569531c5cbbb",
+    "metrology/R15_JOINT_CALIBRATION.md": "b981a750a87177aa02b0d4d9fbf63009460c72d0fad648f03aee1e9831399882",
+    "metrology/ablate_joint_interval.py": "a32eb963e250de620f1da9acaedad31c02629a239137d70c74afc62d21302a6a",
+    "metrology/benchmark_joint_interval.py": "ce730828f8489a95e02c6664b1d727670bb24ddb98835e53e068c47be32d6bbe",
+    "metrology/joint_calibration_synthetic.json": "429795f0ae3e1d47646bf34c4cdeb8e646f1fe3985971c953b89f6da893eb3aa",
+    "metrology/joint_interval.py": "05c734c11c55170e8401970feb90783883c3d6d43002c4ab41d2a3e1221f2675",
+    "metrology/replay_joint_interval.py": "2941d6a0fa06526fe27ac65388091a254b4e6c9558cd2ccfc1a23c3e721bcad1",
+    "metrology/test_joint_interval.py": "e0e6d92e2170361f4162ad2a87a8dfed0cc60a1dde790c663ffe5c0c0be2b62b"
+  },
+  "patch_applied_exactly": true
+}

@@ -1,0 +1,13 @@
+{
+  "case_count": 120,
+  "independent_certificate_replays": 240,
+  "union_truth_coverage": 120,
+  "single_model_truth_coverage": 65,
+  "zero_controls": 60,
+  "union_zero_false_exclusions": 0,
+  "single_model_zero_false_exclusions": 24,
+  "nonzero_controls": 60,
+  "union_nonzero_exclusions": 54,
+  "single_model_nonzero_exclusions": 58,
+  "disconnected_intervals": 114
+}

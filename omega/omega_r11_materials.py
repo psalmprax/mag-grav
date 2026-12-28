@@ -4,11 +4,11 @@ import numpy as np
 
 def equilibrium_reference(symbol):
     """Optimize EMT independently of the tabulated lattice; verify a local energy stencil."""
+    if symbol not in ('Al','Cu','Ni','Ag','Au','Pd','Pt'):raise ValueError('supported fcc EMT elements')
     from ase.build import bulk
     from ase.calculators.emt import EMT
     from ase.data import reference_states,atomic_numbers
     from scipy.optimize import minimize_scalar
-    if symbol not in ('Al','Cu','Ni','Ag','Au','Pd','Pt'):raise ValueError('supported fcc EMT elements')
     def energy(a):
         if not math.isfinite(a) or a<=0:raise ValueError('lattice')
         atom=bulk(symbol,'fcc',a=float(a),cubic=True);atom.calc=EMT()
