@@ -64,3 +64,10 @@ inherited suite. This change does not certify external model assumptions.
 signed accounting identities with shared hard-bounded uncertainty, including
 joint feasibility and independently replayable exact witnesses. This is
 synthetic generic arithmetic validation only; it makes no physical claims.
+
+## Sparse scalable generic ledger (R27)
+
+[Scalable ledger verification](metrology/R27_SCALABLE_LEDGER.md) adds a
+separate sparse exact verifier over explicitly declared finite uncertainty
+models. Numerical proposals are accepted only after independent rational
+certificate replay. The R26 capped exact implementation remains unchanged.
