@@ -78,3 +78,11 @@ certificate replay. The R26 capped exact implementation remains unchanged.
 avoidable floating-point abstention for individually impossible balances.
 The existing rational replay checks every new proof, including gaps below
 numerical solver tolerances. Results remain conditional on declared bounds.
+
+## Autonomous exact certificate convergence (R29)
+
+[Certificate convergence](metrology/R29_CERTIFICATE_CONVERGENCE.md) adds an
+opt-in, bounded proof-only optimizer. It retains the full original record and
+replaces an inconsistency certificate only on strict improvement in exact
+replay work, support count, or payload size, after dual exact verification.
+It neither revises the uncertainty model nor changes a ledger decision.
