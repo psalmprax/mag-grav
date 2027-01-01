@@ -5,7 +5,10 @@ from dataclasses import dataclass,asdict
 import math
 import numpy as np
 from scipy.optimize import differential_evolution
-from nexus_hardware_r11_control import A,I,N,K,EX,TARGET,IDX
+if __package__:
+    from .nexus_hardware_r11_control import A,I,N,K,EX,TARGET,IDX
+else:
+    from nexus_hardware_r11_control import A,I,N,K,EX,TARGET,IDX
 
 @dataclass(frozen=True)
 class Pulse:

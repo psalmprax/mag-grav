@@ -1,8 +1,12 @@
 import json
 from pathlib import Path
 import numpy as np
-from nexus_hardware_r11_control import Exchange,simulate
-from nexus_hardware_r12_control import Pulse,coherent,scenarios,open_system,metrics,wave
+if __package__:
+    from .nexus_hardware_r11_control import Exchange,simulate
+    from .nexus_hardware_r12_control import Pulse,coherent,scenarios,open_system,metrics,wave
+else:
+    from nexus_hardware_r11_control import Exchange,simulate
+    from nexus_hardware_r12_control import Pulse,coherent,scenarios,open_system,metrics,wave
 
 def test_block_and_channel_limit():
     s=scenarios(np.random.default_rng(23),3);p=Pulse()
