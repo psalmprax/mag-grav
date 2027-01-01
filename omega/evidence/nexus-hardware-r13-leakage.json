@@ -1,0 +1,74 @@
+{
+  "scope": "historical measured T1/T2 sample; synthetic fabrication, cryogenic temperature, coupling, control-filter and DAC assumptions; alternative exchange gate, not ECR",
+  "proposals": 3843,
+  "feasible": 2990,
+  "train_scenarios": 24,
+  "holdout_scenarios": 80,
+  "open_scenarios": 20,
+  "baseline": {
+    "ns": 24,
+    "amplitude": 0.9944443234441974,
+    "detune": -0.00014619989382470865,
+    "coefficients": [
+      -0.24435962163468455,
+      -0.2440980982048002,
+      -0.23599338465308664
+    ],
+    "chirp": -0.0010757980927106718,
+    "chirp2": 0.0
+  },
+  "selected": {
+    "ns": 23.99970179553037,
+    "amplitude": 0.9947196202189349,
+    "detune": 0.00020749102983613145,
+    "coefficients": [
+      -0.3618226176784007,
+      -0.30526386796982347,
+      -0.2188828586485685,
+      -0.12441868944260713,
+      0.01038803373939971
+    ],
+    "chirp": 0.0028152933547274887,
+    "chirp2": 0.004367493651802602
+  },
+  "coherent_baseline": {
+    "mean_infidelity": 0.0006616065281217443,
+    "worst_infidelity": 0.0009552523905392851,
+    "mean_leakage": 2.398453075053847e-05,
+    "worst_leakage": 4.721065820501025e-05
+  },
+  "coherent_candidate": {
+    "mean_infidelity": 0.0006892551510767648,
+    "worst_infidelity": 0.000992097571816175,
+    "mean_leakage": 6.112838546187826e-06,
+    "worst_leakage": 1.319068672689383e-05
+  },
+  "open_baseline": {
+    "mean_infidelity": 0.0011776785933002853,
+    "worst_infidelity": 0.004487663578341516,
+    "mean_leakage": 1.9884937160197235e-05,
+    "worst_leakage": 3.832191415342745e-05
+  },
+  "open_candidate": {
+    "mean_infidelity": 0.0012141586212155498,
+    "worst_infidelity": 0.004537757299327927,
+    "mean_leakage": 5.3616793479704935e-06,
+    "worst_leakage": 1.4169145519882242e-05
+  },
+  "baseline_constraints": {
+    "peak": 0.04359244107701286,
+    "slew": 0.058736226848433444,
+    "tail": 0.010472994609293337,
+    "energy_proxy": 0.027584054304976225
+  },
+  "candidate_constraints": {
+    "peak": 0.042747527590644374,
+    "slew": 0.01539203066170249,
+    "tail": 0.0020812466044768515,
+    "energy_proxy": 0.0290421760418568
+  },
+  "coherent_convergence": 1.723884608395565e-06,
+  "open_convergence": 1.3435631127656222e-06,
+  "constraint_admission": true,
+  "strict_admission": false
+}
