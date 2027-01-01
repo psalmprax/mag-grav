@@ -1,0 +1,2 @@
+# AXIOM-QDC R2 (experimental)
+`omega/omega_qdc_native.py` maps native Clifford+T circuits to abstract line/ring/grid graphs using identity or degree-based placement, swap-back or retained-layout routing and terminal layout restoration. Every physical SWAP is three neighboring CX operations; APEDP rechecks exact unitary semantics and edge legality. Not a calibrated hardware compiler, no physical runtime, fidelity, directionality or pulse claims. See AXIOM-LOOP R2 for same-graph comparisons.

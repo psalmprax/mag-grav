@@ -71,3 +71,18 @@ synthetic generic arithmetic validation only; it makes no physical claims.
 separate sparse exact verifier over explicitly declared finite uncertainty
 models. Numerical proposals are accepted only after independent rational
 certificate replay. The R26 capped exact implementation remains unchanged.
+
+## Exact single-balance exclusion (R28)
+
+[Exact box certificates](metrology/R28_EXACT_BOX_CERTIFICATES.md) remove an
+avoidable floating-point abstention for individually impossible balances.
+The existing rational replay checks every new proof, including gaps below
+numerical solver tolerances. Results remain conditional on declared bounds.
+
+## Autonomous exact certificate convergence (R29)
+
+[Certificate convergence](metrology/R29_CERTIFICATE_CONVERGENCE.md) adds an
+opt-in, bounded proof-only optimizer. It retains the full original record and
+replaces an inconsistency certificate only on strict improvement in exact
+replay work, support count, or payload size, after dual exact verification.
+It neither revises the uncertainty model nor changes a ledger decision.

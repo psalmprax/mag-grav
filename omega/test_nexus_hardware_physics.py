@@ -1,4 +1,7 @@
-from nexus_hardware_physics import simulate,Pulse,leakage_markov,heat_proxy
+if __package__:
+    from .nexus_hardware_physics import simulate,Pulse,leakage_markov,heat_proxy
+else:
+    from nexus_hardware_physics import simulate,Pulse,leakage_markov,heat_proxy
 def test_physics():
     p=Pulse(24,0.,1.,0.)
     a=simulate(p,steps=96);b=simulate(p,steps=384)

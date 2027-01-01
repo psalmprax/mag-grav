@@ -1,0 +1,2 @@
+# AXIOM-Q-ADELIC R1 (experimental)
+Exact unimodular gauge trajectories are an executable finite analogue of mathematical representation transfer to dynamical systems. APEDP verifies conjugacy, inverse, trajectories and reductions modulo 2/3/5/7. Four generated models with 24 transitions each; not an experimental physical-law or materials discovery. A fresh CPU Poisson-free single-Pauli-fault propagation panel evaluates selected code schedules; not physical QPU/GPU execution or a proof of fault tolerance. See AXIOM-LOOP R1.

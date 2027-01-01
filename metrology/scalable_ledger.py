@@ -273,8 +273,39 @@ def lp_farkas(rows,n):
     return None
 
 
+
+def single_row_bound_certificate(bounds, eq):
+    """Produce an exact Farkas certificate for an individually impossible row.
+
+    This is independent of floating tolerances: compare the row with its
+    exact lower and upper box extrema. Combine the chosen orientation of the
+    equality with the bounding inequalities that cancel each coefficient.
+    A zero-width gap is not a contradiction. Joint conflicts not apparent
+    in any individual row are left to the existing solver portfolio.
+    """
+    n = len(bounds)
+    for index, (_, a, b) in enumerate(eq):
+        lo = sum((min(v*bounds[k][0], v*bounds[k][1]) for k,v in a.items()), Q(0))
+        hi = sum((max(v*bounds[k][0], v*bounds[k][1]) for k,v in a.items()), Q(0))
+        if b < lo:
+            sign = 1
+        elif b > hi:
+            sign = -1
+        else:
+            continue
+        # 2*k is x_k <= upper; 2*k+1 is -x_k <= -lower.
+        proof = {2*k + int(sign*v > 0): abs(v) for k,v in a.items()}
+        proof[2*n + 2*index + int(sign < 0)] = Q(1)
+        return proof
+    return None
+
+
 def solve(ids,bounds,eq):
     try:
+        direct=single_row_bound_certificate(bounds,eq)
+        if direct is not None and valid_farkas(inequalities(bounds,eq),direct):
+            proof={str(i):str(v) for i,v in direct.items()}
+            if all(len(v)<=1024 for v in proof.values()):return {'status':'inconsistent','certificate':proof}
         pivots=exact_echelon([(a,b) for _,a,b in eq],len(ids))
         if pivots is not None:
             x=reconstruct(pivots,[(l+h)/2 for l,h in bounds])

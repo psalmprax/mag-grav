@@ -1,6 +1,9 @@
 import math
 import pytest
-from nexus_hardware_r11_control import Exchange,simulate,plan,probability,derivative
+if __package__:
+    from .nexus_hardware_r11_control import Exchange,simulate,plan,probability,derivative
+else:
+    from nexus_hardware_r11_control import Exchange,simulate,plan,probability,derivative
 import numpy as np
 
 def test_exchange_and_design():
