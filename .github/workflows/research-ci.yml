@@ -54,6 +54,18 @@ jobs:
           name: optical-drift-replay
           path: optical-drift-replay.jsonl
           if-no-files-found: warn
+      - name: Replay generic optical piecewise calibration
+        if: matrix.python-version == '3.12'
+        run: |
+          sha256sum -c metrology/evidence/optical-piecewise-v3/objective.sha256
+          python -m unittest metrology.test_optical_ruler_piecewise
+          python -m metrology.benchmark_optical_ruler_piecewise --out optical-piecewise-replay.jsonl
+      - uses: actions/upload-artifact@v4
+        if: matrix.python-version == '3.12' && always()
+        with:
+          name: optical-piecewise-replay
+          path: optical-piecewise-replay.jsonl
+          if-no-files-found: warn
       - run: python research/nexus-qec/check.py
   receipts:
     runs-on: ubuntu-latest
