@@ -117,3 +117,38 @@ if __name__ == "__main__":
     args = p.parse_args()
     print(json.dumps(evaluate(json.loads(args.plan.read_text()), args.plan_sha256,
                               json.loads(args.readings.read_text()), args.readings_sha256), indent=2))
+
+def minimal_conflict(constraints, uncertainty, *, max_rows=64):
+    """Return original row indices of an irreducible contradiction, or None.
+
+    Exact affine strips in two dimensions admit a conflict of at most three
+    rows by Helly's theorem. The endpoint box is always implicit.
+    """
+    from itertools import islice
+    if type(max_rows) is not int or not 1 <= max_rows <= 64:
+        raise ValueError("row budget")
+    rows = list(islice(constraints, max_rows + 1))
+    if len(rows) > max_rows:
+        raise ValueError("row budget exceeded")
+
+    def rational(x):
+        return x if isinstance(x, Fraction) else exact(x)
+
+    u = rational(uncertainty)
+    if u < 0:
+        raise ValueError("negative uncertainty")
+    rows = [(rational(t), rational(r)) for t, r in rows]
+
+    def feasible(ids):
+        return joint_endpoint_witness([rows[i] for i in ids], u) is not None
+
+    active = list(range(len(rows)))
+    if feasible(active):
+        return None
+    for i in reversed(range(len(rows))):
+        smaller = [j for j in active if j != i]
+        if not feasible(smaller):
+            active = smaller
+    if len(active) > 3 or any(not feasible([j for j in active if j != i]) for i in active):
+        raise ArithmeticError("invalid conflict certificate")
+    return tuple(active)
